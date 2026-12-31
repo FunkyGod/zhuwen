@@ -69,7 +69,7 @@ taptap-cli app submit-review --dev-id 588792 --app-id 1244112 --idempotency-key 
   - 作品标题「五代十国·朱温」（7/30）、封面已上传；谁可以看「公开」、发布时间「立即发布」、自主声明「内容由AI生成」已勾选；发布助手显示「校验通过 / 已填写 / 手机端」；
   - **唯一未完成项**：`我已阅读并同意`（CheckBox，`selected=false`）未勾选，因此 `发布到抖音` 按钮 `enabled=false`。
 - 自动化阻塞（环境原因，非页面原因）：本机交互会话处于 **Windows 锁屏**状态（`LogonUI` 进程在运行，桌面截图即锁屏界面），cua-driver 因此拒绝置前与指针输入（`bring_to_front` 返回 `foreground_unavailable`，`set_value` 返回 `background_occluded`）；同时 Chrome 占用 Cookie 库（`Default/Network/Cookies` 被锁），无法用复制配置的无头浏览器接管会话。
-- 已建立的补完机制：定时任务「抖音投稿补完（解锁后自动执行）」，每 3 分钟唤醒一次，前置检查脚本 `scripts/schedule-checks/check.mjs` 在锁屏时直接跳过（零 token），解锁后自动执行「勾选协议 → 点发布到抖音 → `status` 回读 publish_status → 更新本文档并回报」，成功后自暂停；有效期至 2026-12-31 16:00 左右。
+- 已建立的补完机制：定时任务「抖音投稿补完（解锁后自动执行）」，每 3 分钟唤醒一次，前置检查脚本 `scripts/schedule-checks/check.mjs` 在锁屏时直接跳过（零 token），解锁后自动执行「勾选协议 → 点发布到抖音 → `status` 回读 publish_status → 更新本文档并回报」，成功后自暂停；有效期延长至 **2027-01-01 08:00**（调度 id `137dc213-070c-4a59-bd5c-b2f8b64c0f83`，每 3 分钟一次，锁屏跳过）。
 - 交付证据：页面截图 `publish/dy-portal.png`、`publish/dy-portal2.png`，锁屏证据 `publish/desktop.png`。
 
 ## 六、需要用户本人操作
