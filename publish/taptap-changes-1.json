@@ -1,0 +1,149 @@
+{
+ "changes": [
+  {
+   "field_id": "description",
+   "value": "《五代十国·朱温》（副题：乱世枭雄）是一款移动端竖屏优先的单机互动图文游戏。你扮演朱温——从唐中和二年同州城头捆起监军严实的那一刻开始，用 60 次抉择走完从「降唐」到「受禅称帝」的一生。\n\n■ 玩法\n60 张事件卡、220 个选项、23 张限时卡（8–10 秒内落子）、48 个误导项、8 个结局。兵势、钱粮、圣眷（第五幕起称「天命」）、忌惮四项资源随每次落子起伏；忌惮过高或兵势归零，会提前走进「众叛亲离 · 枭雄末路」。选前有敬翔低语，选后立刻揭示代价与史实依据。\n\n■ 风格\n古典书信／花笺风格的界面与朱批反馈，每一卡都是一页残卷手札。历史骨架取自《旧五代史》《新五代史》《资治通鉴》，人物对白、心理活动与「史臣曰」为原创拟古；每条路都把代价摆在桌上，不做英雄崇拜。\n\n■ 结局\n8 个结局：E1 乾化二年（史实线）、E2 开平善终、E3 放虎归山、E4 北疆无狼、E5 衣冠犹在、E6 终不践位、E7 椒殿无血、E8 众叛亲离。结局页可生成 750×1334「乱世枭雄」结局名片，保存图片或分享文案。\n\n■ 说明\n单机、无需注册、离线可玩，进度只保存在本机；无付费门槛，无强制广告。建议 12 岁以上。一次通关约 30–40 分钟，历史契合度会告诉你离史实有多远。",
+   "expected": null
+  },
+  {
+   "field_id": "developer_message",
+   "value": "做这款游戏的起点，是一句读起来很刺人的评价：「朱温者，天下之恶梁也。」\n\n正史给他定了案，可案卷之外，他也有过在同州城头犹豫的一夜、在上源驿火光里捡回性命的一夜、在白马驿把清流推下黄河的一夜。历史不是选择题，但读史的人总忍不住问：如果当时换一条路，会怎样？\n\n所以我们把它做成了一次次落子：60 张卡，每一张都给你四个看起来都说得通的选项，选完立刻告诉你代价，也告诉你史书怎么写。你可以照着史实走，走到 E1 乾化二年；也可以试着让他善终、让他不称帝、让他衣冠犹在。\n\n美术全部为 2D 设定稿，人物造型与器物形制含艺术推定，不作为考古复原。若你在某一页停下来想了很久，那这款游戏就算成了。",
+   "expected": null
+  },
+  {
+   "field_id": "icon",
+   "value": {
+    "url": "https://img-tc.tapimg.com/market/images/08da9dc415e8b51edad684e3938a9313.png",
+    "info": {
+     "format": "png",
+     "height": 512,
+     "image_ave": {
+      "rgb": "0x202000"
+     },
+     "size": 103676,
+     "width": 512
+    }
+   },
+   "expected": {
+    "info": {
+     "format": "png",
+     "height": 512,
+     "image_ave": {
+      "rgb": "0xace9ed"
+     },
+     "size": 73543,
+     "width": 512
+    },
+    "url": "https://img-tc.tapimg.com/market/images/ef4719159691d7db73760cadfc67eac4.png"
+   }
+  },
+  {
+   "field_id": "banner_4",
+   "value": {
+    "url": "https://img-tc.tapimg.com/market/images/2a96c4ff78a529295fb7f0b96914cbec.png",
+    "info": {
+     "format": "png",
+     "height": 1080,
+     "image_ave": {
+      "rgb": "0x49321e"
+     },
+     "size": 1871033,
+     "width": 1920
+    }
+   },
+   "expected": null
+  },
+  {
+   "field_id": "square_promo_image",
+   "value": {
+    "url": "https://img-tc.tapimg.com/market/images/760c6bb5caf707b9a752441e86d55421.png",
+    "info": {
+     "format": "png",
+     "height": 1440,
+     "image_ave": {
+      "rgb": "0x63402f"
+     },
+     "size": 1885213,
+     "width": 1440
+    }
+   },
+   "expected": null
+  },
+  {
+   "field_id": "screenshots",
+   "value": [
+    {
+     "url": "https://img-tc.tapimg.com/market/images/998ad7f1dd81c03f0a930a707f424946.png",
+     "info": {
+      "format": "png",
+      "height": 2340,
+      "image_ave": {
+       "rgb": "0x000000"
+      },
+      "size": 1405827,
+      "width": 1080
+     }
+    },
+    {
+     "url": "https://img-tc.tapimg.com/market/images/d57cdedb784a872072e195c1e8d3a02e.png",
+     "info": {
+      "format": "png",
+      "height": 2340,
+      "image_ave": {
+       "rgb": "0xc1a287"
+      },
+      "size": 1716691,
+      "width": 1080
+     }
+    },
+    {
+     "url": "https://img-tc.tapimg.com/market/images/58875fbbbebaadde009930d990b5b998.png",
+     "info": {
+      "format": "png",
+      "height": 2340,
+      "image_ave": {
+       "rgb": "0xc3a58a"
+      },
+      "size": 1622402,
+      "width": 1080
+     }
+    },
+    {
+     "url": "https://img-tc.tapimg.com/market/images/633722851c15b919c53cef6e85159e50.png",
+     "info": {
+      "format": "png",
+      "height": 2340,
+      "image_ave": {
+       "rgb": "0xbfa287"
+      },
+      "size": 1767397,
+      "width": 1080
+     }
+    },
+    {
+     "url": "https://img-tc.tapimg.com/market/images/cd5e7d8909e64c436b5a9d413d806c04.png",
+     "info": {
+      "format": "png",
+      "height": 2340,
+      "image_ave": {
+       "rgb": "0x000000"
+      },
+      "size": 783980,
+      "width": 1080
+     }
+    }
+   ],
+   "expected": null
+  },
+  {
+   "field_id": "promotion_material_type",
+   "value": "BANNER_4",
+   "expected": null
+  },
+  {
+   "field_id": "promotion_text",
+   "value": "一刀，换一个姓。60 次抉择，走完朱温的一生。",
+   "expected": null
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "api": "https://play.taptap.com/api/xd/",
+  "game": "u-qbm6trx3fu",
+  "code": "uddy4p",
+  "url": "https://play.taptap.com/p/uddy4p-zhu-wen-warlord",
+  "base": "be58c701f023c47c9f9b",
+  "ignore": [
+    "*.md",
+    "LICENSE",
+    "LICENSE.txt"
+  ]
+}

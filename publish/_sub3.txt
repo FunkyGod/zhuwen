@@ -1,0 +1,48 @@
+﻿node.exe : {
+所在位置 C:\Users\11316\AppData\Roaming\npm\taptap-cli.ps1:24 字符: 5
++     & "node$exe"  "$basedir/node_modules/@taptap/cli/scripts/run.js"  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  "ok": false,
+  "error": {
+    "type": "api",
+    "subtype": "failed_precondition",
+    "code": 422,
+    "message": "TapTap refused the request in the current state: 当前状态不允许本次操作（发布额度不足：滚动 168 小时最多首次发布 10 款，请调整发布安排）",
+    "hint": "use the first-release quota and time windows reported by the server. Give an exact retry time only if the 
+server provides one",
+    "log_id": "df5bcb5f-3f86-4f04-b465-0911190c59f4",
+    "catalog": {
+      "source_version": "1.0.133",
+      "digest": "sha256:872900599d6274e8434e8f8993e1727ac35674087298d5e3de893b49a29d8e2e",
+      "loaded_from": "cache"
+    }
+  },
+  "_notice": {
+    "feedback": {
+      "check": "First rule out input, login, scope, permission and network issues.",
+      "command": "taptap-cli feedback '<user words summary>' --command '<failed command>' --error '<type/subtype>' --tr
+igger command-failure",
+      "error": "api/failed_precondition",
+      "message": "Report only reproducible CLI defects.",
+      "occurrences": 3,
+      "status": "repeat_failure"
+    },
+    "precheck": {
+      "blockers": [],
+      "hint": "precheck reported passed; the submission endpoint performs final validation",
+      "operation": "precheck-review",
+      "preaudit_status": "passed",
+      "status": "passed",
+      "warnings": []
+    },
+    "update": {
+      "command": "taptap-cli update",
+      "current": "2026.12.25",
+      "latest": "2026.12.27",
+      "message": "taptap-cli 2026.12.27 available, current 2026.12.25, run: taptap-cli update"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "expected_snapshot": "365205c837dca90e9c0c6670165ebd6e3be20f6b7850501d995fc4374da5e46f",
+ "app_features": {"is_internet_required": true, "has_in_app_purchase": false, "has_ai_content": false, "has_ip_authorization": false},
+ "qualification": {
+   "qualification_type": "ai-declaration",
+   "aigc_qualification": {"provide_aigc_service": false, "package_types": [], "proof_files": []}
+ }
+}

@@ -1,0 +1,32 @@
+/* TapTap Play feed 适配样式：安全区 + 手势 */
+:root { --safe-t: 0px; --safe-b: 0px; --safe-r: 0px; }
+
+html, body {
+  height: 100%;
+  padding-top: var(--safe-t);
+  padding-bottom: var(--safe-b);
+  padding-right: var(--safe-r);
+  box-sizing: border-box;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+
+.app {
+  height: 100%;
+  max-height: 100%;
+}
+
+/* feed 里不需要外框阴影，避免黑边 */
+.app { box-shadow: none; }
+
+/* 长按菜单 / 选中 / 拖动图片全部关掉，输入区除外 */
+*, *::before, *::after {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+button { touch-action: manipulation; }
+
+/* 结局名片预览图不要被拖动或长按保存菜单打断 */
+#share-preview, #ending-art, .ending-art, .cover-img, .game-bg { pointer-events: none; }

@@ -1,0 +1,15 @@
+/* 旧版 WebView（Chrome 61 基线）回退：dvh / inset / gap / aspect-ratio 不可用时保持可用布局 */
+@supports not (inset: 0) {
+  .modal { top: 0; left: 0; right: 0; bottom: 0; }
+  .cover-shade, .game-shade, .cover-frame { top: 0; left: 0; right: 0; bottom: 0; }
+}
+@supports not (height: 100dvh) {
+  .app { height: 100vh; }
+}
+@supports not (gap: 1px) {
+  .cover-meta > * { margin: 0 4px; }
+  .hud-stats > * { margin: 0 3px; }
+  .option-list > * + * { margin-top: 10px; }
+  .cover-actions > * + * { margin-top: 10px; }
+  .delta-chips > * { margin: 2px 3px; }
+}

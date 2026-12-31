@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "title": "Zhu Wen: Warlord",
+  "desc": "Sixty choices through the life of Zhu Wen, from surrendered rebel to founding emperor.",
+  "howto": [
+   "Tap Enter to take the first dispatch at Tongzhou",
+   "Each event card offers four choices; tapping one seals your decision",
+   "Timed cards give you 8–10 seconds before a default lands",
+   "Troops, grain, favour and suspicion shift with every choice"
+  ],
+  "hint": "Tap a choice",
+  "tags": [
+   "Interactive Fiction",
+   "History",
+   "Multiple Endings"
+  ]
+ },
+ "ui": {
+  "retryLevel": "Restart",
+  "nextLevel": "Continue"
+ }
+}

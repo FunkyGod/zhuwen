@@ -10,3 +10,13 @@ art/mobile/
 art/sheets/
 art/*.zip
 dist/*.zip
+# 平台适配产物（体积大、可重建）
+publish/*.zip
+publish/taptap-shots/
+publish/taptap-video/
+publish/asset-info/
+publish/play-shots/
+publish/xhs/assets/
+publish/final/
+tools/_*.jpg
+tools/_*.mjs
