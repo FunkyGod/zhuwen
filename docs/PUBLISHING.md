@@ -11,7 +11,7 @@
 | GitHub 开源仓库 | ✅ 已推送 | https://github.com/FunkyGod/zhuwen | 仓库根目录 | 原画源文件（`art/assets`、`art/sheets`、`art/mobile`）与部署 zip 已排除，仅保留可运行产物与策划资料 |
 | TapTap Play（社区版） | ✅ 已上线 | https://play.taptap.com/p/uddy4p-zhu-wen-warlord | `play/`（快照 `be58c701f023c47c9f9b`，gameId `u-qbm6trx3fu`） | 内容审核通过；未申请「首页推荐」 |
 | TapTap 开发者平台（H5） | ⛔ 待提审（资料已齐、预检已过） | 资料页 https://developer.taptap.cn/v3/588792/app/1244112/store/update | `publish/taptap-pkg/` → `publish/taptap-h5-zhuwen-v3.zip`（包体 id `1084477`） | 提审被平台发布额度拦截，见 §三 |
-| 小红书小工具 | ⏳ 已送审（审核中） | 审核通过后在小红书搜索「五代十国·朱温」 | `publish/xhs-atlas/` → `publish/xhs_atlas_zhuwen.zip`（7.17 MB / 81 个文件） | 雪碧图方案落地：73 张图集 + 运行时 canvas 切片，367 张素材全部可用，见 §四 |
+| 小红书小工具 | ✅ 已发布（1.0.0）；1.0.1 开启自愿赞赏，审核中 | 小红书搜「五代十国·朱温」 | `publish/xhs-atlas/` → `publish/xhs_atlas_zhuwen.zip`（7.17 MB / 81 个文件） | 雪碧图：73 张图集 + 运行时 canvas 切片，367 张素材全部可用；appId `6b35c886fae1a50015069e0c`，见 §四 |
 | 抖音小站（互动内容） | ⏳ 已上传通过处理，待门户点「投稿」 | 发布页 https://creator.douyin.com/doubridge/?task_id=7725274373472996138 | `douyin/`（Canvas 2D，Feed + 详情页双场景，包 2.28 MB） | task_id `7725274373472996138`，app_id `tt405f36e2df71f78721`，版本 0.0.1，见 §五 |
 | Google AdSense | ⏳ 待本人登录办理 | https://adsense.google.com/ | — | 站点与 `ads.txt` 已就绪，账号内「添加网站 → 验证 → 提交审核」需 Google 账号登录 |
 | Google Search Console | ⏳ 待本人登录办理 | https://search.google.com/search-console | — | 域属性 `sc-domain:funkygod.vip` 已存在（DNS TXT 验证记录在册），需在该属性下提交 `https://zhuwen.funkygod.vip/sitemap.xml` |
@@ -53,8 +53,9 @@ taptap-cli app submit-review --dev-id 588792 --app-id 1244112 --idempotency-key 
 - 方案：构建期把 367 张素材打成 **73 张 2048×2048 雪碧图**（`tools/build-atlas.py`），运行时 `atlas-loader.js` 逐张解码、用 canvas 切片生成 blob URL，再把 `GAME_DATA.assetPaths[*].path` 整体换成这些 URL —— **游戏代码零改动，367 张素材全部可用**，全程离线、无外链。
 - 产物：`publish/xhs-atlas/`（81 个文件，7.79 MB），打包为 `publish/xhs_atlas_zhuwen.zip`（7.17 MB）。`audit_artifact.py` 静态审计 **PASS（0 warning）**。
 - 首屏：静态 loading 层（朱温印 + 进度），切片完成后淡出并注入 `app.js`；本机无头实测启动 5.3 s、367/367 素材切片成功、事件卡立绘与背景均解码正常、选项→朱批反馈链路正常。
-- 送审：preview 通过（预览码 `publish/xhs/preview-atlas-qr.png`），submit 返回 `submitted`；回读 `status=1 / 审核中`，appId `6b35c886fae1a50015069e0c`，版本 1.0.0，类目 casual_game，`payAbility.payMode=0`（免费）。
-- 赞赏：CLI 的 `rewardAbility` 仅接受空对象且不下发（平台侧开关），当前 `rewardEnabled=false`；如需开启自愿赞赏，审核通过后在小红书创作者后台开启（不影响免费游玩，无付费门槛）。
+- 送审：preview 通过（预览码 `publish/xhs/preview-atlas-qr.png`），submit 返回 `submitted`；回读 **`status=2 / 已发布`**，appId `6b35c886fae1a50015069e0c`，版本 1.0.0，类目 casual_game，`payAbility.payMode=0`（免费、无付费门槛）。
+- 自愿赞赏：1.0.0 未带赞赏。已用 `rewardAbility: {rewardEnabled:true, rewardMessage:"免费畅玩，赞赏随心"}` 提交 **1.0.1**（`publish/xhs/submit-1.0.1.json`），回读 `submitted / 审核中`；通过后即开启非强制自愿赞赏，1.0.0 期间线上仍免费无赞赏。
+- 赞赏字段写法：`rewardAbility` 要用 `rewardEnabled` + `rewardMessage`；传空对象不会下发。
 
 ## 五、抖音小站（互动内容，Canvas 2D 重写完成）
 
