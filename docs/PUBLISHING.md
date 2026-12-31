@@ -11,10 +11,10 @@
 | GitHub 开源仓库 | ✅ 已推送 | https://github.com/FunkyGod/zhuwen | 仓库根目录 | 原画源文件（`art/assets`、`art/sheets`、`art/mobile`）与部署 zip 已排除，仅保留可运行产物与策划资料 |
 | TapTap Play（社区版） | ✅ 已上线 | https://play.taptap.com/p/uddy4p-zhu-wen-warlord | `play/`（快照 `be58c701f023c47c9f9b`，gameId `u-qbm6trx3fu`） | 内容审核通过；未申请「首页推荐」 |
 | TapTap 开发者平台（H5） | ⛔ 待提审（资料已齐、预检已过） | 资料页 https://developer.taptap.cn/v3/588792/app/1244112/store/update | `publish/taptap-pkg/` → `publish/taptap-h5-zhuwen-v3.zip`（包体 id `1084477`） | 提审被平台发布额度拦截，见 §三 |
-| 小红书小工具 | ✅ 已发布（1.0.0）；1.0.1 开启自愿赞赏，审核中 | 小红书搜「五代十国·朱温」 | `publish/xhs-atlas/` → `publish/xhs_atlas_zhuwen.zip`（7.17 MB / 81 个文件） | 雪碧图：73 张图集 + 运行时 canvas 切片，367 张素材全部可用；appId `6b35c886fae1a50015069e0c`，见 §四 |
+| 小红书小工具 | ✅ 已发布（1.0.0，审核通过）；1.0.1 开启自愿赞赏，审核中 | 小红书搜「五代十国·朱温」 | `publish/xhs-atlas/` → `publish/xhs_atlas_zhuwen.zip`（7.17 MB / 81 个文件） | 雪碧图：73 张图集 + 运行时 canvas 切片，367 张素材全部可用；appId `6b35c886fae1a50015069e0c`，见 §四 |
 | 抖音小站（互动内容） | ⏳ 已上传通过处理，待门户点「投稿」 | 发布页 https://creator.douyin.com/doubridge/?task_id=7725274373472996138 | `douyin/`（Canvas 2D，Feed + 详情页双场景，包 2.28 MB） | task_id `7725274373472996138`，app_id `tt405f36e2df71f78721`，版本 0.0.1，见 §五 |
-| Google AdSense | ⏳ 待本人登录办理 | https://adsense.google.com/ | — | 站点与 `ads.txt` 已就绪，账号内「添加网站 → 验证 → 提交审核」需 Google 账号登录 |
-| Google Search Console | ⏳ 待本人登录办理 | https://search.google.com/search-console | — | 域属性 `sc-domain:funkygod.vip` 已存在（DNS TXT 验证记录在册），需在该属性下提交 `https://zhuwen.funkygod.vip/sitemap.xml` |
+| Google AdSense | ⏳ 待用户手动添加站点 | https://adsense.google.com/adsense/u/0/pub-2318476626046237/sites/list | — | 站点侧 `ads.txt`（`pub-2318476626046237`）已在线；「新增网站」动态弹层自动化点击未成功，需本人添加 `zhuwen.funkygod.vip` 并申请审核 |
+| Google Search Console | ✅ sitemap 已提交（2026-12-31） | https://search.google.com/search-console | — | 域属性 `sc-domain:funkygod.vip` 已提交 `https://zhuwen.funkygod.vip/sitemap.xml`，状态成功，已发现 2 个网页 |
 
 ## 二、个人站点（已完成）
 
@@ -70,13 +70,14 @@ taptap-cli app submit-review --dev-id 588792 --app-id 1244112 --idempotency-key 
 
 | 事项 | 入口 | 说明 |
 | --- | --- | --- |
-| AdSense 添加站点并申请审核 | https://adsense.google.com/ → 站点 → 添加网站 `zhuwen.funkygod.vip` | `ads.txt` 已在线，通常可直接完成验证；随后按提示申请审核 |
-| Search Console 提交 sitemap | https://search.google.com/search-console → 属性 `funkygod.vip`（域）→ 站点地图 → 添加 `https://zhuwen.funkygod.vip/sitemap.xml` | 域级 TXT 验证记录已存在 |
+| AdSense 添加站点并申请审核 | https://adsense.google.com/adsense/u/0/pub-2318476626046237/sites/list → 新增网站 → 填 `zhuwen.funkygod.vip` → 申请审核 | `ads.txt` 已在线，通常可直接完成验证；自动化点「新增网站」弹层未成功，需本人操作 |
+| ~~Search Console 提交 sitemap~~ | 已完成（2026-12-31，状态成功，已发现 2 个网页） | 无需再操作 |
 | TapTap 首发额度 | https://developer.taptap.cn/v3/588792/app/1244112/store/update | 额度窗口恢复后可直接提审（资料无需改动） |
 | 抖音小站投稿确认 | https://creator.douyin.com/doubridge/?task_id=7725274373472996138 | 页面内核对标题与封面、同意发布协议，点「投稿」（平台要求本人确认） |
 
 ## 七、变更记录
 
+- 2026-12-31：Search Console 域属性 `sc-domain:funkygod.vip` 已提交本作 sitemap，状态成功，已发现 2 个网页；AdSense 站点登记因弹层自动化失败转为待用户手动添加（`ads.txt` 已在线）。
 - 2026-12-31 12:2x：小红书改为雪碧图方案（73 张图集 + 运行时切片，81 个文件 7.17 MB），静态审计 PASS，preview → submit 送审成功（审核中，appId 6b35c886fae1a50015069e0c）。
 - 2026-12-31 12:2x：抖音小站 Canvas 2D 重写完成（`douyin/`），check 0 error 0 warning，上传通过处理，发布页已打开待本人点投稿。
 - 2026-12-31 12:0x：剧情再作合规微调（人头/血溅等改为非写实表述），web/play/TapTap/小红书/抖音各包同步重建。
