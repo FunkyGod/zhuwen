@@ -1,0 +1,8 @@
+{
+  "detailEntry": "scenes/detail.js",
+  "customDetailEntryButton": true,
+  "feedEnhancements": ["feed-ripples"],
+  "subPackages": [
+    { "name": "feed-ripples", "entry": "scenes/enhance.js" }
+  ]
+}

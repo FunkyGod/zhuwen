@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#1B1916">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="五代十国·朱温：单机互动图文快节奏游戏。从同州一刀降唐，到汴州受禅称帝。">
+  <title>五代十国·朱温｜乱世枭雄</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="compat.css">
+</head>
+<body>
+
+<div id="boot" style="position:fixed;inset:0;z-index:99999;background:#1B1916;color:#E9DFCB;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Songti SC','Noto Serif CJK SC',serif;transition:opacity .25s">
+  <div style="width:120px;height:120px;border:2px solid #8E2B20;display:flex;align-items:center;justify-content:center;font-size:44px;letter-spacing:0;color:#F2E8D2;background:#8E2B20">朱温</div>
+  <div style="margin-top:22px;font-size:15px;letter-spacing:3px;color:#D8C08A">五 代 十 国 · 乱 世 枭 雄</div>
+  <div style="margin-top:18px;width:180px;height:3px;background:#3A332A;overflow:hidden"><i id="boot-bar" style="display:block;height:100%;width:0;background:#B5241A"></i></div>
+  <div id="boot-tip" style="margin-top:12px;font-size:12px;color:#8E8470">整理残卷 0%</div>
+</div>
+
+<div id="app" class="app">
+  <!-- 封面 -->
+  <section id="screen-cover" class="screen cover active" aria-label="封面">
+    <img id="cover-img" class="cover-img" alt="">
+    <div class="cover-shade"></div>
+    <div class="cover-frame"></div>
+    <div class="cover-content">
+      <div class="cover-kicker"><span>五代十国</span><i></i><span>残卷手札</span></div>
+      <div class="cover-title-row">
+        <h1 class="cover-title"><span>朱</span><span>温</span></h1>
+        <div class="cover-seal" aria-hidden="true"><span>乱</span><span>世</span><span>枭</span><span>雄</span></div>
+      </div>
+      <p class="cover-sub">一刀，换一个姓</p>
+      <p class="cover-hook" id="cover-hook"></p>
+      <div class="cover-meta">
+        <span><b>60</b> 张事件卡</span>
+        <span><b>220</b> 个抉择</span>
+        <span><b>8</b> 种结局</span>
+        <span><b>30–40</b> 分钟</span>
+      </div>
+      <div class="cover-actions">
+        <button id="btn-start" class="btn-seal primary" type="button">
+          <span class="btn-main">入 帐</span>
+          <span class="btn-sub">从同州城头开始</span>
+        </button>
+        <button id="btn-resume" class="btn-seal ghost hidden" type="button">
+          <span class="btn-main">续 读</span>
+          <span class="btn-sub">回到上次的抉择</span>
+        </button>
+      </div>
+      <div class="cover-links">
+        <button id="btn-gallery" class="link-btn" type="button">结局图鉴 <span id="gallery-count">0/8</span></button>
+        <span class="link-dot">·</span>
+        <button id="btn-settings-cover" class="link-btn" type="button">设 置</button>
+        <span class="link-dot">·</span>
+        <button id="btn-about" class="link-btn" type="button">史实说明</button>
+      </div>
+      <p class="cover-note">历史骨架取自《旧五代史》《新五代史》《资治通鉴》<br>人物对白与“史臣曰”为原创拟古</p>
+    </div>
+  </section>
+
+  <!-- 游戏主屏 -->
+  <section id="screen-game" class="screen game" aria-label="游戏">
+    <img id="game-bg" class="game-bg" alt="">
+    <div class="game-shade"></div>
+    <header class="hud">
+      <div class="hud-top">
+        <button id="btn-history" class="seal-btn" type="button" aria-label="回看史书">史</button>
+        <div class="hud-title">
+          <span id="hud-act" class="hud-act">第一幕 · 同州降唐</span>
+          <span id="hud-progress" class="hud-progress">01 / 60</span>
+        </div>
+        <button id="btn-settings" class="seal-btn" type="button" aria-label="设置">设</button>
+      </div>
+      <div class="stats" id="stats"></div>
+    </header>
+
+    <div class="portrait-wrap" id="portrait-wrap">
+      <img id="portrait" class="portrait" alt="朱温">
+      <span id="portrait-label" class="portrait-label">朱温</span>
+    </div>
+
+    <div id="timer" class="timer hidden" aria-label="倒计时">
+      <svg viewBox="0 0 64 64" class="timer-svg" aria-hidden="true">
+        <circle class="timer-bg" cx="32" cy="32" r="27"></circle>
+        <circle id="timer-progress" class="timer-progress" cx="32" cy="32" r="27"></circle>
+      </svg>
+      <span id="timer-num" class="timer-num">10</span>
+      <span class="timer-script">时</span>
+    </div>
+
+    <main id="doc-panel" class="doc-panel">
+      <div class="paper-edge" aria-hidden="true"></div>
+      <div id="doc-content" class="doc-content"></div>
+    </main>
+    <div id="delta-layer" class="delta-layer" aria-hidden="true"></div>
+  </section>
+
+  <!-- 幕间 -->
+  <section id="screen-interlude" class="screen interlude" aria-label="幕间">
+    <img id="interlude-bg" class="interlude-bg" alt="">
+    <div class="interlude-shade"></div>
+    <div class="interlude-card">
+      <div class="interlude-kicker" id="interlude-kicker">第 一 幕</div>
+      <h2 id="interlude-title" class="interlude-title"></h2>
+      <div id="interlude-subtitle" class="interlude-subtitle"></div>
+      <div class="interlude-rule"></div>
+      <div id="interlude-years" class="interlude-years"></div>
+      <div id="interlude-motif" class="interlude-motif"></div>
+      <div id="interlude-msg" class="interlude-msg"></div>
+      <button id="btn-interlude" class="btn-seal primary" type="button">
+        <span class="btn-main">入 幕</span>
+        <span class="btn-sub">下一幕</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 结局 -->
+  <section id="screen-ending" class="screen ending" aria-label="结局">
+    <img id="ending-art" class="ending-art" alt="">
+    <div class="ending-shade"></div>
+    <div class="ending-scroll" id="ending-scroll">
+      <div class="ending-sheet">
+        <div class="ending-topline">
+          <span id="ending-tag" class="ending-tag"></span>
+          <span id="ending-code" class="ending-code"></span>
+        </div>
+        <div class="ending-early" id="ending-early"></div>
+        <h1 id="ending-title" class="ending-title"></h1>
+        <div id="ending-subtitle" class="ending-subtitle"></div>
+        <div id="ending-yearplace" class="ending-yearplace"></div>
+        <p id="ending-body" class="ending-body"></p>
+        <div class="ending-chronicle">
+          <span class="chronicle-seal">史臣曰</span>
+          <span id="ending-chron" class="chronicle-text"></span>
+        </div>
+        <div class="ending-align">
+          <div class="align-head">
+            <span class="align-label">历史契合度</span>
+            <span class="align-num" id="ending-align">50%</span>
+          </div>
+          <div class="align-bar"><i id="align-fill"></i></div>
+          <div class="align-note" id="ending-align-note"></div>
+        </div>
+        <div class="ending-stats" id="ending-stats"></div>
+        <div class="ending-keys" id="ending-keys"></div>
+        <div class="ending-actions">
+          <button id="btn-share-card" class="btn-seal primary" type="button">
+            <span class="btn-main">生成结局名片</span>
+            <span class="btn-sub">截图 / 保存 / 分享</span>
+          </button>
+          <button id="btn-replay" class="btn-seal ghost" type="button">
+            <span class="btn-main">再走一遭</span>
+            <span class="btn-sub">重开一局，刷另一种结局</span>
+          </button>
+          <div class="ending-sub-actions">
+            <button id="btn-ending-history" class="link-btn" type="button">回看史书</button>
+            <span class="link-dot">·</span>
+            <button id="btn-ending-gallery" class="link-btn" type="button">结局图鉴</button>
+            <span class="link-dot">·</span>
+            <button id="btn-ending-home" class="link-btn" type="button">回到封面</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 通用弹层 -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box" id="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button id="modal-close" class="seal-btn" type="button" aria-label="关闭">×</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="loading" class="loading hidden"><div class="loading-seal">朱</div><span>墨迹未干…</span></div>
+  <div id="toast" class="toast" role="status"></div>
+</div>
+
+<script src="atlas.js"></script>
+<script src="game-data.js"></script>
+<script src="engine.js"></script>
+<script src="atlas-loader.js"></script>
+</body>
+</html>

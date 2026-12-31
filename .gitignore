@@ -20,3 +20,8 @@ publish/xhs/assets/
 publish/final/
 tools/_*.jpg
 tools/_*.mjs
+# 抖音/小红书构建中间产物
+douyin/.douyin-interact-bridge-cli/
+publish/xhs-atlas/assets/
+publish/*_zhuwen.zip
+publish/xhs/preview-atlas-qr.png

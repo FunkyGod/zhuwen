@@ -1,6 +1,6 @@
 # 《五代十国·朱温》发布记录
 
-> 最后更新：2026-12-31 11:00（Asia/Shanghai）
+> 最后更新：2026-12-31 12:25（Asia/Shanghai）
 > 本文件只记录**已回读确认**的事实。「已投稿」不等于「审核通过」，「开关已开」不等于「线上生效」。
 
 ## 一、平台总览
@@ -11,8 +11,8 @@
 | GitHub 开源仓库 | ✅ 已推送 | https://github.com/FunkyGod/zhuwen | 仓库根目录 | 原画源文件（`art/assets`、`art/sheets`、`art/mobile`）与部署 zip 已排除，仅保留可运行产物与策划资料 |
 | TapTap Play（社区版） | ✅ 已上线 | https://play.taptap.com/p/uddy4p-zhu-wen-warlord | `play/`（快照 `be58c701f023c47c9f9b`，gameId `u-qbm6trx3fu`） | 内容审核通过；未申请「首页推荐」 |
 | TapTap 开发者平台（H5） | ⛔ 待提审（资料已齐、预检已过） | 资料页 https://developer.taptap.cn/v3/588792/app/1244112/store/update | `publish/taptap-pkg/` → `publish/taptap-h5-zhuwen-v3.zip`（包体 id `1084477`） | 提审被平台发布额度拦截，见 §三 |
-| 小红书小工具 | ⛔ 未送审 | — | `publish/xhs/` → `publish/xhs_zhuwen.zip`（9.28 MB / 373 个文件） | 平台限制代码包 ≤200 个文件，本作 367 张美术素材超限，见 §四 |
-| 抖音小站（互动内容） | ⛔ 未转换 | — | — | 现有实现是 DOM/HTML 图文，抖音小站要求 Canvas 2D 或游戏引擎工程，见 §五 |
+| 小红书小工具 | ⏳ 已送审（审核中） | 审核通过后在小红书搜索「五代十国·朱温」 | `publish/xhs-atlas/` → `publish/xhs_atlas_zhuwen.zip`（7.17 MB / 81 个文件） | 雪碧图方案落地：73 张图集 + 运行时 canvas 切片，367 张素材全部可用，见 §四 |
+| 抖音小站（互动内容） | ⏳ 已上传通过处理，待门户点「投稿」 | 发布页 https://creator.douyin.com/doubridge/?task_id=7725274373472996138 | `douyin/`（Canvas 2D，Feed + 详情页双场景，包 2.28 MB） | task_id `7725274373472996138`，app_id `tt405f36e2df71f78721`，版本 0.0.1，见 §五 |
 | Google AdSense | ⏳ 待本人登录办理 | https://adsense.google.com/ | — | 站点与 `ads.txt` 已就绪，账号内「添加网站 → 验证 → 提交审核」需 Google 账号登录 |
 | Google Search Console | ⏳ 待本人登录办理 | https://search.google.com/search-console | — | 域属性 `sc-domain:funkygod.vip` 已存在（DNS TXT 验证记录在册），需在该属性下提交 `https://zhuwen.funkygod.vip/sitemap.xml` |
 
@@ -47,18 +47,23 @@ taptap-cli app +readiness --dev-id 588792 --app-id 1244112 --json --with-prechec
 taptap-cli app submit-review --dev-id 588792 --app-id 1244112 --idempotency-key zw-submit-2 --yes
 ```
 
-## 四、小红书小工具
+## 四、小红书小工具（雪碧图方案已送审）
 
-- 已按容器规范产出离线包：`publish/xhs/`（入口 `index.html` 在根目录，无外链，AdSense 已移除，367 张素材重采样到 600px 宽 / WebP q52，合计 9.6 MB），`audit_artifact.py` 静态审计 **PASS（0 warning）**。
-- 代码包 `publish/xhs_zhuwen.zip`（9.28 MB，373 个文件）、图标 512×512、封面 900×1200（3:4）、简介 11 字、类目 `casual_game` 均已按规范准备；ZIP、图标、封面已上传拿到 fileId。
-- **阻塞**：`preview` 接口返回 `代码包文件数量超过 200 个上限`。本作 367 张美术素材（表情差分 120、背景 70、动作分镜 60、角色 54、道具 28、UI 19、结局 16）全部被剧本引用，无法直接删减。
-- 后续方案（二选一，任选其一即可通过）：① 图集化：把素材按 `bg/chars/props` 合并为 8–12 张雪碧图，运行时用 canvas 切片生成本地 URL；② 合成：预生成 60 张「卡面合成图」（背景 + 立绘 + 道具），替换 3 个独立图层。改造完成后重新打包、`preview` 扫码、`submit --confirm` 送审。
+- 平台硬限制：代码包 ≤200 个文件；本作 367 张素材全部被剧本引用，直接打包被拒。
+- 方案：构建期把 367 张素材打成 **73 张 2048×2048 雪碧图**（`tools/build-atlas.py`），运行时 `atlas-loader.js` 逐张解码、用 canvas 切片生成 blob URL，再把 `GAME_DATA.assetPaths[*].path` 整体换成这些 URL —— **游戏代码零改动，367 张素材全部可用**，全程离线、无外链。
+- 产物：`publish/xhs-atlas/`（81 个文件，7.79 MB），打包为 `publish/xhs_atlas_zhuwen.zip`（7.17 MB）。`audit_artifact.py` 静态审计 **PASS（0 warning）**。
+- 首屏：静态 loading 层（朱温印 + 进度），切片完成后淡出并注入 `app.js`；本机无头实测启动 5.3 s、367/367 素材切片成功、事件卡立绘与背景均解码正常、选项→朱批反馈链路正常。
+- 送审：preview 通过（预览码 `publish/xhs/preview-atlas-qr.png`），submit 返回 `submitted`；回读 `status=1 / 审核中`，appId `6b35c886fae1a50015069e0c`，版本 1.0.0，类目 casual_game，`payAbility.payMode=0`（免费）。
+- 赞赏：CLI 的 `rewardAbility` 仅接受空对象且不下发（平台侧开关），当前 `rewardEnabled=false`；如需开启自愿赞赏，审核通过后在小红书创作者后台开启（不影响免费游玩，无付费门槛）。
 
-## 五、抖音小站（互动内容）
+## 五、抖音小站（互动内容，Canvas 2D 重写完成）
 
-- 现状：现有实现为 DOM + CSS 的互动图文（`web/`），抖音小站的互动内容要求 Feed 与详情页拆分、`dy` SDK 接入安全区/首屏就绪/云存档，并以 Canvas 2D 或 Three.js 承接核心渲染；DOM 页面属于「待转换确认」入口，需重写渲染层，不能直接打包。
-- 已尝试的可行路径：`play/` 里的 TapTap Play 适配层（存档走宿主 store、自动演示、安全区）已证明这套协议可复用；抖音侧需要把卡片渲染迁到 Canvas 2D（约 500–700 行），再走 `check → preview → upload → publish`。
-- 本次未执行该重写，避免在未验证的画布版本上占用平台投稿机会（每个互动内容仅能投稿一次）。
+- 适配目录 `douyin/`（保留 `web/` 原件）：用官方 `template` 生成 Canvas 2D 竖屏工程骨架，保留其 `douyin-interact-bridge-sdk.js`、安全区布局、`dy.onLifecycleChange` 生命周期、`dy.deferFeedReady()` 首屏就绪、场景资源域（`asset-scope.js`）与字体加载。
+- 双场景：`scenes/feed.js`（沉浸流：标题 + 开场白 + 首个事件卡四选一 → 原位显示代价 → 自绘「入帐」入口）与 `scenes/detail.js`（详情页：60 张事件卡、限时卡倒计时、朱批代价、幕间结算、8 个结局、重开）。两者共用 `web/engine.js`（原样复用已测逻辑）与 `data/story.js`（由 `src/data/story.json` 生成）。
+- 素材：按幕取章节背景（10 张）+ 结局卡 8 张 + 朱温立绘 3 张，540/480 宽 JPEG，共 24 张 1.34 MB；字体用 `pyftsubset` 把 Noto Sans SC 裁到本作 2099 个字形（940 KB），避免中文方框。
+- 自检：`check` **ok=true，errors=0，warnings=0**，产物 2.67 MB；本机无头实测 Feed→点选项→朱批→入帐→详情页→选项→朱批→继续→下一张（含 9 秒限时卡）全链路正常。
+- 上传：`upload` 成功，平台处理通过（"互动内容包已通过平台处理"），task_id `7725274373472996138`，app_id `tt405f36e2df71f78721`，版本 0.0.1，包 2.28 MB，首屏样式审核截图已生成。
+- 待办：`publish` 已打开发布页（https://creator.douyin.com/doubridge/?task_id=7725274373472996138），页面内核对标题/封面并同意发布协议后点「投稿」——这是平台规定的本人确认点；投稿后 `status` 可查进度。每个互动内容只能投稿一次。
 
 ## 六、需要用户本人操作
 
@@ -67,9 +72,13 @@ taptap-cli app submit-review --dev-id 588792 --app-id 1244112 --idempotency-key 
 | AdSense 添加站点并申请审核 | https://adsense.google.com/ → 站点 → 添加网站 `zhuwen.funkygod.vip` | `ads.txt` 已在线，通常可直接完成验证；随后按提示申请审核 |
 | Search Console 提交 sitemap | https://search.google.com/search-console → 属性 `funkygod.vip`（域）→ 站点地图 → 添加 `https://zhuwen.funkygod.vip/sitemap.xml` | 域级 TXT 验证记录已存在 |
 | TapTap 首发额度 | https://developer.taptap.cn/v3/588792/app/1244112/store/update | 额度窗口恢复后可直接提审（资料无需改动） |
+| 抖音小站投稿确认 | https://creator.douyin.com/doubridge/?task_id=7725274373472996138 | 页面内核对标题与封面、同意发布协议，点「投稿」（平台要求本人确认） |
 
 ## 七、变更记录
 
+- 2026-12-31 12:2x：小红书改为雪碧图方案（73 张图集 + 运行时切片，81 个文件 7.17 MB），静态审计 PASS，preview → submit 送审成功（审核中，appId 6b35c886fae1a50015069e0c）。
+- 2026-12-31 12:2x：抖音小站 Canvas 2D 重写完成（`douyin/`），check 0 error 0 warning，上传通过处理，发布页已打开待本人点投稿。
+- 2026-12-31 12:0x：剧情再作合规微调（人头/血溅等改为非写实表述），web/play/TapTap/小红书/抖音各包同步重建。
 - 2026-12-31：剧情合规微调（去除写实血腥描写，改为非写实意象）：蔡州雪夜、阵前木架、白马驿等处措辞替换；`web/`、`play/`、TapTap 包与小红书包同步重建。
 - 2026-12-31：新增 `play/`（TapTap Play 适配：`play-shim.js` 宿主协议、`play.css` 安全区、`game.json`、`locales/`），Play 社区版上线。
 - 2026-12-31：站点上线 Cloudflare Pages，含 AdSense 脚本与 `ads.txt` / sitemap / 隐私页。
