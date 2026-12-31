@@ -25,3 +25,6 @@ douyin/.douyin-interact-bridge-cli/
 publish/xhs-atlas/assets/
 publish/*_zhuwen.zip
 publish/xhs/preview-atlas-qr.png
+# 抖音发布排查证据与临时 profile
+publish/_chromeprofile/
+publish/desktop.png
