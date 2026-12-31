@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "ending": "e8",
+  "selectionOrder": [
+    "dread",
+    "troops"
+  ],
+  "checkpointCards": [
+    "a1_12",
+    "a2_12",
+    "a3_12",
+    "a4_07"
+  ],
+  "variants": [
+    {
+      "asset_id": "END-e8-a1-troops",
+      "path": "assets/结局卡/END-e8-a1-troops.png",
+      "checkpointAfterAct": 1,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    },
+    {
+      "asset_id": "END-e8-a2-troops",
+      "path": "assets/结局卡/END-e8-a2-troops.png",
+      "checkpointAfterAct": 2,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    },
+    {
+      "asset_id": "END-e8-a3-troops",
+      "path": "assets/结局卡/END-e8-a3-troops.png",
+      "checkpointAfterAct": 3,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    },
+    {
+      "asset_id": "END-e8-a4-troops",
+      "path": "assets/结局卡/END-e8-a4-troops.png",
+      "checkpointAfterAct": 4,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    },
+    {
+      "asset_id": "END-e8-a1-dread",
+      "path": "assets/结局卡/END-e8-a1-dread.png",
+      "checkpointAfterAct": 1,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    },
+    {
+      "asset_id": "END-e8-a2-dread",
+      "path": "assets/结局卡/END-e8-a2-dread.png",
+      "checkpointAfterAct": 2,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    },
+    {
+      "asset_id": "END-e8-a3-dread",
+      "path": "assets/结局卡/END-e8-a3-dread.png",
+      "checkpointAfterAct": 3,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    },
+    {
+      "asset_id": "END-e8-a4-dread",
+      "path": "assets/结局卡/END-e8-a4-dread.png",
+      "checkpointAfterAct": 4,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    }
+  ],
+  "defaultAsset": "END-e8",
+  "defaultRequires": {
+    "flagsAll": [
+      "emperor"
+    ]
+  },
+  "note": "提前结局只按现有幕末检查规则选图。钱粮≤10目前只扣兵势8，并不直接判死。错误选项不必立即结束游戏。此次只交付资源与选择约定，未修改剧情或游戏逻辑。"
+}

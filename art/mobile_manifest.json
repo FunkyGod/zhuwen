@@ -1,0 +1,4390 @@
+{
+  "version": 1,
+  "note": "图片按需加载。竖屏构图完整保留，文字与按钮放在空白区。WebP 为发布用，PNG 为美术参考。",
+  "assets": [
+    {
+      "asset_id": "BG-CH01-MAIN",
+      "path": "mobile/背景/BG-CH01-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 133026,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH02-MAIN",
+      "path": "mobile/背景/BG-CH02-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 169136,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH03-MAIN",
+      "path": "mobile/背景/BG-CH03-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 133334,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH04-MAIN",
+      "path": "mobile/背景/BG-CH04-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 143024,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH05-MAIN",
+      "path": "mobile/背景/BG-CH05-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 149496,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH06-MAIN",
+      "path": "mobile/背景/BG-CH06-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 169176,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH07-MAIN",
+      "path": "mobile/背景/BG-CH07-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 150040,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH08-MAIN",
+      "path": "mobile/背景/BG-CH08-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 150472,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH09-MAIN",
+      "path": "mobile/背景/BG-CH09-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 138544,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-CH10-MAIN",
+      "path": "mobile/背景/BG-CH10-MAIN.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 125688,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_01",
+      "path": "mobile/背景/BG-a1_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 79706,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_02",
+      "path": "mobile/背景/BG-a1_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 78260,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_03",
+      "path": "mobile/背景/BG-a1_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 90466,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_04",
+      "path": "mobile/背景/BG-a1_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 71294,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_05",
+      "path": "mobile/背景/BG-a1_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 88054,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_06",
+      "path": "mobile/背景/BG-a1_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 75534,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_07",
+      "path": "mobile/背景/BG-a1_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 86854,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_08",
+      "path": "mobile/背景/BG-a1_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 82094,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_09",
+      "path": "mobile/背景/BG-a1_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 90700,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_10",
+      "path": "mobile/背景/BG-a1_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 88218,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_11",
+      "path": "mobile/背景/BG-a1_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 63146,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a1_12",
+      "path": "mobile/背景/BG-a1_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 83796,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_01",
+      "path": "mobile/背景/BG-a2_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 89804,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_07",
+      "path": "mobile/背景/BG-a2_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 91016,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_08",
+      "path": "mobile/背景/BG-a2_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 74510,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_09",
+      "path": "mobile/背景/BG-a2_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 66302,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_02",
+      "path": "mobile/背景/BG-a2_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 79704,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_10",
+      "path": "mobile/背景/BG-a2_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 71588,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_03",
+      "path": "mobile/背景/BG-a2_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 90610,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_11",
+      "path": "mobile/背景/BG-a2_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 103794,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_04",
+      "path": "mobile/背景/BG-a2_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 81890,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_05",
+      "path": "mobile/背景/BG-a2_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 84714,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_06",
+      "path": "mobile/背景/BG-a2_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 89474,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a2_12",
+      "path": "mobile/背景/BG-a2_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 83164,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_01",
+      "path": "mobile/背景/BG-a3_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 75042,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_07",
+      "path": "mobile/背景/BG-a3_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 102670,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_08",
+      "path": "mobile/背景/BG-a3_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 79326,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_02",
+      "path": "mobile/背景/BG-a3_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 114360,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_09",
+      "path": "mobile/背景/BG-a3_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 100454,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_03",
+      "path": "mobile/背景/BG-a3_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 100010,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_10",
+      "path": "mobile/背景/BG-a3_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 98362,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_04",
+      "path": "mobile/背景/BG-a3_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 92034,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_11",
+      "path": "mobile/背景/BG-a3_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 93184,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_05",
+      "path": "mobile/背景/BG-a3_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 95792,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_06",
+      "path": "mobile/背景/BG-a3_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 98838,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a3_12",
+      "path": "mobile/背景/BG-a3_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 94650,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_01",
+      "path": "mobile/背景/BG-a4_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 85510,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_02",
+      "path": "mobile/背景/BG-a4_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 106874,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_03",
+      "path": "mobile/背景/BG-a4_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 112708,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_08",
+      "path": "mobile/背景/BG-a4_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 89956,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_04",
+      "path": "mobile/背景/BG-a4_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 110112,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_09",
+      "path": "mobile/背景/BG-a4_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 97260,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_05",
+      "path": "mobile/背景/BG-a4_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 76900,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_10",
+      "path": "mobile/背景/BG-a4_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 91146,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_11",
+      "path": "mobile/背景/BG-a4_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 68654,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_06",
+      "path": "mobile/背景/BG-a4_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 78816,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_12",
+      "path": "mobile/背景/BG-a4_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 92554,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a4_07",
+      "path": "mobile/背景/BG-a4_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 88818,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_01",
+      "path": "mobile/背景/BG-a5_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 94214,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_06",
+      "path": "mobile/背景/BG-a5_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 91906,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_07",
+      "path": "mobile/背景/BG-a5_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 98992,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_02",
+      "path": "mobile/背景/BG-a5_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 84306,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_08",
+      "path": "mobile/背景/BG-a5_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 99546,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_03",
+      "path": "mobile/背景/BG-a5_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 76552,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_09",
+      "path": "mobile/背景/BG-a5_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 95264,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_04",
+      "path": "mobile/背景/BG-a5_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 71712,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_10",
+      "path": "mobile/背景/BG-a5_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 64634,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_11",
+      "path": "mobile/背景/BG-a5_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 54878,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_12",
+      "path": "mobile/背景/BG-a5_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 89602,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "BG-a5_05",
+      "path": "mobile/背景/BG-a5_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 63678,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-zhuwen_young",
+      "path": "mobile/人物/CHAR-zhuwen_young.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 106206,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-01",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 66498,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-02",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 67022,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-03",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 67976,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-04",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 49778,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-05",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45580,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-06",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47510,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-07",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 48062,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_young-08",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_young-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 46984,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-zhuwen_young-01",
+      "path": "mobile/人物/POSE-zhuwen_young-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 58998,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-zhuwen_young-02",
+      "path": "mobile/人物/POSE-zhuwen_young-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 55682,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-zhuwen_prime",
+      "path": "mobile/人物/CHAR-zhuwen_prime.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 118222,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-01",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 71690,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-02",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 73534,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-03",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 71994,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-04",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45480,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-05",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47506,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-06",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47214,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-07",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45594,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_prime-08",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_prime-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47390,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-zhuwen_prime-01",
+      "path": "mobile/人物/POSE-zhuwen_prime-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 57592,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-zhuwen_prime-02",
+      "path": "mobile/人物/POSE-zhuwen_prime-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 61258,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-zhuwen_old",
+      "path": "mobile/人物/CHAR-zhuwen_old.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 116684,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-01",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 73570,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-02",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 73682,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-03",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 72896,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-04",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 46186,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-05",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 46570,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-06",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47840,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-07",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45724,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhuwen_old-08",
+      "path": "mobile/人物表情差分/EXPR-zhuwen_old-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45712,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-zhuwen_old-01",
+      "path": "mobile/人物/POSE-zhuwen_old-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 58736,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-zhuwen_old-02",
+      "path": "mobile/人物/POSE-zhuwen_old-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 57858,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-jingxiang",
+      "path": "mobile/人物/CHAR-jingxiang.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 95780,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-jingxiang-01",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45960,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-jingxiang-02",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45990,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-jingxiang-03",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 46156,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-jingxiang-04",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45524,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-jingxiang-05",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 44300,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-jingxiang-06",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45370,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-jingxiang-07",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47214,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-jingxiang-08",
+      "path": "mobile/人物表情差分/EXPR-jingxiang-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 45048,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-jingxiang-01",
+      "path": "mobile/人物/POSE-jingxiang-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47030,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-jingxiang-02",
+      "path": "mobile/人物/POSE-jingxiang-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 44466,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-likeyong",
+      "path": "mobile/人物/CHAR-likeyong.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 116584,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-likeyong-01",
+      "path": "mobile/人物表情差分/EXPR-likeyong-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50210,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-likeyong-02",
+      "path": "mobile/人物表情差分/EXPR-likeyong-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 58292,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-likeyong-03",
+      "path": "mobile/人物表情差分/EXPR-likeyong-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 55394,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-likeyong-04",
+      "path": "mobile/人物表情差分/EXPR-likeyong-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50482,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-likeyong-05",
+      "path": "mobile/人物表情差分/EXPR-likeyong-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 53450,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-likeyong-06",
+      "path": "mobile/人物表情差分/EXPR-likeyong-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 52116,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-likeyong-07",
+      "path": "mobile/人物表情差分/EXPR-likeyong-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 54912,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-likeyong-08",
+      "path": "mobile/人物表情差分/EXPR-likeyong-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 58980,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-likeyong-01",
+      "path": "mobile/人物/POSE-likeyong-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 74572,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-likeyong-02",
+      "path": "mobile/人物/POSE-likeyong-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 70570,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-zhangshi",
+      "path": "mobile/人物/CHAR-zhangshi.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 91252,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-zhangshi-01",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 40734,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhangshi-02",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 36704,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhangshi-03",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 36310,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhangshi-04",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 34544,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhangshi-05",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 36372,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhangshi-06",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 37262,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhangshi-07",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 38230,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-zhangshi-08",
+      "path": "mobile/人物表情差分/EXPR-zhangshi-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 40902,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-zhangshi-01",
+      "path": "mobile/人物/POSE-zhangshi-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 53598,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-zhangshi-02",
+      "path": "mobile/人物/POSE-zhangshi-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 68696,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-lizhu",
+      "path": "mobile/人物/CHAR-lizhu.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 110256,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-lizhu-01",
+      "path": "mobile/人物表情差分/EXPR-lizhu-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41898,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhu-02",
+      "path": "mobile/人物表情差分/EXPR-lizhu-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 43584,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhu-03",
+      "path": "mobile/人物表情差分/EXPR-lizhu-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41420,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhu-04",
+      "path": "mobile/人物表情差分/EXPR-lizhu-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41862,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhu-05",
+      "path": "mobile/人物表情差分/EXPR-lizhu-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41678,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhu-06",
+      "path": "mobile/人物表情差分/EXPR-lizhu-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 43438,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhu-07",
+      "path": "mobile/人物表情差分/EXPR-lizhu-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42450,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhu-08",
+      "path": "mobile/人物表情差分/EXPR-lizhu-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42124,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-lizhu-01",
+      "path": "mobile/人物/POSE-lizhu-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 65116,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-lizhu-02",
+      "path": "mobile/人物/POSE-lizhu-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 61176,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-yougui",
+      "path": "mobile/人物/CHAR-yougui.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 108324,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-yougui-01",
+      "path": "mobile/人物表情差分/EXPR-yougui-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42860,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-yougui-02",
+      "path": "mobile/人物表情差分/EXPR-yougui-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41800,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-yougui-03",
+      "path": "mobile/人物表情差分/EXPR-yougui-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41922,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-yougui-04",
+      "path": "mobile/人物表情差分/EXPR-yougui-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 40288,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-yougui-05",
+      "path": "mobile/人物表情差分/EXPR-yougui-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42948,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-yougui-06",
+      "path": "mobile/人物表情差分/EXPR-yougui-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42762,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-yougui-07",
+      "path": "mobile/人物表情差分/EXPR-yougui-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 44726,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-yougui-08",
+      "path": "mobile/人物表情差分/EXPR-yougui-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42338,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-yougui-01",
+      "path": "mobile/人物/POSE-yougui-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 60298,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-yougui-02",
+      "path": "mobile/人物/POSE-yougui-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 57360,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-youzhen",
+      "path": "mobile/人物/CHAR-youzhen.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 70910,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-youzhen-01",
+      "path": "mobile/人物表情差分/EXPR-youzhen-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 48574,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-youzhen-02",
+      "path": "mobile/人物表情差分/EXPR-youzhen-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47512,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-youzhen-03",
+      "path": "mobile/人物表情差分/EXPR-youzhen-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 48210,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-youzhen-04",
+      "path": "mobile/人物表情差分/EXPR-youzhen-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 43174,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-youzhen-05",
+      "path": "mobile/人物表情差分/EXPR-youzhen-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47274,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-youzhen-06",
+      "path": "mobile/人物表情差分/EXPR-youzhen-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 47274,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-youzhen-07",
+      "path": "mobile/人物表情差分/EXPR-youzhen-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 46292,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-youzhen-08",
+      "path": "mobile/人物表情差分/EXPR-youzhen-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 44492,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-youzhen-01",
+      "path": "mobile/人物/POSE-youzhen-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 81306,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-youzhen-02",
+      "path": "mobile/人物/POSE-youzhen-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 83296,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-lizhen",
+      "path": "mobile/人物/CHAR-lizhen.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 55958,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-lizhen-01",
+      "path": "mobile/人物表情差分/EXPR-lizhen-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 35238,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhen-02",
+      "path": "mobile/人物表情差分/EXPR-lizhen-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42100,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhen-03",
+      "path": "mobile/人物表情差分/EXPR-lizhen-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41410,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhen-04",
+      "path": "mobile/人物表情差分/EXPR-lizhen-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 34492,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhen-05",
+      "path": "mobile/人物表情差分/EXPR-lizhen-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41732,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhen-06",
+      "path": "mobile/人物表情差分/EXPR-lizhen-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41062,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhen-07",
+      "path": "mobile/人物表情差分/EXPR-lizhen-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 43762,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-lizhen-08",
+      "path": "mobile/人物表情差分/EXPR-lizhen-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 32706,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-lizhen-01",
+      "path": "mobile/人物/POSE-lizhen-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 68528,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-lizhen-02",
+      "path": "mobile/人物/POSE-lizhen-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 76120,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-wangchongrong",
+      "path": "mobile/人物/CHAR-wangchongrong.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 80926,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-01",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51184,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-02",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51134,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-03",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50182,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-04",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 48616,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-05",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50978,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-06",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51154,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-07",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 49528,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-wangchongrong-08",
+      "path": "mobile/人物表情差分/EXPR-wangchongrong-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 49048,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-wangchongrong-01",
+      "path": "mobile/人物/POSE-wangchongrong-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 90284,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-wangchongrong-02",
+      "path": "mobile/人物/POSE-wangchongrong-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 85970,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "CHAR-qinzongquan",
+      "path": "mobile/人物/CHAR-qinzongquan.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 80534,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-01",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41876,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-02",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42340,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-03",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42326,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-04",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 41390,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-05",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-05.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42074,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-06",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-06.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42006,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-07",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-07.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42100,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-qinzongquan-08",
+      "path": "mobile/人物表情差分/EXPR-qinzongquan-08.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 42014,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-qinzongquan-01",
+      "path": "mobile/人物/POSE-qinzongquan-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 84686,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-qinzongquan-02",
+      "path": "mobile/人物/POSE-qinzongquan-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 79424,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "GRP-grp_satuo",
+      "path": "mobile/人物/GRP-grp_satuo.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 32112,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-grp_satuo-01",
+      "path": "mobile/人物表情差分/EXPR-grp_satuo-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 59250,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_satuo-02",
+      "path": "mobile/人物表情差分/EXPR-grp_satuo-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 57750,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_satuo-03",
+      "path": "mobile/人物表情差分/EXPR-grp_satuo-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 57344,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_satuo-04",
+      "path": "mobile/人物表情差分/EXPR-grp_satuo-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 54258,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-grp_satuo-01",
+      "path": "mobile/人物/POSE-grp_satuo-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 33562,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-grp_satuo-02",
+      "path": "mobile/人物/POSE-grp_satuo-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 33404,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "GRP-grp_xuanwu",
+      "path": "mobile/人物/GRP-grp_xuanwu.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 31268,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-grp_xuanwu-01",
+      "path": "mobile/人物表情差分/EXPR-grp_xuanwu-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 54500,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_xuanwu-02",
+      "path": "mobile/人物表情差分/EXPR-grp_xuanwu-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 57754,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_xuanwu-03",
+      "path": "mobile/人物表情差分/EXPR-grp_xuanwu-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51896,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_xuanwu-04",
+      "path": "mobile/人物表情差分/EXPR-grp_xuanwu-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50608,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-grp_xuanwu-01",
+      "path": "mobile/人物/POSE-grp_xuanwu-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 32542,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-grp_xuanwu-02",
+      "path": "mobile/人物/POSE-grp_xuanwu-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 30990,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "GRP-grp_eunuch",
+      "path": "mobile/人物/GRP-grp_eunuch.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 22652,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-grp_eunuch-01",
+      "path": "mobile/人物表情差分/EXPR-grp_eunuch-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50330,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_eunuch-02",
+      "path": "mobile/人物表情差分/EXPR-grp_eunuch-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 49168,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_eunuch-03",
+      "path": "mobile/人物表情差分/EXPR-grp_eunuch-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 48644,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_eunuch-04",
+      "path": "mobile/人物表情差分/EXPR-grp_eunuch-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 52166,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-grp_eunuch-01",
+      "path": "mobile/人物/POSE-grp_eunuch-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 28886,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-grp_eunuch-02",
+      "path": "mobile/人物/POSE-grp_eunuch-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 29468,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "GRP-grp_qingliu",
+      "path": "mobile/人物/GRP-grp_qingliu.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 23442,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-grp_qingliu-01",
+      "path": "mobile/人物表情差分/EXPR-grp_qingliu-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50446,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_qingliu-02",
+      "path": "mobile/人物表情差分/EXPR-grp_qingliu-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51458,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_qingliu-03",
+      "path": "mobile/人物表情差分/EXPR-grp_qingliu-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51084,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_qingliu-04",
+      "path": "mobile/人物表情差分/EXPR-grp_qingliu-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51890,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-grp_qingliu-01",
+      "path": "mobile/人物/POSE-grp_qingliu-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 43542,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-grp_qingliu-02",
+      "path": "mobile/人物/POSE-grp_qingliu-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47816,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "GRP-grp_caizhou",
+      "path": "mobile/人物/GRP-grp_caizhou.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 43958,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-grp_caizhou-01",
+      "path": "mobile/人物表情差分/EXPR-grp_caizhou-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 54092,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_caizhou-02",
+      "path": "mobile/人物表情差分/EXPR-grp_caizhou-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 52494,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_caizhou-03",
+      "path": "mobile/人物表情差分/EXPR-grp_caizhou-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 53158,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_caizhou-04",
+      "path": "mobile/人物表情差分/EXPR-grp_caizhou-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50804,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-grp_caizhou-01",
+      "path": "mobile/人物/POSE-grp_caizhou-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47066,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-grp_caizhou-02",
+      "path": "mobile/人物/POSE-grp_caizhou-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 48894,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "GRP-grp_refugees",
+      "path": "mobile/人物/GRP-grp_refugees.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 42994,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "EXPR-grp_refugees-01",
+      "path": "mobile/人物表情差分/EXPR-grp_refugees-01.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 52672,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_refugees-02",
+      "path": "mobile/人物表情差分/EXPR-grp_refugees-02.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 50536,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_refugees-03",
+      "path": "mobile/人物表情差分/EXPR-grp_refugees-03.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51980,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "EXPR-grp_refugees-04",
+      "path": "mobile/人物表情差分/EXPR-grp_refugees-04.webp",
+      "width": 512,
+      "height": 512,
+      "bytes": 51902,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "POSE-grp_refugees-01",
+      "path": "mobile/人物/POSE-grp_refugees-01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 49688,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "POSE-grp_refugees-02",
+      "path": "mobile/人物/POSE-grp_refugees-02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 46338,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "PROP-prop_blood_petition",
+      "path": "mobile/道具/PROP-prop_blood_petition.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 35374,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_edict_quanzhong",
+      "path": "mobile/道具/PROP-prop_edict_quanzhong.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 35056,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_blood_edict",
+      "path": "mobile/道具/PROP-prop_blood_edict.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 27388,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_military_report",
+      "path": "mobile/道具/PROP-prop_military_report.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 43994,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_dispatch_tube",
+      "path": "mobile/道具/PROP-prop_dispatch_tube.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 45646,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_seating_chart",
+      "path": "mobile/道具/PROP-prop_seating_chart.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 56008,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_oath_zhuxuan",
+      "path": "mobile/道具/PROP-prop_oath_zhuxuan.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 62166,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_grain_ledger",
+      "path": "mobile/道具/PROP-prop_grain_ledger.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 55996,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_capture_list",
+      "path": "mobile/道具/PROP-prop_capture_list.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 66848,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_arrest_list",
+      "path": "mobile/道具/PROP-prop_arrest_list.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 48522,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_memorial_promotion",
+      "path": "mobile/道具/PROP-prop_memorial_promotion.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 58324,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_abdication_edict",
+      "path": "mobile/道具/PROP-prop_abdication_edict.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 65452,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_imperial_seal",
+      "path": "mobile/道具/PROP-prop_imperial_seal.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 25650,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_quanzhong_seal",
+      "path": "mobile/道具/PROP-prop_quanzhong_seal.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 22934,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_zhang_hairpin",
+      "path": "mobile/道具/PROP-prop_zhang_hairpin.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 9312,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_zhang_letter",
+      "path": "mobile/道具/PROP-prop_zhang_letter.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 28080,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_zhang_map",
+      "path": "mobile/道具/PROP-prop_zhang_map.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 67920,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_zhu_sword",
+      "path": "mobile/道具/PROP-prop_zhu_sword.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 24386,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_xuanwu_spear",
+      "path": "mobile/道具/PROP-prop_xuanwu_spear.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 61642,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_mounted_armor",
+      "path": "mobile/道具/PROP-prop_mounted_armor.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 44690,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_mianliu",
+      "path": "mobile/道具/PROP-prop_mianliu.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 33256,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_dragon_robe",
+      "path": "mobile/道具/PROP-prop_dragon_robe.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 41660,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_lamp",
+      "path": "mobile/道具/PROP-prop_lamp.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 37754,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_wine_set",
+      "path": "mobile/道具/PROP-prop_wine_set.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 40992,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_bowl",
+      "path": "mobile/道具/PROP-prop_bowl.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 30694,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_saddle",
+      "path": "mobile/道具/PROP-prop_saddle.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 57652,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_bell",
+      "path": "mobile/道具/PROP-prop_bell.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 60914,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "PROP-prop_tax_token",
+      "path": "mobile/道具/PROP-prop_tax_token.webp",
+      "width": 720,
+      "height": 540,
+      "bytes": 56596,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "SHOT-a1_01",
+      "path": "mobile/动作分镜/SHOT-a1_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 62684,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_02",
+      "path": "mobile/动作分镜/SHOT-a1_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 37828,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_03",
+      "path": "mobile/动作分镜/SHOT-a1_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 40836,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_04",
+      "path": "mobile/动作分镜/SHOT-a1_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 39688,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_05",
+      "path": "mobile/动作分镜/SHOT-a1_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 57922,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_06",
+      "path": "mobile/动作分镜/SHOT-a1_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 58280,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_07",
+      "path": "mobile/动作分镜/SHOT-a1_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 34886,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_08",
+      "path": "mobile/动作分镜/SHOT-a1_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 39664,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_09",
+      "path": "mobile/动作分镜/SHOT-a1_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 61130,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_10",
+      "path": "mobile/动作分镜/SHOT-a1_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 41366,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_11",
+      "path": "mobile/动作分镜/SHOT-a1_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 36468,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a1_12",
+      "path": "mobile/动作分镜/SHOT-a1_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 64976,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_01",
+      "path": "mobile/动作分镜/SHOT-a2_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 36704,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_07",
+      "path": "mobile/动作分镜/SHOT-a2_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 40210,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_08",
+      "path": "mobile/动作分镜/SHOT-a2_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 40118,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_09",
+      "path": "mobile/动作分镜/SHOT-a2_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 56140,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_02",
+      "path": "mobile/动作分镜/SHOT-a2_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 62126,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_10",
+      "path": "mobile/动作分镜/SHOT-a2_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 54254,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_03",
+      "path": "mobile/动作分镜/SHOT-a2_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 66264,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_11",
+      "path": "mobile/动作分镜/SHOT-a2_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 40082,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_04",
+      "path": "mobile/动作分镜/SHOT-a2_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 39306,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_05",
+      "path": "mobile/动作分镜/SHOT-a2_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 49624,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_06",
+      "path": "mobile/动作分镜/SHOT-a2_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47488,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a2_12",
+      "path": "mobile/动作分镜/SHOT-a2_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 48060,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_01",
+      "path": "mobile/动作分镜/SHOT-a3_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 46922,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_07",
+      "path": "mobile/动作分镜/SHOT-a3_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47538,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_08",
+      "path": "mobile/动作分镜/SHOT-a3_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 46428,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_02",
+      "path": "mobile/动作分镜/SHOT-a3_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 50750,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_09",
+      "path": "mobile/动作分镜/SHOT-a3_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47954,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_03",
+      "path": "mobile/动作分镜/SHOT-a3_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 67892,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_10",
+      "path": "mobile/动作分镜/SHOT-a3_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 56686,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_04",
+      "path": "mobile/动作分镜/SHOT-a3_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 44288,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_11",
+      "path": "mobile/动作分镜/SHOT-a3_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 44416,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_05",
+      "path": "mobile/动作分镜/SHOT-a3_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 45036,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_06",
+      "path": "mobile/动作分镜/SHOT-a3_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 50184,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a3_12",
+      "path": "mobile/动作分镜/SHOT-a3_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 48308,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_01",
+      "path": "mobile/动作分镜/SHOT-a4_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 55798,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_02",
+      "path": "mobile/动作分镜/SHOT-a4_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 48552,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_03",
+      "path": "mobile/动作分镜/SHOT-a4_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 51668,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_08",
+      "path": "mobile/动作分镜/SHOT-a4_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47744,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_04",
+      "path": "mobile/动作分镜/SHOT-a4_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 49996,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_09",
+      "path": "mobile/动作分镜/SHOT-a4_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 60406,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_05",
+      "path": "mobile/动作分镜/SHOT-a4_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 54566,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_10",
+      "path": "mobile/动作分镜/SHOT-a4_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 49754,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_11",
+      "path": "mobile/动作分镜/SHOT-a4_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 39210,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_06",
+      "path": "mobile/动作分镜/SHOT-a4_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 50432,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_12",
+      "path": "mobile/动作分镜/SHOT-a4_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 56498,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a4_07",
+      "path": "mobile/动作分镜/SHOT-a4_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 74182,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_01",
+      "path": "mobile/动作分镜/SHOT-a5_01.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 86344,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_06",
+      "path": "mobile/动作分镜/SHOT-a5_06.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 55946,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_07",
+      "path": "mobile/动作分镜/SHOT-a5_07.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 70292,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_02",
+      "path": "mobile/动作分镜/SHOT-a5_02.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 47572,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_08",
+      "path": "mobile/动作分镜/SHOT-a5_08.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 50464,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_03",
+      "path": "mobile/动作分镜/SHOT-a5_03.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 46202,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_09",
+      "path": "mobile/动作分镜/SHOT-a5_09.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 75878,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_04",
+      "path": "mobile/动作分镜/SHOT-a5_04.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 74074,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_10",
+      "path": "mobile/动作分镜/SHOT-a5_10.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 64952,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_11",
+      "path": "mobile/动作分镜/SHOT-a5_11.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 48102,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_12",
+      "path": "mobile/动作分镜/SHOT-a5_12.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 62964,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "SHOT-a5_05",
+      "path": "mobile/动作分镜/SHOT-a5_05.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 76504,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e1",
+      "path": "mobile/结局卡/END-e1.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 99590,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e2",
+      "path": "mobile/结局卡/END-e2.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 101730,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e3",
+      "path": "mobile/结局卡/END-e3.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 98442,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e4",
+      "path": "mobile/结局卡/END-e4.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 98876,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e5",
+      "path": "mobile/结局卡/END-e5.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 89600,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e6",
+      "path": "mobile/结局卡/END-e6.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 94368,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e7",
+      "path": "mobile/结局卡/END-e7.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 91566,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8",
+      "path": "mobile/结局卡/END-e8.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 103938,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_blood_petition",
+      "path": "mobile/UI/UI-ui_blood_petition.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 115774,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_edict",
+      "path": "mobile/UI/UI-ui_edict.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 91518,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_military_report",
+      "path": "mobile/UI/UI-ui_military_report.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 110962,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_dispatch",
+      "path": "mobile/UI/UI-ui_dispatch.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 102288,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_banquet_seating",
+      "path": "mobile/UI/UI-ui_banquet_seating.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 78528,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_letter",
+      "path": "mobile/UI/UI-ui_letter.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 69976,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_oath",
+      "path": "mobile/UI/UI-ui_oath.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 82712,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_ledger",
+      "path": "mobile/UI/UI-ui_ledger.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 94492,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_capture_list",
+      "path": "mobile/UI/UI-ui_capture_list.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 92008,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_arrest_list",
+      "path": "mobile/UI/UI-ui_arrest_list.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 76928,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_memorial",
+      "path": "mobile/UI/UI-ui_memorial.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 79478,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_imperial_edict",
+      "path": "mobile/UI/UI-ui_imperial_edict.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 110150,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_blood_edict",
+      "path": "mobile/UI/UI-ui_blood_edict.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 122504,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_last_will",
+      "path": "mobile/UI/UI-ui_last_will.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 81248,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_hud_stats",
+      "path": "mobile/UI/UI-ui_hud_stats.webp",
+      "width": 591,
+      "height": 1280,
+      "bytes": 15690,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "UI-ui_timer_ring",
+      "path": "mobile/UI/UI-ui_timer_ring.webp",
+      "width": 591,
+      "height": 1280,
+      "bytes": 11420,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "UI-ui_choice_button",
+      "path": "mobile/UI/UI-ui_choice_button.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 21746,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_reveal_note",
+      "path": "mobile/UI/UI-ui_reveal_note.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 70228,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "UI-ui_share_card_base",
+      "path": "mobile/UI/UI-ui_share_card_base.webp",
+      "width": 591,
+      "height": 1280,
+      "bytes": 58114,
+      "layout": "native-ratio",
+      "safeArea": null
+    },
+    {
+      "asset_id": "END-e8-a1-troops",
+      "path": "mobile/结局卡/END-e8-a1-troops.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 85418,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8-a2-troops",
+      "path": "mobile/结局卡/END-e8-a2-troops.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 82152,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8-a3-troops",
+      "path": "mobile/结局卡/END-e8-a3-troops.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 85376,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8-a4-troops",
+      "path": "mobile/结局卡/END-e8-a4-troops.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 75174,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8-a1-dread",
+      "path": "mobile/结局卡/END-e8-a1-dread.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 90262,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8-a2-dread",
+      "path": "mobile/结局卡/END-e8-a2-dread.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 91956,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8-a3-dread",
+      "path": "mobile/结局卡/END-e8-a3-dread.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 95578,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    },
+    {
+      "asset_id": "END-e8-a4-dread",
+      "path": "mobile/结局卡/END-e8-a4-dread.webp",
+      "width": 720,
+      "height": 1280,
+      "bytes": 82912,
+      "layout": "portrait-contain",
+      "safeArea": {
+        "left": 54,
+        "right": 54,
+        "top": 72,
+        "bottom": 170
+      }
+    }
+  ],
+  "totalBytes": 23257018
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "asset_id": "END-e8-a1-troops",
+    "category": "结局卡",
+    "name": "第1幕提前败局·兵势耗尽",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 2,
+    "card_ids": [
+      "a1_12"
+    ],
+    "description": "架空提前失败，尚未称帝，第1幕末兵力耗尽，无兵可用。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 1,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    }
+  },
+  {
+    "asset_id": "END-e8-a2-troops",
+    "category": "结局卡",
+    "name": "第2幕提前败局·兵势耗尽",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 4,
+    "card_ids": [
+      "a2_12"
+    ],
+    "description": "架空提前失败，尚未称帝，第2幕末兵力耗尽，无兵可用。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 2,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    }
+  },
+  {
+    "asset_id": "END-e8-a3-troops",
+    "category": "结局卡",
+    "name": "第3幕提前败局·兵势耗尽",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 6,
+    "card_ids": [
+      "a3_12"
+    ],
+    "description": "架空提前失败，尚未称帝，第3幕末兵力耗尽，无兵可用。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 3,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    }
+  },
+  {
+    "asset_id": "END-e8-a4-troops",
+    "category": "结局卡",
+    "name": "第4幕提前败局·兵势耗尽",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 8,
+    "card_ids": [
+      "a4_07"
+    ],
+    "description": "架空提前失败，尚未称帝，第4幕末兵力耗尽，无兵可用。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 4,
+      "ending": "e8",
+      "reason": "troops",
+      "condition": {
+        "troopsMax": 0
+      }
+    }
+  },
+  {
+    "asset_id": "END-e8-a1-dread",
+    "category": "结局卡",
+    "name": "第1幕提前败局·众叛亲离",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 2,
+    "card_ids": [
+      "a1_12"
+    ],
+    "description": "架空提前失败，尚未称帝，第1幕末忌惮达到85引发众叛亲离。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 1,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    }
+  },
+  {
+    "asset_id": "END-e8-a2-dread",
+    "category": "结局卡",
+    "name": "第2幕提前败局·众叛亲离",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 4,
+    "card_ids": [
+      "a2_12"
+    ],
+    "description": "架空提前失败，尚未称帝，第2幕末忌惮达到85引发众叛亲离。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 2,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    }
+  },
+  {
+    "asset_id": "END-e8-a3-dread",
+    "category": "结局卡",
+    "name": "第3幕提前败局·众叛亲离",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 6,
+    "card_ids": [
+      "a3_12"
+    ],
+    "description": "架空提前失败，尚未称帝，第3幕末忌惮达到85引发众叛亲离。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 3,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    }
+  },
+  {
+    "asset_id": "END-e8-a4-dread",
+    "category": "结局卡",
+    "name": "第4幕提前败局·众叛亲离",
+    "priority": "P0",
+    "size": "750x1334",
+    "chapter": 8,
+    "card_ids": [
+      "a4_07"
+    ],
+    "description": "架空提前失败，尚未称帝，第4幕末忌惮达到85引发众叛亲离。保持军将或梁王服饰，禁皇帝冠冕、龙袍、玉玺。",
+    "trigger": {
+      "checkpointAfterAct": 4,
+      "ending": "e8",
+      "reason": "dread",
+      "condition": {
+        "dreadMin": 85
+      }
+    }
+  }
+]

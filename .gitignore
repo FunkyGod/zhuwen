@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+tmp/
+.cache/
+screenshots/*.tmp.png
+# 美术原画源文件体积过大，仅保留移动端产物与清单
+art/assets/
+art/mobile/
+art/sheets/
+art/*.zip
+dist/*.zip

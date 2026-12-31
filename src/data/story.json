@@ -1,0 +1,6490 @@
+{
+  "meta": {
+    "id": "zhuwen-wudai",
+    "title": "五代十国·朱温",
+    "subtitle": "乱世枭雄",
+    "version": "1.0.0",
+    "estimatedMinutes": 36,
+    "orientation": "portrait",
+    "startNode": "a1_01",
+    "resolveToken": "@resolveEnding",
+    "hook": "中和二年，同州城头。监军严实被捆在你帐中，唐军的招降书递到第三遍。刀在你手，三秒后，你得给全军一个活法。",
+    "initialStats": {
+      "troops": 45,
+      "supplies": 40,
+      "favor": 10,
+      "dread": 10
+    },
+    "hiddenInitial": {
+      "alignment": 50
+    },
+    "statMeta": {
+      "troops": {
+        "label": "兵势",
+        "min": 0,
+        "max": 100,
+        "desc": "你能调动、能打仗、肯替你卖命的兵。归零即众叛亲离。"
+      },
+      "supplies": {
+        "label": "钱粮",
+        "min": 0,
+        "max": 100,
+        "desc": "粮仓、赏银、修城与养兵的底子。低于10会在幕间结算时拖累兵势。"
+      },
+      "favor": {
+        "label": "圣眷",
+        "aliasesByAct": {
+          "5": "天命"
+        },
+        "min": 0,
+        "max": 100,
+        "desc": "唐廷的信任与封赏；第五幕称帝后改称“天命”，衡量正统与人心名分。"
+      },
+      "dread": {
+        "label": "忌惮",
+        "min": 0,
+        "max": 100,
+        "desc": "部下、盟友、皇帝乃至天下人对你的戒心。高忌惮带来短期威慑，也会在幕间和结局反噬。"
+      },
+      "alignment": {
+        "label": "历史契合度",
+        "hidden": true,
+        "min": 0,
+        "max": 100,
+        "desc": "初始50为“未入史册”。选择越贴近史实，数值越高；IF选择会使其下降。"
+      }
+    },
+    "rules": {
+      "clampStats": [
+        0,
+        100
+      ],
+      "checkpoints": [
+        {
+          "afterAct": 1,
+          "rules": [
+            {
+              "when": {
+                "any": [
+                  {
+                    "dreadMin": 85
+                  },
+                  {
+                    "troopsMax": 0
+                  }
+                ]
+              },
+              "goto": "e8"
+            },
+            {
+              "when": {
+                "suppliesMax": 10
+              },
+              "effects": {
+                "troops": -8
+              },
+              "message": "粮仓见底，士卒逃散，兵势下降。"
+            }
+          ]
+        },
+        {
+          "afterAct": 2,
+          "rules": [
+            {
+              "when": {
+                "any": [
+                  {
+                    "dreadMin": 85
+                  },
+                  {
+                    "troopsMax": 0
+                  }
+                ]
+              },
+              "goto": "e8"
+            },
+            {
+              "when": {
+                "suppliesMax": 10
+              },
+              "effects": {
+                "troops": -8
+              },
+              "message": "粮仓见底，士卒逃散，兵势下降。"
+            }
+          ]
+        },
+        {
+          "afterAct": 3,
+          "rules": [
+            {
+              "when": {
+                "any": [
+                  {
+                    "dreadMin": 85
+                  },
+                  {
+                    "troopsMax": 0
+                  }
+                ]
+              },
+              "goto": "e8"
+            },
+            {
+              "when": {
+                "suppliesMax": 10
+              },
+              "effects": {
+                "troops": -8
+              },
+              "message": "粮仓见底，士卒逃散，兵势下降。"
+            }
+          ]
+        },
+        {
+          "afterAct": 4,
+          "rules": [
+            {
+              "when": {
+                "any": [
+                  {
+                    "dreadMin": 85
+                  },
+                  {
+                    "troopsMax": 0
+                  }
+                ]
+              },
+              "goto": "e8"
+            },
+            {
+              "when": {
+                "suppliesMax": 10
+              },
+              "effects": {
+                "troops": -8
+              },
+              "message": "粮仓见底，士卒逃散，兵势下降。"
+            }
+          ]
+        }
+      ],
+      "endingResolver": {
+        "evaluateOn": [
+          "@resolveEnding"
+        ],
+        "rules": [
+          {
+            "order": 1,
+            "ending": "e8",
+            "when": {
+              "any": [
+                {
+                  "dreadMin": 85
+                },
+                {
+                  "troopsMax": 0
+                }
+              ]
+            }
+          },
+          {
+            "order": 2,
+            "ending": "e7",
+            "when": {
+              "flagsAll": [
+                "spare_zhaozong"
+              ]
+            }
+          },
+          {
+            "order": 3,
+            "ending": "e6",
+            "when": {
+              "flagsAll": [
+                "no_usurp"
+              ]
+            }
+          },
+          {
+            "order": 4,
+            "ending": "e3",
+            "when": {
+              "flagsAll": [
+                "release_li"
+              ]
+            }
+          },
+          {
+            "order": 5,
+            "ending": "e4",
+            "when": {
+              "flagsAll": [
+                "kill_li"
+              ]
+            }
+          },
+          {
+            "order": 6,
+            "ending": "e5",
+            "when": {
+              "flagsAll": [
+                "spare_qingliu"
+              ]
+            }
+          },
+          {
+            "order": 7,
+            "ending": "e2",
+            "when": {
+              "flagsAll": [
+                "crown_youzhen",
+                "final_guard"
+              ],
+              "dreadMax": 65
+            }
+          },
+          {
+            "order": 8,
+            "ending": "e1",
+            "when": {
+              "flagsAll": [
+                "emperor"
+              ]
+            }
+          },
+          {
+            "order": 9,
+            "ending": "e1",
+            "when": {}
+          }
+        ]
+      },
+      "alignmentFormula": "clamp(50 + sum(effect.alignment), 0, 100)",
+      "chronicleCollection": "每个选项的 chronicle 字段在选中后收入“史书评语”，结局结算时与结局批注一同展示。"
+    },
+    "acts": [
+      {
+        "id": 1,
+        "title": "同州降唐",
+        "years": "中和二年（882）—中和三年（883）",
+        "subtitle": "一刀，换一个姓",
+        "docMotif": "血手印降表",
+        "firstNode": "a1_01",
+        "lastNode": "a1_12",
+        "chapters": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": 2,
+        "title": "汴州空城",
+        "years": "中和三年（883）—龙纪元年（889）",
+        "subtitle": "一座空城，两场豪赌",
+        "docMotif": "驿站急报与酒宴座次图",
+        "firstNode": "a2_01",
+        "lastNode": "a2_12",
+        "chapters": [
+          3,
+          4
+        ]
+      },
+      {
+        "id": 3,
+        "title": "吞并中原",
+        "years": "大顺二年（891）—光化元年（898）",
+        "subtitle": "盟书是纸，城才是真的",
+        "docMotif": "盟书、军报与工程单",
+        "firstNode": "a3_01",
+        "lastNode": "a3_12",
+        "chapters": [
+          5,
+          6
+        ]
+      },
+      {
+        "id": 4,
+        "title": "挟天子",
+        "years": "天复元年（901）—天祐四年（907）",
+        "subtitle": "天下在诏书里，也在刀口上",
+        "docMotif": "密诏、迁都诏与朝臣名册",
+        "firstNode": "a4_01",
+        "lastNode": "a4_07",
+        "chapters": [
+          7,
+          8
+        ]
+      },
+      {
+        "id": 5,
+        "title": "受禅立国",
+        "years": "开平元年（907）—乾化二年（912）",
+        "subtitle": "登上去了，然后呢",
+        "docMotif": "禅位诏、追封诏与遗诏",
+        "firstNode": "a5_01",
+        "lastNode": "a5_05",
+        "chapters": [
+          9,
+          10
+        ]
+      }
+    ],
+    "docTypes": [
+      {
+        "id": "blood_petition",
+        "label": "血手印降表",
+        "hint": "粗麻纸、红泥指印、折角血迹"
+      },
+      {
+        "id": "edict",
+        "label": "敕牒",
+        "hint": "黄麻纸、朱印、竖排官楷"
+      },
+      {
+        "id": "military_report",
+        "label": "军报",
+        "hint": "边角残破、火漆封口、墨迹仓促"
+      },
+      {
+        "id": "dispatch",
+        "label": "驿站急报",
+        "hint": "竹筒封、驿马戳、日期朱批"
+      },
+      {
+        "id": "banquet_seating",
+        "label": "酒宴座次图",
+        "hint": "横卷、案几示意、席位朱点"
+      },
+      {
+        "id": "letter",
+        "label": "密信 / 家书",
+        "hint": "窄笺、私印、折痕发毛"
+      },
+      {
+        "id": "oath",
+        "label": "盟书",
+        "hint": "双折契纸、朱砂指印、誓词侧注"
+      },
+      {
+        "id": "ledger",
+        "label": "粮册 / 工程单",
+        "hint": "算筹格、朱笔圈改、尘土味"
+      },
+      {
+        "id": "capture_list",
+        "label": "献俘表",
+        "hint": "官牒、囚车编号、朱勾"
+      },
+      {
+        "id": "arrest_list",
+        "label": "朝臣名册",
+        "hint": "名录、朱笔勾决、水渍"
+      },
+      {
+        "id": "memorial",
+        "label": "奏表 / 劝进表",
+        "hint": "长卷、百官联署、压印"
+      },
+      {
+        "id": "imperial_edict",
+        "label": "禅位诏",
+        "hint": "金花绫、传国玺印、礼乐纹"
+      },
+      {
+        "id": "blood_edict",
+        "label": "密旨 / 血诏",
+        "hint": "窄幅黄绫、暗红字、密封蜡"
+      },
+      {
+        "id": "last_will",
+        "label": "遗诏",
+        "hint": "御案残烛、半湿墨迹、未钤玺印"
+      }
+    ],
+    "shareCard": {
+      "size": "750x1334",
+      "orientation": "portrait",
+      "eyebrow": "五代十国·朱温｜乱世枭雄结局名片",
+      "seal": "大梁",
+      "fields": [
+        {
+          "key": "endingTitle",
+          "label": "结局",
+          "value": "{ending.title}"
+        },
+        {
+          "key": "endingSubtitle",
+          "label": "副题",
+          "value": "{ending.subtitle}"
+        },
+        {
+          "key": "alignment",
+          "label": "历史契合度",
+          "value": "{alignment}%",
+          "visual": "环形进度或竖排批注签"
+        },
+        {
+          "key": "stats",
+          "label": "四维",
+          "value": "兵势 {troops} · 钱粮 {supplies} · 圣眷/天命 {favor} · 忌惮 {dread}"
+        },
+        {
+          "key": "keyChoices",
+          "label": "关键抉择",
+          "value": "{keyChoices}"
+        },
+        {
+          "key": "chronicle",
+          "label": "史官批注",
+          "value": "{ending.chronicle}"
+        }
+      ],
+      "footer": "你的选择，就是史书的一页。",
+      "shareText": "我在《五代十国·朱温》里走到了【{ending.title}·{ending.subtitle}】，历史契合度 {alignment}%。{ending.shareLine}"
+    },
+    "artDirection": {
+      "name": "残卷·朱砂·水墨",
+      "summary": "唐末残卷质感 + 敦煌土红 + 水墨飞白；每张卡都是一份有火气、有手温的文书，拒绝现代扁平与霓虹。",
+      "palette": {
+        "paper": "#E7D9BC",
+        "paperDark": "#C9B48C",
+        "ink": "#1B1916",
+        "cinnabar": "#A62B1F",
+        "darkGold": "#B08A4A",
+        "earth": "#6B4F3A",
+        "iron": "#3A4A4F",
+        "ash": "#7A7A72"
+      },
+      "actAccents": {
+        "1": "血褐 #7A2E22",
+        "2": "烽烟灰 #6E6A5E",
+        "3": "麦黄 #B08A4A",
+        "4": "宫墙朱 #8E2A22",
+        "5": "鎏金暗红 #7C1F1A / #B08A4A"
+      },
+      "typography": {
+        "title": "仿宋刻本 / 隶书意，加粗；可竖排",
+        "body": "楷宋 / 宋体，竖排优先，横排行距 1.8",
+        "numbers": "衬线数字，朱砂批注",
+        "forbidden": "现代无衬线、霓虹、科技渐变"
+      },
+      "textures": [
+        "宣纸纤维",
+        "水渍",
+        "虫蛀",
+        "火燎边",
+        "朱砂印泥",
+        "墨迹飞白"
+      ],
+      "motion": [
+        "墨迹晕开",
+        "印章压下",
+        "纸页翻飞",
+        "鼓点轻震",
+        "火粒飘散"
+      ],
+      "do": [
+        "每卡一文书、一主印、一处手写批注",
+        "留白与残缺感",
+        "朱砂只标关键数值与杀意"
+      ],
+      "dont": [
+        "Q版",
+        "西幻金属边框",
+        "高饱和渐变",
+        "统一圆角卡片"
+      ]
+    },
+    "pacing": {
+      "mode": "fast",
+      "cardTargetSeconds": 18,
+      "timerOptional": true,
+      "timerDefaultSeconds": 10,
+      "beatEveryCards": 2,
+      "rules": [
+        "0–3 秒钩子：首屏即冲突，无片头、无 Logo 动画",
+        "选后 0.3 秒内落后果，禁止超过 1 秒的过场",
+        "每 2 张卡至少一次数值/命运级反转（背盟、火并、弑君、宫变）",
+        "幕末停在钩子上：检查点结算 + 下一幕军报预告",
+        "限时选项倒计时环 8–10 秒，超时按 timeoutOption 结算；可在设置中关闭"
+      ]
+    },
+    "misleadingSystem": {
+      "counts": {
+        "addedInExpansion": 30,
+        "existingBeforeExpansion": 18,
+        "totalMisleading": 48,
+        "fourOptionCards": 40,
+        "totalOptions": 220
+      },
+      "types": {
+        "糖衣": "眼前收益极大，隐性代价落在旗标、后续幕或忌惮上",
+        "伪安全": "看似进可攻退可守，实则丢失主线机会或触发坏结局",
+        "假仁义": "道德上好看，实际泄底、失兵、养虎",
+        "伪史实": "看似更合史书，细节却相反；以史实小注揭破",
+        "伪果断/伪强硬": "姿态硬，账算亏；短期爽，长期亏"
+      },
+      "principle": "误导不等于随机坑：每个误导选项都有伏笔（文书细节、敬翔小字 hint 或史实小注）；选后立刻展示 reveal，二周目可复盘。",
+      "ui": "选前只显示正常选项文案与敬翔 hint（可关）；选后以朱批小字显示 reveal；misleading 字段仅供开发者统计，不在选前打标签。"
+    },
+    "chapters": [
+      {
+        "id": 1,
+        "act": 1,
+        "title": "血手印",
+        "firstNode": "a1_01",
+        "lastNode": "a1_05"
+      },
+      {
+        "id": 2,
+        "act": 1,
+        "title": "全忠之名",
+        "firstNode": "a1_06",
+        "lastNode": "a1_12"
+      },
+      {
+        "id": 3,
+        "act": 2,
+        "title": "空城与鸿门",
+        "firstNode": "a2_01",
+        "lastNode": "a2_10"
+      },
+      {
+        "id": 4,
+        "act": 2,
+        "title": "蔡州血食",
+        "firstNode": "a2_03",
+        "lastNode": "a2_12"
+      },
+      {
+        "id": 5,
+        "act": 3,
+        "title": "盟书与围城",
+        "firstNode": "a3_01",
+        "lastNode": "a3_03"
+      },
+      {
+        "id": 6,
+        "act": 3,
+        "title": "郓兖归汴",
+        "firstNode": "a3_10",
+        "lastNode": "a3_12"
+      },
+      {
+        "id": 7,
+        "act": 4,
+        "title": "迎驾与迁都",
+        "firstNode": "a4_01",
+        "lastNode": "a4_09"
+      },
+      {
+        "id": 8,
+        "act": 4,
+        "title": "椒殿·白马·劝进",
+        "firstNode": "a4_05",
+        "lastNode": "a4_07"
+      },
+      {
+        "id": 9,
+        "act": 5,
+        "title": "开平新朝",
+        "firstNode": "a5_01",
+        "lastNode": "a5_03"
+      },
+      {
+        "id": 10,
+        "act": 5,
+        "title": "乾化夜雨",
+        "firstNode": "a5_09",
+        "lastNode": "a5_05"
+      }
+    ],
+    "stats": {
+      "acts": 5,
+      "chapters": 10,
+      "events": 60,
+      "options": 220,
+      "threeOptionCards": 20,
+      "fourOptionCards": 40,
+      "misleadingOptions": 48,
+      "timedCards": 23,
+      "endings": 8,
+      "characters": 10,
+      "characterLines": 23
+    }
+  },
+  "characters": [
+    {
+      "id": "zhuwen",
+      "name": "朱温",
+      "alias": "朱三 / 朱全忠 / 朱晃",
+      "role": "主角（你）",
+      "summary": "宋州砀山人，幼年丧父，随母佣食。从黄巢部将到唐朝节度使，再到后梁开国皇帝。精于算计、能忍能狠，对张氏却保有一份近乎柔软的信任。他一生都在把“忠”字写成自己的形状。",
+      "lines": [
+        "刀落下去，路就出来了。",
+        "皇帝在谁手里，朝廷就在谁手里。",
+        "我朱三这一生，从同州砍到汴州，够本了。"
+      ],
+      "lineNote": "角色台词为本作原创，非史书原话。"
+    },
+    {
+      "id": "jingxiang",
+      "name": "敬翔",
+      "alias": "子振",
+      "role": "谋士 / 代价提示人",
+      "summary": "同州冯翊人，少好学，屡试不第，后入朱温幕府，成为其最倚重的军师与宰相。他不劝你善良，也不劝你残忍，只负责把每一条路的价钱算给你听。",
+      "lines": [
+        "计有百条，命只一条。主公选哪条，翔便替您把代价算清。",
+        "主公，这条计走得通，只是走完之后，您身边就少一个敢说真话的人。",
+        "史书不由您写，但每一页都要您先落刀。"
+      ],
+      "uiRole": "在选项中提供一行小字代价提示时，可使用敬翔口吻。"
+    },
+    {
+      "id": "li_keyong",
+      "name": "李克用",
+      "alias": "独眼龙 / 李鸦儿 / 晋王",
+      "role": "宿敌",
+      "summary": "沙陀酋长，河东藩镇之主。破黄巢、救汴州，却在上源驿被朱温夜焚驿馆，几乎丧命。此后梁晋结为死仇，他临终留三矢，嘱子李存勖复仇。",
+      "lines": [
+        "朱帅，这汴州酒，比太原酒如何？",
+        "朱三，这份情，某记下了。",
+        "吾有三矢，付与吾儿：一射刘仁恭，一射契丹，一射朱温。"
+      ],
+      "lineNote": "“三矢遗恨”见《新五代史·伶官传序》所载传说；本作对白为原创。"
+    },
+    {
+      "id": "zhangshi",
+      "name": "张氏",
+      "alias": "张惠 / 贤妃",
+      "role": "妻子 / 你的锚点",
+      "summary": "宋州砀山人，朱温之妻。史称贤而有识，常谏止朱温杀掠；朱温对她既敬且畏。她死于天祐元年（904），没等到朱温称帝。她是这个游戏里唯一不向你索要天下的人。",
+      "lines": [
+        "你要杀的是朱瑄，还是这满城不肯跪的人？",
+        "朱三，回来吃饭。",
+        "坐下。刀可以先放着，话得说完。"
+      ],
+      "lineNote": "张氏谏止杀掠有史影；具体台词与场景为本作创作。"
+    },
+    {
+      "id": "li_zhu",
+      "name": "唐昭宗",
+      "alias": "李晔",
+      "role": "大唐天子 / 被挟之人",
+      "summary": "在位十六年，屡图中兴而受制于宦官与藩镇。被韩全诲劫往凤翔，又被朱温迎回长安、迁往洛阳，最终在椒殿被弑。他的诏书越来越像一张需要别人盖章的纸。",
+      "lines": [
+        "朕的诏书，出了宫门还算不算数？",
+        "梁王，你要的是朕的天下，还是朕的这一句话？"
+      ]
+    },
+    {
+      "id": "yougui",
+      "name": "朱友珪",
+      "alias": "郢王",
+      "role": "亲子 / 弑父者",
+      "summary": "朱温亲子，母出营妓，向来不为父亲所重。朱温病重时欲立养子朱友文，朱友珪率牙兵夜入寝殿弑父自立，次年为朱友贞所讨，自尽而死。",
+      "lines": [
+        "父皇，您眼里只有友文吗？",
+        "深更半夜，儿臣来替您分忧。"
+      ]
+    },
+    {
+      "id": "youzhen",
+      "name": "朱友贞",
+      "alias": "均王 / 后梁末帝",
+      "role": "亲子 / 可能的继承人",
+      "summary": "朱温第四子，性格沉静，不喜争抢。史实中他在朱友珪弑父后起兵夺位，成为后梁末帝；本作中若朱温早早立他、削去友珪兵权，他可能成为那个把后梁多撑几年的皇帝。",
+      "lines": [
+        "这江山姓朱，不姓朱友文。",
+        "父皇，儿臣不争，但也不退。"
+      ]
+    },
+    {
+      "id": "lizhen",
+      "name": "李振",
+      "alias": "兴绪",
+      "role": "心腹谋士 / 白马驿之祸推手",
+      "summary": "河西人，屡试进士不第，深恨衣冠清流，投朱温幕府后成为其铲除唐室的急先锋。白马驿之祸中，他说出了那句把三十余名朝臣送入黄河的话。",
+      "lines": [
+        "此辈自谓清流，宜投之黄河，使为浊流。",
+        "主公，文人骂您一百年，可史书还得由他们来写。"
+      ],
+      "lineNote": "“此辈自谓清流，宜投之黄河，使为浊流”为史载名言，其余为创作。"
+    },
+    {
+      "id": "wangchongrong",
+      "name": "王重荣",
+      "alias": "河中节度使",
+      "role": "引路人",
+      "summary": "河中节度使，朱温降唐的接收者。因与朱温母同姓，朱温称其为舅；他厚待朱温，并向唐僖宗推荐，使之得赐名“全忠”。",
+      "lines": [
+        "外甥，来得好！",
+        "全忠，全忠，陛下盼你把“忠”字写到底。"
+      ]
+    },
+    {
+      "id": "qinzongquan",
+      "name": "秦宗权",
+      "alias": "蔡州节度使",
+      "role": "中原最凶的敌人",
+      "summary": "蔡州藩镇，趁黄巢之乱称帝，分兵四出焚掠，军中乏食则掠人而食，中原为之残破。后被部将申丛所执，槛送长安斩首。",
+      "lines": [
+        "朱三，这中原的死人，够你我分着吃！"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "a1_01",
+      "type": "event",
+      "act": 1,
+      "docType": "blood_petition",
+      "docTitle": "同州军中·血手印降表",
+      "docStamp": "急",
+      "title": "帐中监军",
+      "year": "中和二年·九月（882）",
+      "place": "同州·军营",
+      "body": "帐外，唐使王重荣的劝降书已递到第三遍；帐内，监军严实被捆成一团，嘴里还骂着“朱三反贼”。你手按刀柄，弟兄们都在等你抬头。城头鼓声停了一拍，三秒之内，你得给他们一个活法；刀落不落，降不降，都在你一念之间。",
+      "options": [
+        {
+          "id": "a1_01_1",
+          "label": "砍严实，开城降唐",
+          "tone": "historical",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": 20,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "behead_yan"
+          ],
+          "consequence": "刀落。严实的人头滚到帐角，你提头登城，向唐军喊出第一个“降”字。同州城门在黎明前打开。",
+          "historyNote": "中和二年九月，朱温以同州降于河中节度使王重荣，杀黄巢所置监军严实。",
+          "chronicle": "史臣曰：同州一刀，斩的是大齐监军，换的是朱氏二十年国祚。",
+          "next": "a1_02",
+          "performance": "你不再听严实的骂，拇指抹过刀背，声音压到帐里只剩一线：“砍了，开城。”"
+        },
+        {
+          "id": "a1_01_2",
+          "label": "押着严实，再守三天",
+          "tone": "delay",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": -5,
+            "dread": 2,
+            "alignment": 0
+          },
+          "flags": [
+            "delay_three"
+          ],
+          "consequence": "你把严实推回囚车，命人加固城栅。三天里，粮车没来，只有城外唐营的招降旗一天比一天多。",
+          "historyNote": "史载朱温因请援不至、粮尽，遂决意降唐；“再守三日”为戏剧化留白。",
+          "chronicle": "史臣曰：三日守城，守的是筹码，不是同州。",
+          "next": "a1_03",
+          "performance": "你一脚踹上囚车门，回头冲帐外喊：“再守三天！”尾音却有点虚，眼神瞟向粮袋。"
+        },
+        {
+          "id": "a1_01_3",
+          "label": "装睡，任弟兄们选",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -5
+          },
+          "flags": [
+            "soldiers_chose"
+          ],
+          "consequence": "你合眼装睡。帐中刀声、脚步声、咒骂声乱成一团；有人掀帘进来，把刀塞进你手里。天还没亮，你得决定这支刀落不落，降表怎么开。",
+          "historyNote": "朱温降唐是军中集团共同决定，史书只一笔“以同州降”；本作以“装睡”为枭雄式留白。",
+          "chronicle": "史臣曰：他装睡的一夜，弟兄们替他写了降表。",
+          "next": "a1_04",
+          "performance": "你把眼睁一条缝又合上，呼吸放匀，任帐外刀声乱成一团，像真睡着了。"
+        },
+        {
+          "id": "a1_01_4",
+          "label": "留严实一命，让他回长安为你说项",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义",
+          "hint": "敬翔：主公，放他回长安，他只会替黄巢说话。",
+          "reveal": "放走严实=泄底：降唐条件更差，还要多守三日；兵势、钱粮受损，圣眷小涨只是假象。",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -5
+          },
+          "flags": [
+            "release_yan"
+          ],
+          "consequence": "严实一出营门就奔回黄巢大营，把你的底细卖了个干净。唐使冷笑：“连监军都看不住，也配谈条件？”你只好再守三日，等一个更差的价。",
+          "historyNote": "史实朱温杀严实以降唐；放监军为虚构，会削弱降唐筹码。",
+          "chronicle": "史臣曰：仁义不是放虎，是算清虎口。",
+          "next": "a1_03",
+          "performance": "你亲手给严实松绑，笑得像老友，心里却数着他出门后几步会拐向哪条路。"
+        }
+      ],
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a1_01_3"
+      },
+      "chapter": 1,
+      "order": 1
+    },
+    {
+      "id": "a1_02",
+      "type": "event",
+      "act": 1,
+      "docType": "blood_petition",
+      "docTitle": "同州城楼·降表",
+      "docStamp": "血印",
+      "title": "降表上的血手印",
+      "year": "中和二年·九月（882）",
+      "place": "同州·城楼",
+      "body": "严实的人头悬在城楼。王重荣的使者捧来空白降表，要你亲手按印，还要你交出同州兵籍。城外唐军衣甲鲜亮，你身后弟兄的眼睛却比刀更亮。使者把红泥推到你面前，纸角被风吹得直响；城南已传来唐军列阵的鼓点。",
+      "options": [
+        {
+          "id": "a1_02_1",
+          "label": "亲入王重荣帐中，按血手印请降",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 15,
+            "dread": -2,
+            "alignment": 5
+          },
+          "flags": [
+            "personal_surrender"
+          ],
+          "consequence": "你咬破拇指，把血手印按在降表最下。王重荣见你亲自入帐，大笑扶起：“外甥，来得好！”",
+          "historyNote": "王重荣与朱温母同姓，朱温称其为舅；朱温降唐后受其厚待，并得向唐僖宗推荐。",
+          "chronicle": "史臣曰：血手印一按，反贼成了甥舅。",
+          "next": "a1_05",
+          "performance": "你咬破拇指时眉头不皱，血珠滴在表上，抬眼盯住使者：“印，我亲自按。”"
+        },
+        {
+          "id": "a1_02_2",
+          "label": "遣胡真送表，献印不交兵",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "keep_troops"
+          ],
+          "consequence": "胡真带表入唐营，同州印信交出，兵符却留在你怀里。王重荣的使者脸色微变，终究没有追问。",
+          "historyNote": "胡真为朱温部将，后随其降唐；“献印不交兵”为虚构心理戏。",
+          "chronicle": "史臣曰：印可以交，刀不能交。",
+          "next": "a1_05",
+          "performance": "你让胡真捧表出门，自己坐着不动，手指把兵符往袖里压了压，脸上只挂三分笑。"
+        },
+        {
+          "id": "a1_02_3",
+          "label": "先索一纸“保全故部”的字据",
+          "tone": "bargain",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "consequence": "降表按住了，你却要使者先写一纸“保全故部”的字据。使者冷笑：降贼也配谈条件？字据还是写了，墨迹很淡。",
+          "historyNote": "朱温降唐后部众得保，后被授左金吾卫大将军、河中行营招讨副使；细节为戏剧化。",
+          "chronicle": "史臣曰：未降先议价，此人天生会做买卖。",
+          "next": "a1_05",
+          "performance": "你按住降表不急着落印，慢条斯理开口：“保全部下的字据，先写。”语气像在谈粮价。"
+        }
+      ],
+      "chapter": 1,
+      "order": 2
+    },
+    {
+      "id": "a1_03",
+      "type": "event",
+      "act": 1,
+      "docType": "military_report",
+      "docTitle": "同州·围城第十日",
+      "docStamp": "粮尽",
+      "title": "守满三日",
+      "year": "中和二年·九月末（882）",
+      "place": "同州·城头",
+      "body": "第三天夜里，马厩只剩三匹瘦马。弟兄们蹲在城垛后，把皮带煮在锅里；监军严实在囚车里喊：“朱三！你守的是城，还是自己的死路？”城外唐营的灯火，比城中粮仓还要满。城头风冷，你数着更鼓，每响一下，就有人偷偷往城下看。",
+      "options": [
+        {
+          "id": "a1_03_1",
+          "label": "杀严实，今夜开城",
+          "tone": "historical",
+          "effects": {
+            "troops": -10,
+            "supplies": 0,
+            "favor": 10,
+            "dread": 2,
+            "alignment": 3
+          },
+          "flags": [
+            "behead_yan_late"
+          ],
+          "consequence": "你亲手砍了严实，提头出城。比原定迟了三日，唐营的礼数也冷了三日。降表照样收了，同州兵却饿倒了半营。",
+          "historyNote": "朱温降唐前数与唐军交战，粮援不继；此卡把“再守三日”的代价具象化。",
+          "chronicle": "史臣曰：迟三日，少的是粮，多的是明白。",
+          "next": "a1_05",
+          "performance": "你提刀走向囚车，脚步很沉，火把照着半张脸；刀落前低低说了一句：“晚了三天。”"
+        },
+        {
+          "id": "a1_03_2",
+          "label": "杀马充粮，再守一夜",
+          "tone": "desperate",
+          "effects": {
+            "troops": -8,
+            "supplies": -10,
+            "favor": 0,
+            "dread": -2,
+            "alignment": -3
+          },
+          "consequence": "三匹瘦马杀了，肉汤在城头飘香。第五天清晨，唐军拔营退去——不是怕你，是去争长安。你追出三十里递上降表，王重荣在马上回头看你：这人，倒是会挑时候。",
+          "historyNote": "中和二年唐军重心在收复长安，朱温援绝而降；此处“唐军暂退”为虚构分支，不改变降唐大势。",
+          "chronicle": "史臣曰：城头的肉香，比招降书更教人清醒。",
+          "next": "a1_05",
+          "misleading": true,
+          "misleadType": "伪硬气",
+          "hint": "敬翔：再守一夜，守的不是城，是更差的价。",
+          "reveal": "唐军退去只是去争长安；你仍要追着递降表，兵势/钱粮双损，不会改变降唐主线。",
+          "performance": "你盯着空马厩，喉结滚了滚，咬牙吩咐：“杀马。”说完转身，不让人看见眼里的急。"
+        },
+        {
+          "id": "a1_03_3",
+          "label": "捆严实送唐营，换三车粮",
+          "tone": "cunning",
+          "effects": {
+            "troops": -5,
+            "supplies": 10,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -5
+          },
+          "consequence": "你没杀严实，把他捆结实送进唐营，换了三车粮。王重荣嫌你不够果断，却收下了这份礼。降表的事，还得再谈。",
+          "historyNote": "朱温杀严实以绝黄巢归路；此处改为献俘，属虚构分支。",
+          "chronicle": "史臣曰：留着人头换粮，粮吃完了再谈忠。",
+          "next": "a1_05",
+          "performance": "你拍拍严实肩上的灰，笑得和气：“劳烦监军走一趟。”转头却给胡真递了个狠眼色。"
+        }
+      ],
+      "chapter": 1,
+      "order": 3
+    },
+    {
+      "id": "a1_04",
+      "type": "event",
+      "act": 1,
+      "docType": "blood_petition",
+      "docTitle": "同州军营·哗变",
+      "docStamp": "血",
+      "title": "帐外哗变",
+      "year": "中和二年·九月（882）",
+      "place": "同州·军营",
+      "body": "你装睡时，帐外已经变了天。以胡真为首的几十个弟兄把严实拖了出来，刀背拍着他的脸，逼他按手印写降书。有人掀帘进来，把刀塞进你手里：“将军，装睡可以，装死可不行。”帐中灯火被刀风吹得乱晃，降书正按在案上等你点头。",
+      "options": [
+        {
+          "id": "a1_04_1",
+          "label": "顺势一刀，斩严实",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 15,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "behead_yan_soldiers"
+          ],
+          "consequence": "你“惊醒”，一刀落下。血溅在降表上，正好盖住手印。弟兄们哄然叫好，抬着尸体去开城门。",
+          "historyNote": "朱温降唐杀严实，史书明载；此卡把“被动”写成“顺势”，以显其枭雄本色。",
+          "chronicle": "史臣曰：醒得正是时候。",
+          "next": "a1_05",
+          "performance": "你像被帐外吵醒，迷糊着抄刀、闭眼、落下，睁开时眼里已没有半分睡意。"
+        },
+        {
+          "id": "a1_04_2",
+          "label": "夺刀，留严实为质",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": -2,
+            "alignment": -5
+          },
+          "flags": [
+            "keep_yan_hostage"
+          ],
+          "consequence": "你翻身起来，夺刀在手：“杀他容易，谁替我顶黄巢的问罪？”当夜你押着严实出城，与王重荣谈成一笔买卖：献同州，留故部，严实交唐营处置。弟兄们看你的眼神有些冷。",
+          "historyNote": "朱温降唐后仍与黄巢相持，留监军为质为虚构博弈；但“留着筹码再谈价”符合其性格。",
+          "chronicle": "史臣曰：刀在手里，却不落，才像他。",
+          "next": "a1_05",
+          "performance": "你翻身夺刀，刀背压住胡真手腕，声音低而硬：“杀他容易，谁去挡黄巢？”"
+        },
+        {
+          "id": "a1_04_3",
+          "label": "拔刀斩带头弟兄",
+          "tone": "cruel",
+          "effects": {
+            "troops": -8,
+            "supplies": 0,
+            "favor": 0,
+            "dread": 5,
+            "alignment": -5
+          },
+          "flags": [
+            "kill_mutineer"
+          ],
+          "consequence": "你拔刀斩了带头弟兄。血还没干，严实趁乱撞柱而死。帐里只剩刀锋滴水的声音，弟兄们低头听令。",
+          "historyNote": "朱温治军严酷，然降唐前夕杀自己人属虚构；未降先立威，会显著抬高“忌惮”。",
+          "chronicle": "史臣曰：未降先杀自己人，这份忌惮，他记了一辈子。",
+          "next": "a1_05",
+          "performance": "你拔刀时没看任何人，只盯着那个带头喊话的弟兄，冷声道：“帐里还轮不到你定规矩。”"
+        }
+      ],
+      "chapter": 1,
+      "order": 4
+    },
+    {
+      "id": "a1_05",
+      "type": "event",
+      "act": 1,
+      "docType": "edict",
+      "docTitle": "河中行营·赐名敕牒",
+      "docStamp": "敕",
+      "title": "敕名全忠",
+      "year": "中和二年·冬（882）",
+      "place": "河中·王重荣行营",
+      "body": "唐使展开敕书：赐你名“全忠”，授左金吾卫大将军、河中行营招讨副使。王重荣拍着你肩笑：“全忠，全忠，陛下盼你把‘忠’字写到底。”你叩首谢恩，心里却在掂这两个字的斤两。堂外甲士列队，敕书上墨迹未干；王重荣盯着你的眼睛，像在称一件货物的分量。",
+      "options": [
+        {
+          "id": "a1_05_1",
+          "label": "叩首谢恩，接过“全忠”之名",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": 15,
+            "dread": -2,
+            "alignment": 5
+          },
+          "flags": [
+            "accept_quanzhong"
+          ],
+          "consequence": "你重重叩首。从此军中只称“朱全忠”。名是御赐的，兵却是你自己的。退堂时，你把敕书卷得很紧。",
+          "historyNote": "唐僖宗赐朱温名“全忠”，授左金吾卫大将军、河中行营招讨副使；此后朱温以“全忠”之名行于唐廷。",
+          "chronicle": "史臣曰：赐名全忠，天下后来才知道，这“忠”字只忠他自己。",
+          "next": "a1_06",
+          "performance": "你叩首时额头贴得很实，双手把敕书举过头顶，声音恭顺得挑不出一根刺。"
+        },
+        {
+          "id": "a1_05_2",
+          "label": "请为先锋，先取同、华",
+          "tone": "bold",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 10,
+            "dread": 2,
+            "alignment": 3
+          },
+          "consequence": "你不急着谢恩，先请为先锋。王重荣眯眼看了你半晌，把同州军符推回你手中：“去吧，让我看看你的忠。”",
+          "historyNote": "朱温降唐后随唐军讨黄巢，屡有战功；主动请先锋为合理想象。",
+          "chronicle": "史臣曰：他不把忠挂在嘴上，只把刀递上去。",
+          "next": "a1_06",
+          "performance": "你没急着谢恩，先一步跨出班列，抱拳请战：“臣愿为先锋。”眼角扫过王重荣。"
+        },
+        {
+          "id": "a1_05_3",
+          "label": "问王重荣：汴州可否归我",
+          "tone": "ambitious",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "consequence": "满堂皆静。王重荣的笑僵在脸上，随即拍案大笑：“你倒不客气！”汴州没当场许你，但这个念头已种进了唐廷的耳朵。",
+          "historyNote": "朱温于中和三年得授宣武军节度使、入汴州；此处将诉求提前，属戏剧化压缩。",
+          "chronicle": "史臣曰：还没进汴州，他已在挑宅子。",
+          "next": "a1_06",
+          "performance": "你捧着敕书笑问汴州，语气轻得像闲聊，眼睛却一直没离开王重荣的脸。"
+        },
+        {
+          "id": "a1_05_4",
+          "label": "拒受“全忠”之名，只领兵权",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪骨气",
+          "hint": "敬翔：名字可以不要，朝廷的猜忌却不会少一分。",
+          "reveal": "拒绝赐名不会更受尊重：圣眷 -15，早期封赏与正统名分缩水；历史契合 -3。",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": -15,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "refuse_quanzhong"
+          ],
+          "consequence": "你把敕书推回案上：“名不敢受，兵愿自领。”王重荣的笑冷了一瞬；唐廷的褒奖从此总慢你半拍。你保住了“朱三”两个字，也把自己的路走窄了一截。",
+          "historyNote": "史实朱温受赐名“全忠”并以此自居唐臣；拒名为虚构，会显著削弱早期圣眷。",
+          "chronicle": "史臣曰：不要名字的人，朝廷不敢信，却也不敢轻用。",
+          "next": "a1_06",
+          "performance": "你把敕书轻轻推回案上，笑意收了：“名不敢受，兵愿自领。”一句话说得又稳又硬。"
+        }
+      ],
+      "checkpoint": true,
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a1_05_1"
+      },
+      "chapter": 1,
+      "order": 5
+    },
+    {
+      "id": "a1_06",
+      "type": "event",
+      "act": 1,
+      "chapter": 2,
+      "order": 6,
+      "docType": "edict",
+      "docTitle": "河中行营·新监军敕牒",
+      "docStamp": "监",
+      "title": "新来的监军",
+      "year": "中和二年·冬（882）",
+      "place": "河中·行营",
+      "body": "敕书下来的第二天，唐廷又给你派来一位监军。此人姓韩，文弱白净，手指却总在军符附近打转。他笑着贺你得了“全忠”之名，眼睛却盯着你帐中的刀架。帐下将领呼吸粗了；他开口便问：军中粮几何？兵几何？",
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a1_06_1"
+      },
+      "options": [
+        {
+          "id": "a1_06_1",
+          "label": "厚礼相送，把监军供在营里",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": -10,
+            "favor": 8,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "bribe_eunuch"
+          ],
+          "consequence": "你送他十车绢帛、四名美人，监军笑得合不上嘴。军报送到长安，句句都是‘朱全忠忠勇可嘉’。",
+          "historyNote": "朱温降唐后曲意结纳唐廷与监军，以换取封赏与空间；具体行贿为创作。",
+          "chronicle": "史臣曰：喂饱了眼睛，刀就看不见了。",
+          "next": "a1_07",
+          "performance": "你命人抬上绢帛和美人，自己在阶下拱手相送，笑得比监军还热络。"
+        },
+        {
+          "id": "a1_06_2",
+          "label": "按军法立威：监军不得过问行军",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "curb_monitor"
+          ],
+          "consequence": "你当众宣布军法，把监军挡在帅帐之外。他脸色发白，回长安的奏表却写得很长。",
+          "historyNote": "朱温治军自专，唐廷派去的监军多难插手；此处冲突细节为创作。",
+          "chronicle": "史臣曰：先把门关上，再谈忠不忠。",
+          "next": "a1_07",
+          "performance": "你站在帅帐前，手按军法牌，声音不高却压过帐中所有人：“监军可议事，不可问兵。”"
+        },
+        {
+          "id": "a1_06_3",
+          "label": "请王重荣上表，把监军调走",
+          "tone": "steady",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "wang_help"
+          ],
+          "consequence": "王重荣收了你的人情，上了一道密表，说前线监军掣肘。旬日之后，韩监军被调回河中催粮。",
+          "historyNote": "王重荣对朱温多有提携，朱温亦借其与唐廷周旋；调走监军为虚构。",
+          "chronicle": "史臣曰：借别人的嘴，拔自己的刺。",
+          "next": "a1_07",
+          "performance": "你亲手给王重荣写密信，措辞恭顺，封好后又检查一遍封泥，才交给心腹。"
+        },
+        {
+          "id": "a1_06_4",
+          "label": "设宴灌醉监军，逼他写“军中事皆委朱柄”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（假把柄）",
+          "hint": "敬翔：醉汉的字据，醒了就不认；朝廷的疑心却会记牢。",
+          "reveal": "逼迫监军=把柄无用：圣眷 -10、忌惮 +2，且不会让你更安全。",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": -10,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "coerce_monitor"
+          ],
+          "consequence": "你命人把监军灌得烂醉，按着他的手写下“军中事皆委朱柄”。第二天他酒醒，哭着跑回长安；唐廷的诏书追来，措辞比刀还冷。",
+          "historyNote": "以胁迫使监军屈从为虚构；朱温对唐廷至少在明面上维持恭顺。",
+          "chronicle": "史臣曰：逼人画押，画的是自己的催命符。",
+          "next": "a1_07",
+          "performance": "你举杯连敬监军三巡，笑意满面；等他一头栽在案上，眼神立刻冷下来，示意左右递纸。"
+        }
+      ]
+    },
+    {
+      "id": "a1_07",
+      "type": "event",
+      "act": 1,
+      "chapter": 2,
+      "order": 7,
+      "docType": "military_report",
+      "docTitle": "同州城下·阵前军报",
+      "docStamp": "急",
+      "title": "同州的旧旗",
+      "year": "中和三年·春（883）",
+      "place": "同州",
+      "body": "黄巢的旗又插回同州城下。阵前叫骂的，竟是你当年在黄巢军中的旧部；他认出你，隔着护城河喊：“朱三！你换了身衣裳，就忘了旧兄弟？”城头士卒回头看你，等你答话；风把旧旗吹得猎猎响，你掌心全是汗。",
+      "options": [
+        {
+          "id": "a1_07_1",
+          "label": "阵前喊话，许旧部归来者免死",
+          "tone": "historical",
+          "effects": {
+            "troops": 10,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "call_old_rebels"
+          ],
+          "consequence": "你亲自登城喊话：“降者免死，愿归者编入行伍。”对面阵中先是一静，随后当夜过来三百骑。",
+          "historyNote": "朱温降唐后与黄巢旧部交战，招降纳叛是常见手段；此卡为史实背景下的演绎。",
+          "chronicle": "史臣曰：旧旗换了颜色，旧人换了主子。",
+          "next": "a1_08",
+          "performance": "你扶着城垛朝河对岸喊，风灌进嗓子也不停，只把“降者免死”四个字咬得极清。"
+        },
+        {
+          "id": "a1_07_2",
+          "label": "不开门，亲率骑兵夜冲敌阵",
+          "tone": "bold",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 8,
+            "dread": 1,
+            "alignment": 5
+          },
+          "flags": [
+            "night_charge"
+          ],
+          "consequence": "你带五百骑从侧门杀出，火把照得黄河发红。旧部阵脚大乱，退三十里；你回城时，肩上插着自己的半截旗。",
+          "historyNote": "朱温用兵悍勇，常亲自冲锋，与黄巢旧部交战多有战功。",
+          "chronicle": "史臣曰：先打死喊话的人，再封住自己的耳朵。",
+          "next": "a1_08",
+          "performance": "你下城时只披了半甲，翻身上马，回身朝城头挥手：“别开城门，等我回来！”"
+        },
+        {
+          "id": "a1_07_3",
+          "label": "按兵不出，让唐军来援",
+          "tone": "cautious",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "consequence": "你闭城不出，急报发往河中。王重荣的援军三日后到，黄巢兵退走。城没丢，功劳簿上却添了王重荣一笔。",
+          "historyNote": "朱温当时受唐军节制，依赖王重荣等唐将支援；守城待援为合理想象。",
+          "chronicle": "史臣曰：城守住了，名字却写在别人后面。",
+          "next": "a1_08",
+          "performance": "你听着城外叫骂，慢慢坐下，手指在膝上敲两下，只对部将说：“等王重荣。”"
+        }
+      ]
+    },
+    {
+      "id": "a1_08",
+      "type": "event",
+      "act": 1,
+      "chapter": 2,
+      "order": 8,
+      "docType": "ledger",
+      "docTitle": "同州军府·粮册",
+      "docStamp": "粮",
+      "title": "粮道上的血",
+      "year": "中和三年·春（883）",
+      "place": "同州",
+      "body": "大军要吃粮，粮车却迟迟不到。押粮官跪在阶下，说沿路藩镇截了你的粮，还杀了三个押运兵。帐下众将喊“抢回去”；王重荣的使者端着茶，一言不发。帐外马在刨蹄，厨下已断炊两日；你再不决断，营里就要自己找粮了。",
+      "options": [
+        {
+          "id": "a1_08_1",
+          "label": "先礼后兵：上书唐廷，请王重荣压粮",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 10,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "grain_via_tang"
+          ],
+          "consequence": "你压着火，上书唐廷，请王重荣出面催粮。粮车三天后到，只是每车都少了两成；你把这笔账记在唐廷的本子上。",
+          "historyNote": "朱温依赖关中唐军粮道，早期对唐廷多所请求；粮耗细节为创作。",
+          "chronicle": "史臣曰：先把礼走完，账才好算。",
+          "next": "a1_09",
+          "performance": "你把火气压回喉咙，亲自铺纸提笔，字写得极稳，像把刀锋藏进笔墨里。"
+        },
+        {
+          "id": "a1_08_2",
+          "label": "纵兵劫回粮车，血债血偿",
+          "tone": "cruel",
+          "effects": {
+            "troops": 10,
+            "supplies": 10,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "raid_grain"
+          ],
+          "consequence": "你命骑兵循着车辙追出百里，把粮车抢回，也把沿途两个村子烧成了白地。粮到了，军心稳了，唐廷的弹章也到了。",
+          "historyNote": "唐末藩镇互相劫粮是常态；朱温以暴制暴符合其军风，但详情为创作。",
+          "chronicle": "史臣曰：粮车里装的，一半是米，一半是别人的命。",
+          "next": "a1_09",
+          "performance": "你听完粮车被劫，冷笑一声，把茶盏重重一放：“追。百里内，粮和血都带回来。”"
+        },
+        {
+          "id": "a1_08_3",
+          "label": "斩押粮官，另派心腹押运",
+          "tone": "law",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 1,
+            "alignment": 0
+          },
+          "consequence": "你一刀砍了押粮官，血溅在粮册上。新押粮官是你从砀山带出来的旧人，连夜带兵上路；沿途藩镇再没敢拦。",
+          "historyNote": "朱温治军严酷，对失职者多斩；具体押粮官为虚构人物。",
+          "chronicle": "史臣曰：先杀自己人，再去杀外人。",
+          "next": "a1_09",
+          "performance": "你盯着押粮官看了很久，久到他自己跪下，才淡淡开口：“军法怎么写，你知道。”"
+        },
+        {
+          "id": "a1_08_4",
+          "label": "与沿途藩镇“借粮”：拿唐廷诏书去压",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪空手套",
+          "hint": "敬翔：诏书能压住一个人，压不住一路的刀。",
+          "reveal": "拿诏书空手套白狼：钱粮只小增、圣眷-5、忌惮 +2，且埋下粮道不稳。",
+          "effects": {
+            "troops": 0,
+            "supplies": 8,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "force_grain"
+          ],
+          "consequence": "你拿着唐廷的诏书，派人到沿途藩镇“借粮”。有的镇认了，有的镇把诏书扔进火盆。粮凑了一半，仇家多了一路。",
+          "historyNote": "朱温早期以唐廷名义向藩镇征粮；具体“借粮”冲突为虚构。",
+          "chronicle": "史臣曰：拿纸换粮，换到的是半车米、一路恨。",
+          "next": "a1_09",
+          "performance": "你晃了晃手里的诏书，对使役笑道：“拿这个去借粮。”笑里带着几分碰运气的狠。"
+        }
+      ]
+    },
+    {
+      "id": "a1_09",
+      "type": "event",
+      "act": 1,
+      "chapter": 2,
+      "order": 9,
+      "docType": "military_report",
+      "docTitle": "长安·收复捷报",
+      "docStamp": "捷",
+      "title": "长安城下",
+      "year": "中和三年·四月（883）",
+      "place": "长安",
+      "body": "长安收复了。你率军从金光门杀入，城中坊市焦黑，宫门大开，黄巢的败兵往东奔去。各路唐军都在抢首功，你却立在残破的朱雀街口，听见有人喊：宫里的库房还没人守。宫门就在前面，你的马却慢了；这一步踏进去，忠与不忠都要重新算。",
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a1_09_2"
+      },
+      "options": [
+        {
+          "id": "a1_09_1",
+          "label": "先占宫库，把账册封存",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": 20,
+            "favor": 5,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "seize_changan_treasury"
+          ],
+          "consequence": "你抢先封了宫库，账册一箱不少。唐廷使臣赶到时，你已把库钥捧在手上：“臣为陛下守着。”",
+          "historyNote": "诸军收复长安后争抢府库常见；朱温是否首先封宫库史无明载，此为艺术化处理。",
+          "chronicle": "史臣曰：先把库房上锁，再去争首功。",
+          "next": "a1_10",
+          "performance": "你翻身下马，靴子踩过焦灰，径直走向宫库，吩咐左右：“先封门，记住每一箱。”"
+        },
+        {
+          "id": "a1_09_2",
+          "label": "让功王重荣，自己追击黄巢",
+          "tone": "historical",
+          "effects": {
+            "troops": 8,
+            "supplies": -5,
+            "favor": 12,
+            "dread": -1,
+            "alignment": 5
+          },
+          "flags": [
+            "pursue_huangchao"
+          ],
+          "consequence": "你主动把首功让给王重荣，自请追击黄巢。王重荣在捷报里为你多写了两句，唐廷的侯印也更近了一步。",
+          "historyNote": "朱温曾随王重荣等追击黄巢，战功卓著；让功细节为刻画其隐忍的创作。",
+          "chronicle": "史臣曰：把首功让出去，把后手留在手里。",
+          "next": "a1_10",
+          "performance": "你拉住王重荣的马缰，先拱手让功，再回身指向东面：“我追黄巢，首功归公。”"
+        },
+        {
+          "id": "a1_09_3",
+          "label": "纵兵搜括，充作军资",
+          "tone": "cruel",
+          "effects": {
+            "troops": 5,
+            "supplies": 20,
+            "favor": -10,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "loot_changan"
+          ],
+          "consequence": "你默许士卒搜括残坊。长安百姓刚躲过黄巢，又撞上你的兵；唐廷收到弹章时，你的军粮已堆成小山。",
+          "historyNote": "唐末官军入长安多有劫掠；朱温军纪较严，此选项为对暴行的反面描写。",
+          "chronicle": "史臣曰：收复者与劫掠者，有时穿着同一件衣裳。",
+          "next": "a1_10",
+          "performance": "你望了一眼哭嚎的街巷，别过脸，只把手往下一压：“各营自己取，别误了行军。”"
+        },
+        {
+          "id": "a1_09_4",
+          "label": "把“收复长安首功”的捷报直接递到御前",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（抢功）",
+          "hint": "敬翔：越级报功，等于告诉所有同僚：你们都不如我。",
+          "reveal": "抢功=圣眷小涨但忌惮大涨、历史契合-5，且王重荣等唐将转为冷眼。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 8,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "claim_first_credit"
+          ],
+          "consequence": "你越过王重荣，直接把捷报递到御前。皇帝大喜，王重荣却把茶盏重重地放下；此后你的粮道，再没这么顺过。",
+          "historyNote": "唐末论功需经主帅与朝廷，朱温当时为王重荣部下，越级抢功为虚构。",
+          "chronicle": "史臣曰：功是自己的，路是众人踩的。",
+          "next": "a1_10",
+          "performance": "你亲自在捷报上落款，吹干墨迹，嘴角带笑，眼底却防着王重荣的反应。"
+        }
+      ]
+    },
+    {
+      "id": "a1_10",
+      "type": "event",
+      "act": 1,
+      "chapter": 2,
+      "order": 10,
+      "docType": "banquet_seating",
+      "docTitle": "郓州·三家酒宴座次图",
+      "docStamp": "宴",
+      "title": "朱瑄的宴席",
+      "year": "中和三年·初夏（883）",
+      "place": "郓州",
+      "body": "赴任汴州前，朱瑄在郓州设宴。酒过三巡，他为朱瑾夹菜，又笑着把一枚都押衙的铜符推到你面前：“汴州空城一座，宣武军名存实亡。你我三家合兵，中原还不是咱们的？”朱瑾只把酒杯转了三圈，手指在桌下敲着刀鞘。",
+      "options": [
+        {
+          "id": "a1_10_1",
+          "label": "举杯结好，先应下“三家之盟”",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": 0,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "ally_zhuxuan"
+          ],
+          "consequence": "你举杯与朱瑄、朱瑾结为兄弟，约定互为犄角。酒席散后，你却在马车上对敬翔说：“盟是今天的，城是明天的。”",
+          "historyNote": "朱温初镇宣武，与朱瑄、朱瑾曾有好结盟抗秦宗权之实；早期关系确以合作共存。",
+          "chronicle": "史臣曰：盟是酒桌上订的，城是酒后拆的。",
+          "next": "a1_11",
+          "performance": "你举杯起身，先敬朱瑄再敬朱瑾，酒洒出一点，笑声却压过了满堂。"
+        },
+        {
+          "id": "a1_10_2",
+          "label": "借兵三千，先填汴州空营",
+          "tone": "cunning",
+          "effects": {
+            "troops": 8,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "borrow_zhu_troops"
+          ],
+          "consequence": "你只字不提议盟，只向朱瑄借兵三千。朱瑄笑着应了，朱瑾却皱了皱眉：“借出去的兵，还回得来么？”",
+          "historyNote": "朱温初任宣武兵力单薄，曾借援于邻镇；借兵细节为创作。",
+          "chronicle": "史臣曰：借来的兵，最后都成了自己的兵。",
+          "next": "a1_11",
+          "performance": "你只谈借兵，不碰盟字，趁朱瑾皱眉时把话头揽回：“千骑足矣，粮我自筹。”"
+        },
+        {
+          "id": "a1_10_3",
+          "label": "拒盟，连夜赶赴汴州",
+          "tone": "bold",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "consequence": "你放下酒盏：“三位都是朝廷的臣，盟不盟的，看诏书吧。”朱瑄的笑僵在脸上。你连夜起程，车后扬起的尘土遮住了郓州的灯火。",
+          "historyNote": "朱温与朱瑄的同盟后来破裂，但此时拒盟属 IF 化处理。",
+          "chronicle": "史臣曰：不碰杯的人，走得更快。",
+          "next": "a1_11",
+          "performance": "你放下酒盏，笑意一收：“朝廷的臣，看诏书。”随即转身，酒席还没散就起身。"
+        },
+        {
+          "id": "a1_10_4",
+          "label": "诱朱瑾写下“愿以兖州为汴州屏障”的密约",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义（空盟）",
+          "hint": "敬翔：蜜里调油的密约，墨迹一干就作废。",
+          "reveal": "诱签密约=留把柄：圣眷-5、忌惮 +2、历史契合-5，未来反而成为朱瑾反目的口实。",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "secret_pact_zhujin"
+          ],
+          "consequence": "你趁朱瑾微醺，诱他写下“愿以兖州为汴州屏障”的密约。墨迹未干，朱瑾的部将已把消息带回去；日后你背盟时，这张纸会被翻出来打你的脸。",
+          "historyNote": "朱瑾与朱温早期合作，后反目；诱签密约为虚构。",
+          "chronicle": "史臣曰：连蜜里亏出的油，也要算进账。",
+          "next": "a1_11",
+          "performance": "你压低声音哄朱瑾落笔，等他写完才慢慢笑起来，把密约折好贴胸收起。"
+        }
+      ]
+    },
+    {
+      "id": "a1_11",
+      "type": "event",
+      "act": 1,
+      "chapter": 2,
+      "order": 11,
+      "docType": "ledger",
+      "docTitle": "汴州·宣武军军册",
+      "docStamp": "册",
+      "title": "宣武军的空册",
+      "year": "中和三年·夏（883）",
+      "place": "汴州",
+      "body": "诏书到了：宣武军节度使。你捧着厚重军册翻开，第一页墨迹陈旧，后面却大半空白：在册兵额三万，实拿刀的人连三千都凑不出。幕僚低声说：“主公，这汴州，是接还是不接？”你扫过堂下，幕僚低头，只有王重荣的使者在笑。",
+      "options": [
+        {
+          "id": "a1_11_1",
+          "label": "接印，先贴榜招募流亡",
+          "tone": "historical",
+          "effects": {
+            "troops": 10,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "open_recruit"
+          ],
+          "consequence": "你接印下令：流亡者、旧军户、逃奴，凡愿执戈者给粮。榜文贴出三日，城门口排起长队，汴州的第一支兵就是这样凑出来的。",
+          "historyNote": "朱温初入汴州兵力薄弱，招纳流亡、扩充宣武军是史实所需的立足手段。",
+          "chronicle": "史臣曰：空册上的兵，是从粥棚里长出来的。",
+          "next": "a1_12",
+          "performance": "你接过印，看都不看空册，直接命人：“贴榜。愿执戈者，给粮。”声音又快又准。"
+        },
+        {
+          "id": "a1_11_2",
+          "label": "先向唐廷请饷，不领空头兵额",
+          "tone": "steady",
+          "effects": {
+            "troops": 0,
+            "supplies": 10,
+            "favor": 8,
+            "dread": -1,
+            "alignment": 3
+          },
+          "flags": [
+            "ask_supply"
+          ],
+          "consequence": "你上表请饷，措辞恭顺。唐廷拨来一批粮帛，虽然填不满军册，至少够你撑过初秋。",
+          "historyNote": "朱温初期多向唐廷请粮请赏，并以宣武节度使名义经营汴州。",
+          "chronicle": "史臣曰：先把朝廷的粮拿到，再谈自己的兵。",
+          "next": "a1_12",
+          "performance": "你把军册合上，上表时字字恭敬，心里却算着朝廷的粮能撑几时。"
+        },
+        {
+          "id": "a1_11_3",
+          "label": "抓丁充军，凑足纸面兵额",
+          "tone": "cruel",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": 0,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "pressgang"
+          ],
+          "consequence": "你命人按坊抽丁，十户出一丁，逃者连坐。兵册上的数字好看了，汴州街巷里却多了许多哭声；新兵眼里没有光，只有怕。",
+          "historyNote": "唐末藩镇盛行强征丁壮；朱温治军严酷，但招纳流亡可能是其前期主策。",
+          "chronicle": "史臣曰：册子满了，人心空了。",
+          "next": "a1_12",
+          "performance": "你把抽丁令掷在阶下，语气冷硬：“十户出一丁。逃者，连坐。”"
+        },
+        {
+          "id": "a1_11_4",
+          "label": "虚报军额，冒领朝廷粮饷",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（吃空饷）",
+          "hint": "敬翔：纸上的兵领得来粮，却上不了阵；查起来是要掉头的。",
+          "reveal": "吃空饷=钱粮+12但圣眷-12、忌惮 +2、历史契合-5；唐廷一旦查核，声望受损。",
+          "effects": {
+            "troops": 0,
+            "supplies": 12,
+            "favor": -12,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "ghost_troops"
+          ],
+          "consequence": "你把在册兵额仍报三万，每月的粮饷多领一成。钱粮到手了，唐廷的勾检官却在中秋前到了汴州，翻了翻你的军册。",
+          "historyNote": "虚报兵额、冒领粮饷是唐末藩镇积弊；朱温以精兵著称，此选项为反面虚构。",
+          "chronicle": "史臣曰：空册上的三万兵，吃掉了他的信用。",
+          "next": "a1_12",
+          "performance": "你提笔在军册上添了几个名字，笔尖略顿，随即笑道：“先领了再说。”"
+        }
+      ]
+    },
+    {
+      "id": "a1_12",
+      "type": "event",
+      "act": 1,
+      "chapter": 2,
+      "order": 12,
+      "docType": "dispatch",
+      "docTitle": "汴州城外·启程急报",
+      "docStamp": "行",
+      "title": "启程汴州",
+      "year": "中和三年·夏（883）",
+      "place": "黄河渡口",
+      "body": "旌节已到，部将却在黄河渡口停下了马。有人说汴州是座无底空城，去了就得替朝廷顶黄巢的余部；也有人劝你先在河中攒够本钱。河面风大，芦花扑在旗上像提前落下的雪；你回头看了一眼将校，他们都在等你的马鞭。",
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a1_12_1"
+      },
+      "options": [
+        {
+          "id": "a1_12_1",
+          "label": "即日渡河，入汴州",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "enter_bian"
+          ],
+          "consequence": "你把马鞭一指对岸：“汴州再空，也是咱们自己的城。”大军踏冰过河，宣武军的旗第一次插上汴州城头。",
+          "historyNote": "中和三年，朱温受任宣武军节度使，由河中率部入汴州。",
+          "chronicle": "史臣曰：空城也是城，先占着，再填人。",
+          "next": "a2_01",
+          "performance": "你站在河岸，马鞭一扬，声音被风吹得散开：“渡河。今晚到不了，明天连城都空了。”"
+        },
+        {
+          "id": "a1_12_2",
+          "label": "先回河中借足三月粮再走",
+          "tone": "delay",
+          "effects": {
+            "troops": 0,
+            "supplies": 10,
+            "favor": 3,
+            "dread": -1,
+            "alignment": -3
+          },
+          "consequence": "你先回河中借粮，三月后才慢吞吞渡河。城中流民已被邻镇招走一半；你得到的粮食，抵不过失去的时间。",
+          "historyNote": "朱温入汴时机史无明载，延迟进汴为虚构。",
+          "chronicle": "史臣曰：粮等得起，城不等。",
+          "next": "a2_01",
+          "performance": "你勒住马，回望河中方向：“先回去借粮。”说完自己也知道，这一回头会丢掉些什么。"
+        },
+        {
+          "id": "a1_12_3",
+          "label": "分兵一半守河中，一半入汴",
+          "tone": "steady",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 3,
+            "dread": 1,
+            "alignment": -3
+          },
+          "consequence": "你把兵分成两半，一半守黄河渡口，一半随你入汴。王重荣夸你稳重，帐下将领却嘀咕：“这不是给自己留后路么？”",
+          "historyNote": "朱温以宣武为根据地后，多留兵守要冲；分兵河中为虚构。",
+          "chronicle": "史臣曰：两只脚踩两条船，走不快，也掉不下水。",
+          "next": "a2_01",
+          "performance": "你分兵时左右各看一眼，手指在地图上一划：“一半守河，一半跟我走。”"
+        },
+        {
+          "id": "a1_12_4",
+          "label": "沿途宣称“奉密诏讨贼”，把唐廷旗号举得更高",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪正统",
+          "hint": "敬翔：没有密诏的密诏，第一天好用，第二天就是欺君。",
+          "reveal": "假称密诏=圣眷+10、忌惮 +2、历史契合-5；唐廷追查后反而猜疑，且无实际兵粮收益。",
+          "effects": {
+            "troops": 3,
+            "supplies": 0,
+            "favor": 10,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "fake_edict"
+          ],
+          "consequence": "你命人沿途高喊“奉密诏讨贼”，州县纷纷开门。捷报到长安，皇帝却问左右：“朕几时发过这道密诏？”",
+          "historyNote": "假称密诏为虚构；朱温入汴依靠的是正式任命与唐廷名义。",
+          "chronicle": "史臣曰：借来的旗号，终要还的。",
+          "next": "a2_01",
+          "performance": "你命旗手把唐廷旗号举高，朗声宣称：“奉密诏讨贼！”声音很亮，眼神却在观察谁敢质疑。"
+        }
+      ]
+    },
+    {
+      "id": "a2_01",
+      "type": "event",
+      "act": 2,
+      "docType": "dispatch",
+      "docTitle": "汴州·到任急报",
+      "docStamp": "空",
+      "title": "空城汴州",
+      "year": "中和三年·夏（883）",
+      "place": "汴州",
+      "body": "你带兵入汴州，迎接你的是一座空城：坊门朽烂，粮仓见底，城中能拿刀的青壮不满一万。四野都是黄巢散兵和流民，炊烟比箭还稀。堂上摆着宣武军节度使的印，印比城门还轻。你踩了踩阶前的灰，回头问：这城里，还有几户人家？只有风卷着草屑穿过空街。",
+      "options": [
+        {
+          "id": "a2_01_1",
+          "label": "开仓募流民，编入行伍",
+          "tone": "historical",
+          "effects": {
+            "troops": 15,
+            "supplies": -15,
+            "favor": 0,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "recruit_refugees"
+          ],
+          "consequence": "你命人打开仅存的两座仓，粥棚从城门口摆到关厢。三天后，数千流民跪在阶下，叫你“朱将军”。",
+          "historyNote": "朱温初镇汴州时兵少粮乏，招纳流亡、扩编宣武军是其立足根本。",
+          "chronicle": "史臣曰：空城不空，饥民就是兵。",
+          "next": "a2_07",
+          "performance": "你抓起一把空仓底的灰，扬手一撒：“开仓。能拿刀的，都算宣武军的兵。”"
+        },
+        {
+          "id": "a2_01_2",
+          "label": "清点旧军户，裁汰老弱",
+          "tone": "steady",
+          "effects": {
+            "troops": -5,
+            "supplies": 5,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "consequence": "你按军籍逐一点名，把老弱和私役一批批剔出去。兵额少了一截，军饷却能发足，唐廷的使者也在簿上点了头。",
+          "historyNote": "唐末藩镇兵冗，朱温治军严整，以精兵称雄；裁军细节为虚构。",
+          "chronicle": "史臣曰：先算账，再算人。",
+          "next": "a2_07",
+          "performance": "你翻着旧军籍，指尖点过一串老弱名字，头也不抬：“划掉。”"
+        },
+        {
+          "id": "a2_01_3",
+          "label": "向天平军朱瑄借粮",
+          "tone": "debt",
+          "effects": {
+            "troops": 5,
+            "supplies": 10,
+            "favor": 0,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "debt_zhuxuan"
+          ],
+          "consequence": "朱瑄是你的旧识，答应借粮三万石，条件是一句话：“以后有事，别忘了郓州。”你笑着应下，把人情记在了账本第一页。",
+          "historyNote": "朱瑄镇郓州，曾助朱温抗击秦宗权；后为朱温所并。此时借粮为史实背景下的合理演绎。",
+          "chronicle": "史臣曰：借来的粮，迟早要用别人的城来还。",
+          "next": "a2_07",
+          "performance": "你写了一封语气亲热的借粮信，封口前又添一句“他日必还”，自己都笑了下。"
+        }
+      ],
+      "chapter": 2,
+      "order": 13
+    },
+    {
+      "id": "a2_07",
+      "type": "event",
+      "act": 2,
+      "chapter": 3,
+      "order": 14,
+      "docType": "ledger",
+      "docTitle": "汴河码头·漕运粮册",
+      "docStamp": "漕",
+      "title": "汴河粮船",
+      "year": "中和三年·秋（883）",
+      "place": "汴州·汴河码头",
+      "body": "秋粮从淮河进汴河，十几艘粮船停在城下。船主们说年景不好，愿交三成；幕僚说军府无钱，至少抽五成。码头上的脚夫盯着粮袋，城头的新兵也盯着你的令旗。你把目光从粮袋移到船主脸上：这些人见过你，也见过别人。",
+      "options": [
+        {
+          "id": "a2_07_1",
+          "label": "设卡抽税，留粮于商",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 12,
+            "favor": 3,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "tax_grain"
+          ],
+          "consequence": "你设卡抽三成，余粮随商人流通。码头重新热闹起来，军府仓廪也慢慢有了底；商人们说，这位朱帅比别处讲规矩。",
+          "historyNote": "朱温以汴州为漕运枢纽，重视商税与粮运；具体税率为创作。",
+          "chronicle": "史臣曰：把路养活了，粮才会回来。",
+          "next": "a2_08",
+          "performance": "你站在码头，伸出三根手指晃了晃：“三成。船走粮留，下回还来。”"
+        },
+        {
+          "id": "a2_07_2",
+          "label": "军管漕运，抽五成充军",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 15,
+            "favor": 0,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "militarize_grain"
+          ],
+          "consequence": "你派兵接管码头，抽五成入官仓。粮仓满了，船主却连夜把空船撑回淮河，临走还骂了一句“强盗”。",
+          "historyNote": "唐末藩镇军府常节制漕运以充军粮；朱温对汴河控制是其根本。",
+          "chronicle": "史臣曰：一次抽足，来年船不来。",
+          "next": "a2_08",
+          "performance": "你把手一挥，兵士立刻封了跳板：“五成入官仓。谁不服，跟我的刀说。”"
+        },
+        {
+          "id": "a2_07_3",
+          "label": "开仓平粜，先安城中百姓",
+          "tone": "anchor",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 10,
+            "dread": -1,
+            "alignment": 3
+          },
+          "flags": [
+            "cheap_grain"
+          ],
+          "consequence": "你拿出军粮平粜，汴州粮价当日跌了一半。百姓在衙门口磕头，幕僚却看着账本叹气：军中的粮，撑不到冬天了。",
+          "historyNote": "朱温初镇汴州多招抚流亡、安民以固根本；平粜细节属合理演绎。",
+          "chronicle": "史臣曰：先让百姓有饭吃，才有人替你守城。",
+          "next": "a2_08",
+          "performance": "你看着排队领粥的百姓，声音放缓：“开仓平粜，先让汴州人吃口饱饭。”"
+        },
+        {
+          "id": "a2_07_4",
+          "label": "把粮船全数扣下，连船主一起编入军户",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（抢粮）",
+          "hint": "敬翔：一网打尽的粮，吃完就没了；船主变成兵，替你看不住码头。",
+          "reveal": "全数扣押=钱粮+20、忌惮 +3、圣眷-5、历史契合-8；此后漕运凋敝，后续钱粮收益缩水。",
+          "effects": {
+            "troops": 5,
+            "supplies": 20,
+            "favor": -5,
+            "dread": 3,
+            "alignment": -8
+          },
+          "flags": [
+            "seize_grain_fleet"
+          ],
+          "consequence": "你下令封江：粮船全扣，船主编入军户。仓里一下子满了。可此后漕船绕道而行，汴河码头冷得像冬天；你抢来的粮，吃到第三个月就见了底。",
+          "historyNote": "强扣粮船为虚构；唐末漕运需商民合作，杀鸡取卵难以持久。",
+          "chronicle": "史臣曰：连船带人抢来，来年就只剩空码头。",
+          "next": "a2_08",
+          "performance": "你盯着满江粮船，眼神一点点变狠：“全扣。船主也留下，编入军户。”"
+        }
+      ]
+    },
+    {
+      "id": "a2_08",
+      "type": "event",
+      "act": 2,
+      "chapter": 3,
+      "order": 15,
+      "docType": "letter",
+      "docTitle": "汴州·葛从周降书",
+      "docStamp": "降",
+      "title": "葛从周的降书",
+      "year": "中和三年·冬（883）",
+      "place": "汴州",
+      "body": "一封信送到案上，落款是黄巢旧将葛从周。信里说：愿带三千旧部归降，只求不拆散他的兵，让旧将仍统旧卒。帐下有人冷笑：“黄巢的人，降了又反，反了又降。”信纸边角被汗浸软了；众将齐刷刷看向你，等你开口说“准”或“不准”。",
+      "options": [
+        {
+          "id": "a2_08_1",
+          "label": "亲出城门迎降，许其旧部不散",
+          "tone": "historical",
+          "effects": {
+            "troops": 12,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 5
+          },
+          "flags": [
+            "accept_ge"
+          ],
+          "consequence": "你亲自出城迎接葛从周，当众折箭为誓：“旧部不散，将领旧用。”三千降卒跪伏道旁；从此宣武军多了一支悍骑。",
+          "historyNote": "葛从周为朱温麾下名将，早年从黄巢，后归朱温；收编旧部为合理想象。",
+          "chronicle": "史臣曰：收降卒先收心，折箭比刀好用。",
+          "next": "a2_09",
+          "performance": "你亲自迎到城门口，扶起葛从周，当众折箭：“旧部不散，旧将仍旧。”"
+        },
+        {
+          "id": "a2_08_2",
+          "label": "受其降，但打散旧部",
+          "tone": "cunning",
+          "effects": {
+            "troops": 8,
+            "supplies": 0,
+            "favor": 0,
+            "dread": 1,
+            "alignment": -3
+          },
+          "consequence": "你收了葛从周的降书，却把三千旧部拆入各营，只留他本人独领一营。他谢恩时没抬头；你看不见他袖中攥紧的拳头。",
+          "historyNote": "朱温收编降卒时常用打散整编、以亲信监军之法；葛从周仍受重用为史实。",
+          "chronicle": "史臣曰：兵散了，心也散了。",
+          "next": "a2_09",
+          "performance": "你笑着受降，转身却对副将低声吩咐：“打散，编入各营，一个都不许抱团。”"
+        },
+        {
+          "id": "a2_08_3",
+          "label": "斩来使，拒其降",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "consequence": "你斩了来使，把人头送回葛从周营中。葛从周连夜拔营退走，临走烧了沿路三座粮仓。你多了一个敌人，少了一支兵。",
+          "historyNote": "葛从周实归朱温，并非被拒；斩使拒降为虚构分支。",
+          "chronicle": "史臣曰：把人逼成敌人，比养敌人还贵。",
+          "next": "a2_09",
+          "performance": "你连信都没拆完，就把来使推出辕门：“斩。人头送回去。”声音没一丝起伏。"
+        },
+        {
+          "id": "a2_08_4",
+          "label": "收下葛从周，却暗中给三千旧部“断粮”逼其自散",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪控制",
+          "hint": "敬翔：饿散的兵不会回家，只会去投别的营。",
+          "reveal": "断粮逼散=兵势只小增、钱粮+5，却忌惮 +2、契合-5；降卒流失后战力不稳。",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": -3,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "starve_de_ge"
+          ],
+          "consequence": "你表面收下葛从周，暗中断其粮草，想逼旧部自散。半月后，三千降卒果然散了——带着你的军情，投了秦宗权。",
+          "historyNote": "收降后断粮逼散为虚构，且与朱温笼络降将的做法相反。",
+          "chronicle": "史臣曰：省了粮，送走了三千把刀。",
+          "next": "a2_09",
+          "performance": "你拍着葛从周肩说“安心”，同时朝粮官递眼色：断他的粮，看旧部散不散。"
+        }
+      ]
+    },
+    {
+      "id": "a2_09",
+      "type": "event",
+      "act": 2,
+      "chapter": 3,
+      "order": 16,
+      "docType": "banquet_seating",
+      "docTitle": "汴州·上源驿前夜座次图",
+      "docStamp": "谋",
+      "title": "上源驿前夜",
+      "year": "中和四年·五月（884）",
+      "place": "汴州",
+      "body": "李克用的沙陀军明天到汴州。幕僚连夜摆座次图：晋王坐主位还是客位？酒过几巡下手？屏风后藏多少人？你看着图上那一点朱红，忽然问：“他的三百骑，今夜宿在城外哪个营？”屏风后烛火噼啪一声，幕僚不敢抬头，等你落笔。",
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a2_09_1"
+      },
+      "options": [
+        {
+          "id": "a2_09_1",
+          "label": "按图设伏，定在夜半举火",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "plan_fire"
+          ],
+          "consequence": "你把朱笔点在座次图最末：“主位给他，刀也给他。”屏风后、驿墙外、酒窖里，伏兵各就各位；只等夜半风起。",
+          "historyNote": "中和四年，朱温于上源驿设宴伏击李克用；史实中大火未成，李克用脱身。",
+          "chronicle": "史臣曰：座次图上最亮的一点，是给他留的火。",
+          "next": "a2_02",
+          "performance": "你在座次图末点下朱笔，像点一处死穴，轻声说：“三更，火起为号。”"
+        },
+        {
+          "id": "a2_09_2",
+          "label": "城外犒军，只请李克用一人入城",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "split_li_guard"
+          ],
+          "consequence": "你把三百沙陀骑留在城外犒赏，只请李克用一人入城赴宴。李克用看了看城门，笑：“朱帅好客。”随手点了二十名亲卫跟进去。",
+          "historyNote": "上源驿之变前朱温竭力示好、麻痹李克用；分散其兵为合理想象。",
+          "chronicle": "史臣曰：先隔开腿，再碰杯。",
+          "next": "a2_02",
+          "performance": "你笑着吩咐城门口：“只请晋王一人入城，三百骑留在城外吃酒。”"
+        },
+        {
+          "id": "a2_09_3",
+          "label": "称病不见，让胡真代为设宴",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": -5,
+            "dread": -1,
+            "alignment": -3
+          },
+          "consequence": "你称病不出，命胡真设宴款待。李克用席间未多言，只问了一句：“朱帅的病，怎么偏偏在这两天？”酒没喝完，他就起身告辞了。",
+          "historyNote": "上源驿之宴朱温实为东道主；托病不出为虚构。",
+          "chronicle": "史臣曰：不敢碰杯的人，也别想按住对方的刀。",
+          "next": "a2_02",
+          "performance": "你往榻上一靠，扯过被子盖住半张脸：“就说我病了。胡真，你去陪客。”"
+        },
+        {
+          "id": "a2_09_4",
+          "label": "把自己的节度使府让给李克用住，显最大诚意",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义（引狼入室）",
+          "hint": "敬翔：主人都搬出去了，客人的刀还放在谁家？",
+          "reveal": "让府=引狼入室：兵势-5、钱粮-10、忌惮 +1；李克用亲兵入城，反客为主。",
+          "effects": {
+            "troops": -5,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -5
+          },
+          "flags": [
+            "lend_mansion"
+          ],
+          "consequence": "你把节度使府让给李克用下榻，自己搬进驿馆。沙陀亲兵大摇大摆进了内院，把你的亲卫挤到门外；夜里你睡着，都能听见他们磨刀的声音。",
+          "historyNote": "朱温并未让府；此选项为反讽式虚构，展示假仁义之险。",
+          "chronicle": "史臣曰：把床让出去，就别怪别人抽你的枕头。",
+          "next": "a2_02",
+          "performance": "你命人把自己的节度使府腾空，拍着李克用的手笑：“晋王住得舒坦，我才安心。”"
+        }
+      ]
+    },
+    {
+      "id": "a2_02",
+      "type": "event",
+      "act": 2,
+      "docType": "banquet_seating",
+      "docTitle": "汴州上源驿·酒宴座次图",
+      "docStamp": "宴",
+      "title": "上源驿的酒",
+      "year": "中和四年·五月（884）",
+      "place": "汴州·上源驿",
+      "body": "李克用破黄巢于中牟，领沙陀骁骑过汴州。你设宴上源驿：主位该给晋王，还是留给自己？堂下伏兵已备，廊下酒温尚热。李克用举杯笑问：“朱帅，这汴州酒，比太原酒如何？”他身后三百亲兵按刀而立；你袖中的手，正摸着那只掷杯为号的玉盏。",
+      "options": [
+        {
+          "id": "a2_02_1",
+          "label": "让主位，放他北归",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -8
+          },
+          "flags": [
+            "release_li"
+          ],
+          "consequence": "你笑着起身，把主位让给李克用，自己坐了下首。酒散后，你亲自送到城门。他回头一拱手：“这份情，某记下了。”——却是记了一辈子。",
+          "historyNote": "史实中朱温于上源驿设伏谋害李克用，李克用因大雨脱身；此选项为关键 IF 分支。",
+          "chronicle": "史臣曰：他放走的不是一个人，是一支悬在后梁头顶的箭。",
+          "next": "a2_10",
+          "performance": "你笑着起身把主位让出，自己坐到下首，端酒时手指却在盏沿停了一瞬。"
+        },
+        {
+          "id": "a2_02_2",
+          "label": "席间掷杯，伏兵杀之",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 5,
+            "alignment": -8
+          },
+          "flags": [
+            "kill_li"
+          ],
+          "consequence": "杯落，刀起。伏兵从屏风后撞出，李克用至死还在问“为何”。驿门被血糊住，天亮时，三百沙陀亲兵只活了几个。你把人头封好，却连夜调兵守黄河。",
+          "historyNote": "上源驿之变是朱温一生最险的赌博；史实是伏火未成，李克用缒城得脱。此处“击杀成功”为 IF。",
+          "chronicle": "史臣曰：杀一人而惊天下，晋王之位遂虚。",
+          "next": "a2_10",
+          "performance": "你举杯到一半，袖子里的手忽然一松，玉盏坠地：“摔杯！”屏风后甲叶齐响。"
+        },
+        {
+          "id": "a2_02_3",
+          "label": "夜半纵火，焚驿",
+          "tone": "historical",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 5,
+            "alignment": 5
+          },
+          "flags": [
+            "fire_li",
+            "li_escaped"
+          ],
+          "consequence": "三更火起，上源驿烧成一座火笼。沙陀亲兵护着李克用冒死冲门，恰逢骤雨，他踩着瓦砾翻墙而走。你赶到时，只捡到一柄烫手的刀。",
+          "historyNote": "中和四年，朱温于上源驿夜焚李克用，适逢大雨，李克用得脱；梁晋自此结为死仇。",
+          "chronicle": "史臣曰：火没烧尽，雨先替他熄了。",
+          "next": "a2_10",
+          "performance": "你盯着更漏，等到三更才把火折子往桌下一丢，低声道：“烧。”"
+        },
+        {
+          "id": "a2_02_4",
+          "label": "撤去伏兵，与李克用歃血结盟",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（假盟）",
+          "hint": "敬翔：晋王的盟书，从来不写在酒桌上。",
+          "reveal": "结盟不是免战牌：李克用照样北归，北疆照样压境；你只换来眼前人情，且不触发 E3/E4 特殊线。",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -8
+          },
+          "flags": [
+            "blood_oath_li"
+          ],
+          "consequence": "你撤了伏兵，与李克用歃血为盟。他一饮而尽，拍着你的肩说“晋王记下了”。酒散之后，汴州依旧孤城一座；他带走的，是你的酒肉和一个没打算兑现的承诺。",
+          "historyNote": "上源驿实为杀局；结盟为虚构，李克用的骁骑不会因此替你守中原。",
+          "chronicle": "史臣曰：歃血为盟，血是酒兑的，盟是嘴说的。",
+          "next": "a2_10",
+          "performance": "你令伏兵退下，割破手腕滴酒入盏：“晋王，歃血为盟。”眼睛却清清楚楚看见他的刀。"
+        }
+      ],
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a2_02_3"
+      },
+      "chapter": 2,
+      "order": 17
+    },
+    {
+      "id": "a2_10",
+      "type": "event",
+      "act": 2,
+      "chapter": 3,
+      "order": 18,
+      "docType": "dispatch",
+      "docTitle": "汴州·蔡州使节急报",
+      "docStamp": "使",
+      "title": "蔡州的使节",
+      "year": "光启三年·春（887）",
+      "place": "汴州",
+      "body": "秦宗权的使者捧来一方金印，匣盖一开，殿里都晃眼。使者说：“蔡皇愿与朱帅共分天下：淮北归您，河南归他。”帐下有人咽口水。使者又笑：“若朱帅不允，蔡军明日便到汴州吃早饭。”金印在灯下泛冷光，殿中无人敢先开口。",
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a2_10_1"
+      },
+      "options": [
+        {
+          "id": "a2_10_1",
+          "label": "斩使毁印，传首诸镇",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 15,
+            "dread": 1,
+            "alignment": 5
+          },
+          "flags": [
+            "kill_qin_envoy"
+          ],
+          "consequence": "你命人当众斩了使者，把金印熔成三块，人头送往长安与邻镇。秦宗权得报，把帅旗往南一指：“朱三，给脸不要脸！”",
+          "historyNote": "朱温与秦宗权是生死之敌，最终将其槛送长安；斩使为史实立场下的戏剧化。",
+          "chronicle": "史臣曰：把金印熔了，熔出的是决心。",
+          "next": "a2_03",
+          "performance": "你当众把金印砸裂，喝令：“斩使！头传诸镇，印熔了。”"
+        },
+        {
+          "id": "a2_10_2",
+          "label": "留使缓兵，收下金印不发话",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": 10,
+            "favor": -8,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "keep_qin_envoy"
+          ],
+          "consequence": "你把使者留在驿馆，金印收了却不回话。秦宗权摸不清你的底，暂缓一月；唐廷的密探却把“朱全忠收蔡印”五个字送进了长安。",
+          "historyNote": "朱温与秦宗权长期相持，假意周旋有可能；收印不表态为虚构。",
+          "chronicle": "史臣曰：收了印，就等于把手伸进了火里。",
+          "next": "a2_03",
+          "performance": "你收下金印，笑着请使者去驿馆歇息，却始终不给一句准话。"
+        },
+        {
+          "id": "a2_10_3",
+          "label": "把使者送往长安，让朝廷断",
+          "tone": "steady",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 10,
+            "dread": 0,
+            "alignment": -3
+          },
+          "consequence": "你把使者与金印一起押送长安，让皇帝去发落。使者一路高喊“朱全忠私通蔡贼”，你听见了，也当没听见。",
+          "historyNote": "朱温以唐廷名义讨秦宗权是史实；送使由朝廷处置为合理想象。",
+          "chronicle": "史臣曰：把难题送进长安，长安也把难题记在你名下。",
+          "next": "a2_03",
+          "performance": "你把使者请上马车，语气温和：“送长安，请陛下定夺。”手却在帘后压下。"
+        },
+        {
+          "id": "a2_10_4",
+          "label": "收下金印，暗许“二分天下”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（缓兵）",
+          "hint": "敬翔：和二贼分天下，赢了是贼，输了还是贼。",
+          "reveal": "与秦宗权密约=钱粮+8、兵势+5，但圣眷-12、忌惮 +2、契合-8，且秦宗权不会罢手。",
+          "effects": {
+            "troops": 5,
+            "supplies": 8,
+            "favor": -12,
+            "dread": 2,
+            "alignment": -8
+          },
+          "flags": [
+            "deal_qin"
+          ],
+          "consequence": "你收下金印，回信含糊许下“以汝水为界”。秦宗权哈哈一笑，把兵锋转向郓州；唐廷的斥责诏书却先砸到你案头。",
+          "historyNote": "二分天下为虚构；朱温最终以灭秦宗权立威，是其崛起关键。",
+          "chronicle": "史臣曰：与虎分肉，最后分的是自己的手。",
+          "next": "a2_03",
+          "performance": "你拿着金印在灯下照了照，笑得意味深长：“二分天下……先应着。”"
+        }
+      ]
+    },
+    {
+      "id": "a2_03",
+      "type": "event",
+      "act": 2,
+      "docType": "dispatch",
+      "docTitle": "汴州·蔡州军情急报",
+      "docStamp": "急",
+      "title": "秦宗权压境",
+      "year": "光启三年·春（887）",
+      "place": "汴州",
+      "body": "蔡州秦宗权的军报像雪片一样砸进汴州：他已称帝，分兵四出，所过焚掠，残骸蔽野。斥候报说，前锋距汴州不过两日；城中刚募的新兵，听说“蔡兵吃人”，夜里就跑了二百。你展开地图，汴州城外一片空白，连一处可退的关隘都没有，只有黄河在远处响。",
+      "options": [
+        {
+          "id": "a2_03_1",
+          "label": "尽出库银，夜袭蔡营",
+          "tone": "historical",
+          "effects": {
+            "troops": 10,
+            "supplies": -15,
+            "favor": -5,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "night_raid"
+          ],
+          "consequence": "你把库中银帛全搬出来，当众分赏，夜半开门出袭。蔡营没想到你会抢先动手，往南退了三十里；可汴州的粮仓，也空了一半。",
+          "historyNote": "朱温与秦宗权相持数年，屡败其军；夜袭为戏剧化浓缩，粮尽赏军是常见战术。",
+          "chronicle": "史臣曰：拿钱买命，再拿命换钱，他从不亏。",
+          "next": "a2_11",
+          "performance": "你把库银往案上一倒，银光晃眼：“都拿去。今夜出城，赏钱翻倍。”"
+        },
+        {
+          "id": "a2_03_2",
+          "label": "坚壁不出，向郓兖求援",
+          "tone": "debt",
+          "effects": {
+            "troops": -5,
+            "supplies": 5,
+            "favor": 0,
+            "dread": -4,
+            "alignment": -3
+          },
+          "flags": [
+            "call_zhujin"
+          ],
+          "consequence": "四门紧闭，求援书分送郓州朱瑄、兖州朱瑾。蔡军骂阵半月，城头不理。援军到时，秦宗权退了，你欠下的人情却更重了。",
+          "historyNote": "朱温曾向朱瑄、朱瑾求救以抗秦宗权；此后反目吞并，是唐末藩镇互噬的常态。",
+          "chronicle": "史臣曰：闭门忍骂，开门还债。",
+          "next": "a2_11",
+          "performance": "你命人把四门闩死，回身写求援书，笔尖发急：“郓州、兖州，都给我请来。”"
+        },
+        {
+          "id": "a2_03_3",
+          "label": "遣使许秦宗权“二分天下”",
+          "tone": "if",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": -10,
+            "dread": 5,
+            "alignment": -8
+          },
+          "flags": [
+            "deal_qin"
+          ],
+          "consequence": "你写去一封措辞谦卑的密信，约定以汝水为界，各取一半中原。秦宗权果然缓了一缓，汴州得喘口气；唐廷的使者却当庭斥你“通贼”。",
+          "historyNote": "朱温与秦宗权是生死之敌，终将其擒送长安；“二分天下”为虚构权谋选项。",
+          "chronicle": "史臣曰：和谈是假，喘气是真。",
+          "next": "a2_11",
+          "misleading": true,
+          "misleadType": "糖衣（缓兵）",
+          "hint": "敬翔：二分天下？秦宗权要的是整个中原，不是汝水。",
+          "reveal": "短期喘口气，长期背“通贼”骂名：圣眷 -10、忌惮 +5、历史契合 -8，且秦宗权不会因此消失。",
+          "performance": "你提笔写密信时咬着后槽牙，字却极软：“与蔡皇隔汝水而治，各取一半。”"
+        }
+      ],
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a2_03_2"
+      },
+      "chapter": 2,
+      "order": 19
+    },
+    {
+      "id": "a2_11",
+      "type": "event",
+      "act": 2,
+      "chapter": 4,
+      "order": 20,
+      "docType": "military_report",
+      "docTitle": "蔡州城下·雪夜军报",
+      "docStamp": "围",
+      "title": "蔡州城外的雪",
+      "year": "光启三年·秋（887）",
+      "place": "蔡州",
+      "body": "你反攻到蔡州城下。城头挂着一排风干的尸首，雪落在上面，像撒了一层盐。蔡军夜里在城头唱歌，声音嘶哑；你的士卒听见了，有人骂“吃人的东西”，有人却低下头吐。营中粮车只剩最后十辆。风从城头灌下来，火把被吹得东倒西歪。",
+      "options": [
+        {
+          "id": "a2_11_1",
+          "label": "筑长围，断其粮道",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "siege_caizhou"
+          ],
+          "consequence": "你命士卒围着蔡州筑墙挖沟，夜里火把连成一条红线。蔡军几次出城冲阵都被打回；城里的歌声，一天比一天低。",
+          "historyNote": "朱温与秦宗权相持数年，围困蔡州、断其粮道符合其持久用兵特点。",
+          "chronicle": "史臣曰：围城不杀人，只让城自己缩。",
+          "next": "a2_04",
+          "performance": "你拄刀立在雪里，望着蔡州城头，只吐两个字：“筑墙。”"
+        },
+        {
+          "id": "a2_11_2",
+          "label": "夜袭蔡营，抢在秦宗权之前动手",
+          "tone": "bold",
+          "effects": {
+            "troops": 8,
+            "supplies": -10,
+            "favor": 0,
+            "dread": 1,
+            "alignment": 0
+          },
+          "flags": [
+            "raid_cai"
+          ],
+          "consequence": "你趁雪夜突袭蔡军营寨。蔡军没想到你会来，丢下几百架木架往城里退；你的兵抢回了粮，也看见帐中挂着的东西，回来后再没人吃得下饭。",
+          "historyNote": "朱温与秦宗权多次交战，互有胜负；雪夜突袭为戏剧化。",
+          "chronicle": "史臣曰：先砸了对方的锅，再谈吃不吃得下饭。",
+          "next": "a2_04",
+          "performance": "你翻身上马，刀鞘一拍：“趁雪还没停，先踹了他的营！”"
+        },
+        {
+          "id": "a2_11_3",
+          "label": "决汴水灌城，水淹蔡州",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "flood_caizhou"
+          ],
+          "consequence": "你命人掘堤引水，浊流漫进蔡州外郭。城中浮起无数尸体；蔡军把百姓赶上城头当盾牌，你的兵看着，手里的锹停在半空。",
+          "historyNote": "唐末围城常用水攻；朱温是否水灌蔡州史无明载，此为虚构。",
+          "chronicle": "史臣曰：水洗得净城，洗不净人。",
+          "next": "a2_04",
+          "performance": "你蹲在河堤上抓起一把湿土，松开手，冷声道：“掘堤，灌城。”"
+        },
+        {
+          "id": "a2_11_4",
+          "label": "放城中老弱出城，显“仁义之师”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义",
+          "hint": "敬翔：放出来的是老弱，混在里面的也可能是蔡军细作。",
+          "reveal": "放老弱出城=兵势/钱粮受损，且细作混入；得名声但军心不稳，后续围城受扰。",
+          "effects": {
+            "troops": 5,
+            "supplies": -8,
+            "favor": 8,
+            "dread": -1,
+            "alignment": -3
+          },
+          "flags": [
+            "relieve_caizhou"
+          ],
+          "consequence": "你下令放老弱出城，粥棚搭在营外。蔡军趁乱混出几百降兵，夜里烧了你的两座粮棚。粥棚里哭声一片，你听不出哪个是真百姓。",
+          "historyNote": "秦宗权军残暴，放民出城有仁道色彩，但军事风险高；此选项为虚构。",
+          "chronicle": "史臣曰：仁义搭了粥棚，间谍钻了空子。",
+          "next": "a2_04",
+          "performance": "你朝城头望了很久，才挥手：“开条口子，放老弱出来。”声音轻得像叹息。"
+        }
+      ]
+    },
+    {
+      "id": "a2_04",
+      "type": "event",
+      "act": 2,
+      "docType": "military_report",
+      "docTitle": "汴州城下·蔡军阵前",
+      "docStamp": "腥",
+      "title": "阵前食人",
+      "year": "光启三年·冬（887）",
+      "place": "汴州城下",
+      "body": "蔡军阵前竖着木架，架上不是旗帜，是腌过的人腿。风一吹，腥气漫过护城河。你的士卒蹲在垛口呕吐，一个新兵回头问你：“将军，他们……真吃人？”城下鼓声又起，秦宗权的使者在喊你出城。河面漂着碎布，城头没人敢答话；你知道再不打，军心就要散了。",
+      "options": [
+        {
+          "id": "a2_04_1",
+          "label": "斩蔡俘祭旗，宣其食人之罪",
+          "tone": "historical",
+          "effects": {
+            "troops": 10,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 5,
+            "alignment": 0
+          },
+          "flags": [
+            "expose_cannibal"
+          ],
+          "consequence": "你命人把三名蔡军俘虏押上城楼，历数其食人罪状，当众斩祭军旗。血一溅，城头士卒喊“杀！”，声音盖过了河风。",
+          "historyNote": "秦宗权军以残暴著称，史载其“所至屠残人物，燔烧郡邑”，军中乏食时掠人而食；此卡细节具象化其暴行。",
+          "chronicle": "史臣曰：以暴止暴，城头没有干净人。",
+          "next": "a2_05",
+          "performance": "你命人把蔡俘按在军旗前，拔刀指向城下木架：“让弟兄们看看，畜生是什么下场。”"
+        },
+        {
+          "id": "a2_04_2",
+          "label": "散檄文，告天下秦氏食人",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 10,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "cannibal_manifesto"
+          ],
+          "consequence": "你把蔡军食人的事写进檄文，抄散诸道。唐廷得书震动，诏书褒你“忠愤”。只是城下蔡军见了檄文，只把木架又加高了一层。",
+          "historyNote": "朱温以“讨贼”名义争取唐廷支持，舆论战是藩镇政治的重要一环。",
+          "chronicle": "史臣曰：一支笔能顶一阵箭，顶不了一冬粮。",
+          "next": "a2_05",
+          "performance": "你坐回案前铺开檄文，咬破指尖在末尾按了个印：“抄散诸道，让天下都知道蔡军吃什么。”"
+        },
+        {
+          "id": "a2_04_3",
+          "label": "暗遣人收买秦将申丛",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": -5,
+            "dread": 2,
+            "alignment": 3
+          },
+          "flags": [
+            "bribe_shen"
+          ],
+          "consequence": "你派胡真化装粮商潜入蔡州，把一箱金饼送到秦宗权部将申丛案下。七日后，蔡营里的眼神开始互相打量。你没有等太久。",
+          "historyNote": "龙纪元年，秦宗权为其部将申丛所执，槛送朱温；朱温献俘长安，秦宗权被斩。",
+          "chronicle": "史臣曰：刀砍不断的营盘，金子能撬开。",
+          "next": "a2_05",
+          "performance": "你把胡真叫到暗处，塞给他一匣金饼：“去蔡州，找申丛。别让第三个人知道。”"
+        }
+      ],
+      "chapter": 2,
+      "order": 21
+    },
+    {
+      "id": "a2_05",
+      "type": "event",
+      "act": 2,
+      "docType": "letter",
+      "docTitle": "蔡州城下·申丛密信",
+      "docStamp": "密",
+      "title": "申丛的刀",
+      "year": "龙纪元年·春（889）",
+      "place": "蔡州城下",
+      "body": "申丛的密信只有八个字：“愿执秦宗权以献。”信纸背面透着一股血腥味。蔡州城墙已塌了三处，城中粮尽，人相食。部将问你：信不信？去了，万一是鸿门宴；不去，这块硬骨头还得啃多久？你把信纸凑近灯，信角烤得发焦，窗外传来伤兵的呻吟。",
+      "options": [
+        {
+          "id": "a2_05_1",
+          "label": "单骑入蔡州受降",
+          "tone": "historical",
+          "effects": {
+            "troops": 15,
+            "supplies": 0,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 5
+          },
+          "flags": [
+            "bold_surrender"
+          ],
+          "consequence": "你只带二十骑入蔡州。申丛跪献印绶，秦宗权被铁链锁在堂下。你拍着申丛的肩说“蔡州归你”，眼睛却已经看见了中原的下一张地图。",
+          "historyNote": "申丛执秦宗权归朱温，朱温以之为蔡州留后；朱温亲自受降细节为戏剧化。",
+          "chronicle": "史臣曰：单骑不是胆大，是算准了申丛也怕。",
+          "next": "a2_06",
+          "performance": "你推开部将阻拦，只带二十骑：“成败都在今天。”说完一夹马腹，头也不回。"
+        },
+        {
+          "id": "a2_05_2",
+          "label": "许申丛蔡州留后，先要首级",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": 0,
+            "dread": 5,
+            "alignment": -3
+          },
+          "consequence": "你回信许他蔡州留后，却要一句准话：秦宗权活着出城，你的官位就作罢。申丛咬咬牙，亲自押着囚车来到辕门。",
+          "historyNote": "申丛后为朱温所任的蔡州留后；城下之盟的砝码，从来是秦宗权的命。",
+          "chronicle": "史臣曰：他总让别人的刀先落。",
+          "next": "a2_06",
+          "performance": "你在回信上写“蔡州留后”四字，又添一句：“秦宗权活着出城，这官你坐不稳。”"
+        },
+        {
+          "id": "a2_05_3",
+          "label": "五路合围，强攻蔡州",
+          "tone": "if",
+          "effects": {
+            "troops": -10,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 4,
+            "alignment": -3
+          },
+          "consequence": "你不愿把蔡州许给申丛。五路大军同时攻城，蔡州两天后陷落。秦宗权被乱军按在井边，申丛死在乱刀之下。你少了一个麻烦，也少了一颗棋子。",
+          "historyNote": "秦宗权实为部将申丛所执，非城破被擒；此处强攻为 IF 分支。",
+          "chronicle": "史臣曰：城是硬的，牙也是硬的。",
+          "next": "a2_06",
+          "performance": "你把密信往火上一撩，冷着脸下令：“五路合围。蔡州，一座都不留。”"
+        },
+        {
+          "id": "a2_05_4",
+          "label": "许申丛“蔡州世袭留后”，转头接管城防",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（空头许诺）",
+          "hint": "敬翔：空头许诺省下的官位，迟早要在粮道上还。",
+          "reveal": "背诺=蔡州旧部不稳：忌惮 +4、钱粮 -10；申丛并非真心归附，后续会生乱。",
+          "effects": {
+            "troops": 10,
+            "supplies": -10,
+            "favor": -5,
+            "dread": 4,
+            "alignment": -3
+          },
+          "flags": [
+            "betray_shen"
+          ],
+          "consequence": "你亲笔许下“蔡州世袭留后”，申丛果然交出秦宗权。可转身你就命胡真接管城防。申丛捧着那张许诺，脸色青白；蔡州降卒暗流涌动，当夜便有一支人马烧了你的粮车。",
+          "historyNote": "申丛实为朱温所任蔡州留后；背诺激变为虚构权谋，揭示“空头支票”的长期成本。",
+          "chronicle": "史臣曰：省下的官位，烧在粮车上。",
+          "next": "a2_06",
+          "performance": "你笑着收下申丛的降表，转头对胡真耳语：“许他的城，先接管了再说。”"
+        }
+      ],
+      "chapter": 2,
+      "order": 22
+    },
+    {
+      "id": "a2_06",
+      "type": "event",
+      "act": 2,
+      "docType": "capture_list",
+      "docTitle": "汴州城门·献俘表",
+      "docStamp": "献",
+      "title": "槛车入长安",
+      "year": "龙纪元年·三月（889）",
+      "place": "汴州",
+      "body": "秦宗权被塞进槛车，铁笼上还沾着蔡州的泥。长安来的使臣催你献俘；帐下诸将却劝你：此人祸害中原十年，一刀斩在汴州，正好叫百姓痛快。槛车停在城门下，秦宗权隔着铁栏朝你笑，嘴里还在嚼着不知什么；你要把他交给谁？",
+      "options": [
+        {
+          "id": "a2_06_1",
+          "label": "槛车送长安，献俘于朝",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 20,
+            "dread": -2,
+            "alignment": 5
+          },
+          "flags": [
+            "send_qin_capital"
+          ],
+          "consequence": "槛车北上，长安朝堂震动。唐昭宗下诏褒赏，你由此权重中原。秦宗权在长安被斩于市，首级传示诸镇。你却在汴州又修了一座仓。",
+          "historyNote": "龙纪元年，朱温槛送秦宗权至长安，唐廷斩之，中原大定；朱温自此兼领蔡州，势力成诸镇之首。",
+          "chronicle": "史臣曰：把人头送给长安，把中原留给自己。",
+          "next": "a2_12",
+          "performance": "你亲自检查槛车锁链，拍着秦宗权的囚笼笑对使臣：“放心，活的送到长安。”"
+        },
+        {
+          "id": "a2_06_2",
+          "label": "斩于汴州，传首诸镇",
+          "tone": "if",
+          "effects": {
+            "troops": 10,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 5,
+            "alignment": -5
+          },
+          "flags": [
+            "kill_qin_bian"
+          ],
+          "consequence": "你命人当众斩了秦宗权，将头颅悬在汴州南门三日。中原百姓拍手，长安使臣却拂袖而去：“朱全忠眼里，还有没有朝廷？”",
+          "historyNote": "秦宗权实于长安被斩；汴州处斩为 IF 分支，但“传首”正是朱温震慑诸镇的惯用手法。",
+          "chronicle": "史臣曰：让长安空等一场，他收获了一片叫好。",
+          "next": "a2_12",
+          "performance": "你抬头看了眼南门，语气随意：“斩了，头挂南门三日。长安那边，我去说。”"
+        },
+        {
+          "id": "a2_06_3",
+          "label": "留其性命，收蔡州旧部",
+          "tone": "if",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 0,
+            "alignment": -5
+          },
+          "flags": [
+            "spare_qin"
+          ],
+          "consequence": "你把秦宗权锁在汴州地牢，偶尔提出来问几句蔡州旧事。蔡州降卒听说旧主未死，果然少了几分拼死之心。长安那边，则开始有人参你“养寇”。",
+          "historyNote": "秦宗权必死是唐廷底线；此选项为虚构，用来展现“养寇自重”的权术逻辑。",
+          "chronicle": "史臣曰：活着的贼，比死的更值钱。",
+          "next": "a2_12",
+          "performance": "你隔着铁栏看秦宗权半晌，对左右摆手：“留着。蔡州还有用。”"
+        }
+      ],
+      "checkpoint": true,
+      "chapter": 2,
+      "order": 23
+    },
+    {
+      "id": "a2_12",
+      "type": "event",
+      "act": 2,
+      "chapter": 4,
+      "order": 24,
+      "docType": "ledger",
+      "docTitle": "蔡州·善后户籍",
+      "docStamp": "户",
+      "title": "蔡州善后",
+      "year": "龙纪元年·夏（889）",
+      "place": "蔡州",
+      "body": "秦宗权的槛车已北去，蔡州城却还冒着烟。申丛跪在你的辕门外，捧上蔡州户籍：三万户只剩七千，城中的井大多是黑的。幕僚问你：蔡州这块烂摊子，是留着，还是拆了？申丛跪在阶下不敢抬头；城外的焦土一直铺到天边。",
+      "options": [
+        {
+          "id": "a2_12_1",
+          "label": "留申丛守蔡州，轻徭安民",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 8,
+            "favor": 8,
+            "dread": -2,
+            "alignment": 5
+          },
+          "flags": [
+            "keep_shen_caizhou"
+          ],
+          "consequence": "你留申丛为蔡州留后，减免赋税，招回流民。申丛感激涕零，蔡州渐渐有了炊烟；只是他在城头挂的旗，仍是你的朱字。",
+          "historyNote": "申丛执秦宗权后，朱温以申丛为蔡州留后；善后安民为合理演绎。",
+          "chronicle": "史臣曰：留人守城，也留人盯着自己。",
+          "next": "a3_01",
+          "performance": "你把户籍册合上，叹了口气：“申丛，你留下。蔡州，先让百姓喘口气。”"
+        },
+        {
+          "id": "a2_12_2",
+          "label": "改派心腹接管蔡州，迁申丛入汴",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "replace_shen"
+          ],
+          "consequence": "你改派心腹接管蔡州，把申丛“请”到汴州做闲官。蔡州表面平静，旧部却私下说：卖命的人，连个城都守不住。",
+          "historyNote": "朱温对降将既用又防；改任心腹为虚构。",
+          "chronicle": "史臣曰：城收了，人晾了。",
+          "next": "a3_01",
+          "performance": "你留申丛在堂上喝茶，心里却已让心腹连夜去接蔡州城防：“留后？来汴州做官吧。”"
+        },
+        {
+          "id": "a2_12_3",
+          "label": "拆蔡州城墙，迁民入汴",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": 10,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "dismantle_caizhou"
+          ],
+          "consequence": "你下令拆蔡州城墙，把七千户迁往汴州。蔡州城从此成了土堆；迁民在路上诉苦：天子迁都都没这么急。",
+          "historyNote": "朱温曾多次迁民、毁城以控地方；蔡州毁城为虚构。",
+          "chronicle": "史臣曰：拆了城，城里的怨还在。",
+          "next": "a3_01",
+          "performance": "你踩着焦土走了一圈，抬脚踢倒半截断墙：“拆。七千户，都迁汴州。”"
+        },
+        {
+          "id": "a2_12_4",
+          "label": "把秦宗权旧部编成“蔡州忠武军”，原将统原兵",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（收编）",
+          "hint": "敬翔：原将统原兵，跟没投降一个样；你只是替他们换了面旗。",
+          "reveal": "原将统原兵=兵势+10、钱粮+5，但忌惮 +3、契合-5；蔡州旧部随时可能再反。",
+          "effects": {
+            "troops": 10,
+            "supplies": 5,
+            "favor": 0,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "keep_qin_army"
+          ],
+          "consequence": "你把秦宗权旧部编成“忠武军”，仍由原将率领。兵册一下子多了万人，营里却夜夜有人磨刀；三年后这支兵果然又闹了一场。",
+          "historyNote": "朱温收编降卒多打散整编；原将统原兵为虚构，且违背其治军习惯。",
+          "chronicle": "史臣曰：把旧刀插回旧鞘，夜里总响。",
+          "next": "a3_01",
+          "performance": "你看着旧部名册，笑得宽厚：“原将统原兵，蔡州忠武军，就这么编。”"
+        }
+      ]
+    },
+    {
+      "id": "a3_01",
+      "type": "event",
+      "act": 3,
+      "docType": "oath",
+      "docTitle": "汴州·天平军盟书",
+      "docStamp": "盟",
+      "title": "盟书上的朱瑄",
+      "year": "大顺二年（891）",
+      "place": "汴州",
+      "body": "案上摊着你与天平军朱瑄的盟书，朱砂指印还亮。当年秦宗权压境，是他开仓借粮、发兵来救；如今你有兵十万，郓州、兖州像两根钉子卡在中原咽喉。朱瑄还派人来问：何时会盟？你摩挲着盟书，墨迹未干；烛泪滴在“同患难”三个字上，烫出一个洞。",
+      "options": [
+        {
+          "id": "a3_01_1",
+          "label": "撕盟书，先取徐州，再图郓兖",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": -5,
+            "dread": 5,
+            "alignment": 5
+          },
+          "flags": [
+            "betray_zhu",
+            "attack_zhu"
+          ],
+          "consequence": "你把手一松，盟书落进炭盆。次日升帐，你命大军先指徐州：断其右臂，再回头收拾郓、兖。朱瑄还来信问“何时会盟”，你回信说“快了”。",
+          "historyNote": "朱温与朱瑄、朱瑾曾共讨秦宗权，后为争中原反目；朱温先取徐州时溥（893），再灭郓、兖（897），史实顺序如此。",
+          "chronicle": "史臣曰：盟书是纸，纸是怕火的。",
+          "next": "a3_07",
+          "performance": "你把盟书往炭盆里一丢，看火舌卷上朱砂指印，淡淡道：“先徐州，后郓兖。”"
+        },
+        {
+          "id": "a3_01_2",
+          "label": "先打郓州，擒贼擒王",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": -10,
+            "favor": -5,
+            "dread": 5,
+            "alignment": -3
+          },
+          "flags": [
+            "betray_zhu",
+            "attack_zhu_first"
+          ],
+          "consequence": "你亲率大军直压郓州，围了三月不克。朱瑄城防甚固，参军劝你：“不如先取徐州，断其右臂。”你咽不下这口气，却还是调转了兵锋。",
+          "historyNote": "朱温灭朱瑄在897年，此前长期相持；先攻郓州不利再转徐州为 IF 调整，会额外损耗钱粮。",
+          "chronicle": "史臣曰：钉子先碰硬的，碰弯了才肯绕路。",
+          "next": "a3_07",
+          "misleading": true,
+          "misleadType": "伪果断",
+          "hint": "敬翔：郓州城坚，朱瑄守了半辈子。先碰硬钉子，钱粮会先喊疼。",
+          "reveal": "郓州三月不克，额外损耗兵势/钱粮；徐州战线照样要开，只是你少了筹码。",
+          "performance": "你一拳砸在地图郓州处，眼里冒着狠劲：“先拔钉子！擒贼先擒王！”"
+        },
+        {
+          "id": "a3_01_3",
+          "label": "暂不背盟，向唐廷请封东平王",
+          "tone": "delay",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 10,
+            "dread": -2,
+            "alignment": -5
+          },
+          "flags": [
+            "delay_zhu"
+          ],
+          "consequence": "你按住盟书，上表请封东平王，做出一副“愿为朝廷守中原”的样子。唐廷乐见藩镇相安，封号却一拖再拖。你冷笑：既然朝廷不给，就自己去取。",
+          "historyNote": "朱温曾受唐廷封爵，但从未因此止步于兼并；暂缓背盟为 IF 缓冲，最终仍指向徐州。",
+          "chronicle": "史臣曰：先把仁义摆上桌，再动筷子。",
+          "next": "a3_07",
+          "performance": "你按住盟书，提笔写请封表，嘴角带笑：“东平王。朝廷给，我便再等等。”"
+        }
+      ],
+      "chapter": 3,
+      "order": 25
+    },
+    {
+      "id": "a3_07",
+      "type": "event",
+      "act": 3,
+      "chapter": 5,
+      "order": 26,
+      "docType": "ledger",
+      "docTitle": "汴州城外·郓州粮车",
+      "docStamp": "粮",
+      "title": "郓州的粮车",
+      "year": "大顺二年·冬（891）",
+      "place": "汴州",
+      "body": "盟书还摊在案上，朱瑄的粮车已到汴州城外。他送来的不是兵，是十车新麦、二十坛酒，还有一句话：“汴州今年雨水多，粮车易霉，先吃着，来年再算。”押车校尉站在阶下，笑得意味深长；酒香混着麦香飘进帐里，你想起当年借粮的旧事。",
+      "options": [
+        {
+          "id": "a3_07_1",
+          "label": "收下粮，不提旧盟",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 12,
+            "favor": 3,
+            "dread": 1,
+            "alignment": 3
+          },
+          "flags": [
+            "accept_zhu_grain"
+          ],
+          "consequence": "你收下粮车，命人把酒分给军中，对来使只字不提议盟。朱瑄得了回信，以为你认了这份情；他没想到你在记账本上另写了一行“郓州”。",
+          "historyNote": "朱瑄曾助朱温粮草以抗秦宗权；朱温受粮而后图郓州，符合史料中的背盟关系。",
+          "chronicle": "史臣曰：粮食吃进肚里，城记在本上。",
+          "next": "a3_08",
+          "performance": "你捻起一粒新麦放进嘴里嚼了嚼，笑着挥手：“粮收下。盟不盟的，来年再说。”"
+        },
+        {
+          "id": "a3_07_2",
+          "label": "退还粮车，礼送校尉",
+          "tone": "steady",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -1,
+            "alignment": 3
+          },
+          "consequence": "你命人把粮车原封退还，又备了一份回礼。校尉愣住了；朱瑄收到信后沉默良久，对左右说：“朱三这是要翻脸了。”",
+          "historyNote": "朱温与朱瑄反目有先兆；退粮为虚构，展示断盟前的礼节。",
+          "chronicle": "史臣曰：把礼退回去，等于把盟退回去。",
+          "next": "a3_08",
+          "performance": "你让校尉把粮车原样赶回，又备了回礼，拱手时脸上客气得像隔着一层冰。"
+        },
+        {
+          "id": "a3_07_3",
+          "label": "扣下粮车，说“先借”",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": 15,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "consequence": "你收下粮车，让使者带回一张借条：“今借郓州麦十车，来日以城相报。”朱瑄看着借条，把茶盏摔在地上：“城？他拿什么城还？”",
+          "historyNote": "朱温借粮不还、反图郓州有其史料影子；借条为戏剧化。",
+          "chronicle": "史臣曰：借条写得好，还的时候就不认了。",
+          "next": "a3_08",
+          "performance": "你提笔写借条，写得极认真：“今借郓州麦十车，来日以城相报。”写完自己先笑了。"
+        },
+        {
+          "id": "a3_07_4",
+          "label": "把粮车分给百姓，宣称“朱瑄助汴州安民”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义（借花献佛）",
+          "hint": "敬翔：拿朱瑄的粮，收汴州的民心；朱瑄会记你十倍。",
+          "reveal": "借花献佛=圣眷+10、得民心，钱粮反少、忌惮 +1；朱瑄记恨，且无实际粮储。",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 10,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "give_grain_people"
+          ],
+          "consequence": "你把朱瑄的粮车直接拉到坊市，当众分给百姓，高声道“此朱公助汴州安民”。汴州欢呼如潮；郓州使者回去复命，朱瑄冷笑：“他倒是会做人。”",
+          "historyNote": "朱瑄借粮实为军需；分粮济民为虚构。",
+          "chronicle": "史臣曰：借别人的米，做自己的好人。",
+          "next": "a3_08",
+          "performance": "你命人把粮车拉到坊市，高声道：“朱公助汴州安民！”声音亮得满街都听见。"
+        }
+      ]
+    },
+    {
+      "id": "a3_08",
+      "type": "event",
+      "act": 3,
+      "chapter": 5,
+      "order": 27,
+      "docType": "letter",
+      "docTitle": "兖州·朱瑾密使",
+      "docStamp": "密",
+      "title": "泰宁军的密使",
+      "year": "景福元年（892）",
+      "place": "汴州",
+      "body": "兖州朱瑾派密使来：愿与你共击徐州时溥，事成之后“徐州归汴，兖州自守”。密使又压低声音：“我家主人说，郓州朱瑄也在等您回话，您总不会想三家一起分徐州吧？”密使额角冒汗，袖中还露着一角兖州印信；帐中只剩灯花声。",
+      "options": [
+        {
+          "id": "a3_08_1",
+          "label": "假意答应，先稳住朱瑾",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": 0,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "feign_ally_zhujin"
+          ],
+          "consequence": "你回信朱瑾：“共击徐州，一言为定。”心里却明白：先取徐州，再回头收拾兖、郓。朱瑾收到回信大喜，还送来五百匹战马。",
+          "historyNote": "朱温曾与朱瑾等合兵抗秦宗权，后又反目；联朱瑾取徐州为虚构策略。",
+          "chronicle": "史臣曰：先把盟友稳住，再让盟友的兵挡在前面。",
+          "next": "a3_02",
+          "performance": "你回信答应得爽快，封好后又吩咐使者：“告诉朱瑾，我汴州兵先到。”眼底却在算徐州。"
+        },
+        {
+          "id": "a3_08_2",
+          "label": "拒朱瑾，先与朱瑄会盟",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "consequence": "你把朱瑾的密使赶出汴州，转头向朱瑄示好。朱瑾得报大怒，立刻派人去联络时溥；你等于把两个敌人逼到一张桌上。",
+          "historyNote": "朱瑾与朱瑄为从兄弟，朱温实先分化后各个击破；拒朱瑾为虚构。",
+          "chronicle": "史臣曰：拒了小的，逼出大的。",
+          "next": "a3_02",
+          "performance": "你把密使赶出城，转头备厚礼去郓州，语气亲热：“我与朱瑄，才是兄弟。”"
+        },
+        {
+          "id": "a3_08_3",
+          "label": "把密使绑送朱瑄，借刀杀人",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "consequence": "你把朱瑾的密使绑送郓州。朱瑄见了信，脸色铁青：“连兄弟都算计。”两家从此互相猜疑；你却落了个“讲义气”的名声。",
+          "historyNote": "朱瑄朱瑾为从兄弟；离间二人为权谋演绎，非史实明载。",
+          "chronicle": "史臣曰：把信送给兄长，比派兵更管用。",
+          "next": "a3_02",
+          "performance": "你命人把密使捆了塞进马车，拍拍车壁：“送到郓州，交给朱瑄。看他怎么谢我。”"
+        },
+        {
+          "id": "a3_08_4",
+          "label": "约朱瑾与朱瑄三方会盟，席间一举两得",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪稳妥（一网打尽）",
+          "hint": "敬翔：两只老虎同桌吃饭，你坐哪？先把牙拔了再上酒。",
+          "reveal": "三方同席=准备不足、以少敌多：兵势-5、钱粮-5、忌惮 +3，且两朱不会真心赴约。",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": -5,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "triple_trap"
+          ],
+          "consequence": "你在汴州设下三方会盟，席间暗伏刀斧手。朱瑄托病不来，朱瑾带来的是一千精骑；会没开完，你的厅堂先被踏成了马厩。",
+          "historyNote": "朱温灭二朱是分而治之、长期用兵；设宴一网打尽为虚构。",
+          "chronicle": "史臣曰：一桌想抓两只虎，先问问自己有几颗牙。",
+          "next": "a3_02",
+          "performance": "你举杯邀两朱同席，笑得周全，暗地里却把刀斧手的名册看了三遍。"
+        }
+      ]
+    },
+    {
+      "id": "a3_02",
+      "type": "event",
+      "act": 3,
+      "docType": "military_report",
+      "docTitle": "徐州城下·军报",
+      "docStamp": "围",
+      "title": "徐州时溥",
+      "year": "景福二年·春（893）",
+      "place": "徐州",
+      "body": "徐州城外的麦子刚黄，时溥闭门不出。他手里有你最想要的东西：黄巢的人头。当年是他截杀黄巢余部，才得了这个“功臣”名头。如今唐廷已厌他，你兵临城下，他却放出话来：“城破之日，黄巢首级焚尽。”城头吊着你的使者；你抬手，兵符已举到半空。",
+      "options": [
+        {
+          "id": "a3_02_1",
+          "label": "筑垒围城，断其粮道",
+          "tone": "historical",
+          "effects": {
+            "troops": -5,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "besiege_xuzhou"
+          ],
+          "consequence": "你下令环城筑十三垒，深沟高垒，一只鸟也别想飞进去。时溥几次出城野战都被打回，徐州的米价一天涨三回。你等的不是城破，是他自己撑不住。",
+          "historyNote": "景福二年，朱温遣军围徐州，时溥困守经年，粮尽援绝；围城为史实主线。",
+          "chronicle": "史臣曰：围城最省刀，也最费粮。",
+          "next": "a3_09",
+          "performance": "你拿刀尖在徐州城外划了个圈，语气不紧不慢：“挖沟，筑垒。饿死他们。”"
+        },
+        {
+          "id": "a3_02_2",
+          "label": "招降时溥，许其留后",
+          "tone": "cunning",
+          "effects": {
+            "troops": 10,
+            "supplies": 5,
+            "favor": -5,
+            "dread": -2,
+            "alignment": -5
+          },
+          "flags": [
+            "offer_xuzhou"
+          ],
+          "consequence": "你派使者进城，许时溥“仍为感化军留后，只交兵权”。时溥犹豫了三天，杀了你的使者，把人头掷出城。招降失败，徐州只能硬取。",
+          "historyNote": "朱温曾屡招时溥不至，后遣军攻之；时溥最终自焚，招降未果符合大势。",
+          "chronicle": "史臣曰：给活路，对方不走，就只剩死路。",
+          "next": "a3_09",
+          "performance": "你写招降书，许以留后，封口前对敬翔笑：“他若肯开城，我倒省几万条命。”"
+        },
+        {
+          "id": "a3_02_3",
+          "label": "夜架云梯，四面急攻",
+          "tone": "brutal",
+          "effects": {
+            "troops": -10,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 4,
+            "alignment": -3
+          },
+          "flags": [
+            "assault_xuzhou"
+          ],
+          "consequence": "当夜四面鼓响，云梯像蜈蚣一样搭上城墙。徐州兵拼死推倒梯子，你的前锋折了两成。天亮时城未破，城头的箭却稀了——他们撑不了多久。",
+          "historyNote": "朱温攻徐州以围困为主，强攻不属于史实主线；此选项风险与收益并存。",
+          "chronicle": "史臣曰：用人命去撞墙，撞开的是自己的心。",
+          "next": "a3_09",
+          "performance": "你把刀往桌上一插，喝令：“架梯！四面擂鼓，今夜就登城！”"
+        }
+      ],
+      "chapter": 3,
+      "order": 28
+    },
+    {
+      "id": "a3_09",
+      "type": "event",
+      "act": 3,
+      "chapter": 5,
+      "order": 29,
+      "docType": "ledger",
+      "docTitle": "徐州城下·粥棚账",
+      "docStamp": "粥",
+      "title": "徐州城下的粥棚",
+      "year": "景福二年·夏（893）",
+      "place": "徐州",
+      "body": "围城到了第三个月。徐州城内粮尽，城外却来了一群逃民：他们在城壕边挖野菜，夜里偷偷往徐州城运粮。你的部将说“全杀了”；幕僚说“让他们吃你的粥，就要替你推壕”。城上城下的人都看着你的令旗，几千条命等你一句话。",
+      "options": [
+        {
+          "id": "a3_09_1",
+          "label": "设粥棚，召逃民填壕助围",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "use_refugees"
+          ],
+          "consequence": "你在城下设粥棚，逃民吃一碗粥，便去替兵士填一道壕。徐州城头的守军看见了，骂这些人是“汴州狗”；逃民低着头，把土往壕里推。",
+          "historyNote": "朱温围徐州时大量征发民夫；以粥募民为合理演绎。",
+          "chronicle": "史臣曰：一碗粥换一锹土，城就矮一寸。",
+          "next": "a3_03",
+          "performance": "你指了指城下的粥棚，对幕僚说：“一碗粥换一锹土。让他们吃，再让他们填。”"
+        },
+        {
+          "id": "a3_09_2",
+          "label": "驱赶逃民，绝不让城内军民勾结",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "expel_refugees"
+          ],
+          "consequence": "你命人把城下的逃民全部赶走，拆了草棚。城头守军看见，反而士气稍振；你的士卒却低着头，不敢看那些被推下壕沟的影子。",
+          "historyNote": "围城时驱民、清野是常见手段；朱温以严酷著称，此选项为反面描写。",
+          "chronicle": "史臣曰：饿死的人不会喊冤，活着的会。",
+          "next": "a3_03",
+          "performance": "你皱眉挥手，像赶苍蝇：“赶走。城下不许留一个活口。”声音硬得像石头。"
+        },
+        {
+          "id": "a3_09_3",
+          "label": "放开缺口，放徐州老弱出城",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 8,
+            "dread": -1,
+            "alignment": 0
+          },
+          "flags": [
+            "let_xu_civilians_out"
+          ],
+          "consequence": "你命围城兵让开一条口子，只放老弱出城。徐州城头哭着挤出一长串人影；时溥在城楼上看着，手里的剑握得发白。",
+          "historyNote": "唐末围城常“围三缺一”以动摇守军；放老弱为虚构仁道选项。",
+          "chronicle": "史臣曰：放走老弱，也放走了城里的死志。",
+          "next": "a3_03",
+          "performance": "你望着城头，忽然摆手：“让开条道，放老弱走。”说完自己先别开眼。"
+        },
+        {
+          "id": "a3_09_4",
+          "label": "用徐州降卒打头阵，许诺破城后“尽许其财”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（借刀）",
+          "hint": "敬翔：把降卒放在云梯最前，省的是自己人的命，丢的是以后降卒的心。",
+          "reveal": "驱降卒攻城=兵势-5、钱粮+5，但圣眷-8、忌惮 +3；降卒反水与徐州民心尽失。",
+          "effects": {
+            "troops": -5,
+            "supplies": 5,
+            "favor": -8,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "use_surrendered_vanguard"
+          ],
+          "consequence": "你把徐州降卒编成前队，许他们破城后抢掠。爬到一半，他们却反身砍向你的督战队；城头箭雨射下来，你死了自己人，也丢了脸。",
+          "historyNote": "朱温将降卒置于前驱有史影，但此处阵前反水为虚构。",
+          "chronicle": "史臣曰：拿别人当刀，刀柄就在别人手里。",
+          "next": "a3_03",
+          "performance": "你拍着降卒头领的肩许愿，笑得豪爽：“破城之后，许你们抢个够。”"
+        }
+      ]
+    },
+    {
+      "id": "a3_03",
+      "type": "event",
+      "act": 3,
+      "docType": "military_report",
+      "docTitle": "徐州·焦土军报",
+      "docStamp": "焚",
+      "title": "时溥的最后一夜",
+      "year": "景福二年·夏（893）",
+      "place": "徐州·燕子楼",
+      "body": "城破那夜，时溥带着妻儿登上燕子楼，把黄巢的人头摆在案上，举火自焚。楼下火光冲天，楼上的人却一声不吭。你赶到时，只抢出半颗焦黑的首级。少了这东西，拿什么去向长安请功？灰烬里还有半块绣着“感化”的旗角，风一吹就碎成了末。",
+      "options": [
+        {
+          "id": "a3_03_1",
+          "label": "以王礼收葬时溥，焦首献长安",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 10,
+            "dread": -4,
+            "alignment": 5
+          },
+          "flags": [
+            "bury_shipu"
+          ],
+          "consequence": "你命人以王礼敛葬时溥，又把焦首仔细封匣，八百里加急送往长安。唐昭宗得报，下诏褒美；徐州百姓在城门口，第一次没有朝你的旗吐口水。",
+          "historyNote": "景福二年徐州破，时溥自焚死，朱温得其地；朱温以时溥之死与黄巢首级邀功于唐廷。",
+          "chronicle": "史臣曰：连葬礼也能算进功劳簿。",
+          "next": "a3_10",
+          "performance": "你命人买来棺木，替时溥整了整衣冠，低声道：“好歹是个守城的。”然后封好焦首。"
+        },
+        {
+          "id": "a3_03_2",
+          "label": "纵兵大掠三日，充作军资",
+          "tone": "cruel",
+          "effects": {
+            "troops": 5,
+            "supplies": 20,
+            "favor": -10,
+            "dread": 8,
+            "alignment": -5
+          },
+          "flags": [
+            "sack_xuzhou"
+          ],
+          "consequence": "你沉默半晌，传令“三日不封刀”。徐州富户被刀逼着打开地窖，粮帛堆满官街。等你再下安民令时，城中已无人肯信你的榜文。",
+          "historyNote": "唐末藩镇破城多纵掠；朱温治军又有严整一面。此卡为对“枭雄”残酷面的演绎，非史实定论。",
+          "chronicle": "史臣曰：抢来的粮，吃着总带铁锈味。",
+          "next": "a3_10",
+          "misleading": true,
+          "misleadType": "糖衣（军资）",
+          "hint": "敬翔：抢来的粮能填仓，填不了人心；这笔账记在忌惮上。",
+          "reveal": "钱粮 +20 的代价是忌惮 +8、圣眷 -10，且徐州民心尽失；后期检查点更容易反噬。",
+          "performance": "你沉默半晌，把刀往地上一插：“三日不封刀。”说完背过身去，不听说哭。"
+        },
+        {
+          "id": "a3_03_3",
+          "label": "斩纵兵者，只收徐州府库",
+          "tone": "law",
+          "effects": {
+            "troops": 5,
+            "supplies": 10,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "strict_xuzhou"
+          ],
+          "consequence": "你亲斩三名破城后劫掠的士卒，将首级悬于市口，只取官库。徐州人惊疑不定，却慢慢放下了门闩。你的兵，第一次被外镇人称为“有法度”。",
+          "historyNote": "朱温治下军纪较严，曾以斩掠卒立威；此卡体现其“恩威并用”。",
+          "chronicle": "史臣曰：杀自己人给外人看，这买卖不亏。",
+          "next": "a3_10",
+          "performance": "你当众斩了劫掠的兵，人头挂在市口，声音冷硬：“只取官库，其余一样不许碰！”"
+        }
+      ],
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a3_03_1"
+      },
+      "chapter": 3,
+      "order": 30
+    },
+    {
+      "id": "a3_10",
+      "type": "event",
+      "act": 3,
+      "chapter": 6,
+      "order": 31,
+      "docType": "letter",
+      "docTitle": "郓州·朱瑄求援信",
+      "docStamp": "援",
+      "title": "朱瑄的求援信",
+      "year": "乾宁四年·秋（897）",
+      "place": "郓州",
+      "body": "朱瑄的求援信写得极其卑微：愿以郓州粮册相托，只求留一条命。信末还夹着一张旧盟书拓片——正是当年你亲笔按印的那份。帐外，你的前锋已看到郓州城郭；城头守军盔甲不整，炊烟稀得可怜。雪落在信纸上，字迹慢慢洇开。",
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a3_10_1"
+      },
+      "options": [
+        {
+          "id": "a3_10_1",
+          "label": "不理会，四面合围",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": 0,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "ignore_zhu_plea"
+          ],
+          "consequence": "你把求援信压在案底，传令四面合围。朱瑄在城头等了三天，等到的是你的攻城鼓；他终于明白，旧盟书只是一张废纸。",
+          "historyNote": "朱温灭朱瑄、吞郓州是史实；朱瑄求援细节为创作。",
+          "chronicle": "史臣曰：旧盟书压在案底，比烧了更冷。",
+          "next": "a3_04",
+          "performance": "你把求援信压在案角，连拆都不拆，只抬手往城头一指：“围。四面都围死。”"
+        },
+        {
+          "id": "a3_10_2",
+          "label": "回信许以“归朝留一命”，诱其开城",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "lure_zhu_open"
+          ],
+          "consequence": "你回信一张好话：“献城归朝，保你父子不死。”朱瑄信了，开了南门；门一开，你的兵便如潮水涌入。他站在城楼上，手里还攥着你的回信。",
+          "historyNote": "朱温曾行招降之策，但灭二朱最终以武力；招降后杀为虚实结合的演绎。",
+          "chronicle": "史臣曰：最利的刀，是写在信纸上的。",
+          "next": "a3_04",
+          "performance": "你回信写得极软，字字像蜜：“献城归朝，保你父子不死。”落笔时却连眼皮都没抬。"
+        },
+        {
+          "id": "a3_10_3",
+          "label": "亲自回信，只说“借粮之债，今日来还”",
+          "tone": "cold",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 0,
+            "dread": 1,
+            "alignment": 3
+          },
+          "flags": [
+            "debt_reply"
+          ],
+          "consequence": "你亲笔写回八个字：“借粮之债，今日来还。”朱瑄读信，先是笑，后来把信纸贴在胸口，望着城外的火光说：“他倒记得清。”",
+          "historyNote": "朱瑄曾借粮于朱温，后反目；此句为戏剧化创作。",
+          "chronicle": "史臣曰：债记得清，就没有盟。",
+          "next": "a3_04",
+          "performance": "你只写八个字，笔锋像刀：“借粮之债，今日来还。”写完吹干，亲自封口。"
+        },
+        {
+          "id": "a3_10_4",
+          "label": "收下求援信，回赠他一句“议和”，约他城头见",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪安全（鸿门宴）",
+          "hint": "敬翔：城头见？他的城墙，你的刀，谁的地盘？",
+          "reveal": "城头议和=鸿门宴：兵势-5、忌惮 +2、契合-5；朱瑄有备，反而折损威信。",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "meet_zhu_wall"
+          ],
+          "consequence": "你答应城头议和，只带十骑上前。朱瑄站在垛口，笑着把一杯酒泼下来：“朱三，你的刀藏在第几层甲里？”和没议成，你倒被城头箭射退了两步。",
+          "historyNote": "朱温与朱瑄多年交战，城头议和为虚构。",
+          "chronicle": "史臣曰：去别人的城头讲和，先想好怎么下墙。",
+          "next": "a3_04",
+          "performance": "你答应议和，选了十骑随行，临出门前却悄悄把短刀塞进靴筒。"
+        }
+      ]
+    },
+    {
+      "id": "a3_04",
+      "type": "event",
+      "act": 3,
+      "docType": "letter",
+      "docTitle": "郓州军前·张氏家书",
+      "docStamp": "家",
+      "title": "张氏的帘子",
+      "year": "乾宁四年·冬（897）",
+      "place": "郓州城下",
+      "body": "郓州城破前夜，张氏从汴州赶到军前。她没有进帐，只隔着帘子递来一盏温过的酒：“朱瑄当年救过汴州，你杀他，我不拦。可城里的百姓，也不是他的私兵。”帐外将士正等你一句“封刀”或“三日不封刀”。帘影里看不清她的脸，只见灯焰被风吹得往你这边倒。",
+      "options": [
+        {
+          "id": "a3_04_1",
+          "label": "听张氏：只擒朱瑄，安民封刀",
+          "tone": "anchor",
+          "effects": {
+            "troops": -5,
+            "supplies": 5,
+            "favor": 10,
+            "dread": -4,
+            "alignment": 3
+          },
+          "flags": [
+            "listen_zhang"
+          ],
+          "consequence": "你传令只擒朱瑄，其余不问。城破后军士秋毫无犯，郓州粮仓完整落入你手。张氏隔着帘子点了一下头，把酒递进来：“喝了吧，暖身。”",
+          "historyNote": "张惠史称贤妃，常在朱温军中谏止杀掠；此卡为情感锚点，细节为创作。",
+          "chronicle": "史臣曰：那一夜，汴州军的刀没有沾百姓的血。",
+          "next": "a3_11",
+          "performance": "你隔帘接过酒，点了点头，对帐外传令：“只拿朱瑄，其余百姓不许惊动。”"
+        },
+        {
+          "id": "a3_04_2",
+          "label": "当众撕令：屠城三日",
+          "tone": "cruel",
+          "effects": {
+            "troops": 5,
+            "supplies": 20,
+            "favor": -10,
+            "dread": 8,
+            "alignment": -5
+          },
+          "flags": [
+            "massacre_yun"
+          ],
+          "consequence": "你掀帘而出，当众撕了安民令。郓州三日血光，粮帛满车。张氏在帐中坐到天亮，第二日独自回了汴州。此后你得了郓州，却再没从她手里接过那盏酒。",
+          "historyNote": "朱温灭朱瑄后吞并郓州，屠城为戏剧化；张惠谏止杀掠有史影。",
+          "chronicle": "史臣曰：一座城，换一盏凉透的酒。",
+          "next": "a3_11",
+          "performance": "你掀帘而出，当众把安民令撕成两半，声音砸在地上：“屠城三日！”"
+        },
+        {
+          "id": "a3_04_3",
+          "label": "听张氏，但密杀朱瑄",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": 0,
+            "dread": 2,
+            "alignment": 3
+          },
+          "flags": [
+            "kill_zhu_secretly"
+          ],
+          "consequence": "你笑应“都听夫人的”，转脸密令心腹将朱瑄缢死狱中，对外只说“病卒”。百姓免了屠城，朱瑄却没活过冬天。张氏没有问，你也没有说。",
+          "historyNote": "朱瑄兵败后为朱温所杀；张氏谏止屠戮而朱温以掩杀除患，符合人物底色。",
+          "chronicle": "史臣曰：明处行善，暗处斩根。",
+          "next": "a3_11",
+          "performance": "你朝帘后笑应“听夫人的”，转身对心腹比了个抹脖子的手势，眼底平平的。"
+        },
+        {
+          "id": "a3_04_4",
+          "label": "把张氏送回汴州，叫她别管军务",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪强硬",
+          "hint": "敬翔：夫人走了，帐里就只剩您一个人的算盘。",
+          "reveal": "赶走张氏=短期耳根清净，长期失去锚点：忌惮 +2、历史契合 -5；后续无人再替你踩刹车。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 0,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "send_zhang_away"
+          ],
+          "consequence": "你命人备车送张氏回汴州：“军中事，你以后别管。”她没争辩，只把那盏温酒放在帐外石阶上，自己上车走了。车帘落下时，你忽然觉得帐里比城外还冷。",
+          "historyNote": "张氏有谏止杀掠之贤名；此选项为情绪化权谋，属虚构，会让军心与自我约束少一根锚。",
+          "chronicle": "史臣曰：把灯赶出帐外，黑夜就全是自己的了。",
+          "next": "a3_11",
+          "performance": "你命人备车，低声吩咐：“送夫人回汴州。军中事，以后别让她管。”"
+        }
+      ],
+      "chapter": 3,
+      "order": 32
+    },
+    {
+      "id": "a3_11",
+      "type": "event",
+      "act": 3,
+      "chapter": 6,
+      "order": 33,
+      "docType": "letter",
+      "docTitle": "郓州城下·张氏回信",
+      "docStamp": "家",
+      "title": "张氏的回信",
+      "year": "乾宁四年·冬（897）",
+      "place": "郓州城下",
+      "body": "张氏回到汴州后，给你来了一封短信。信里只说三件事：郓州的粮仓别烧，城里的药铺别封，降卒里若有夫妻同在军中的，放他们回家。信末没有劝你仁慈，只写：“朱三，你答应过的。”你捏着信纸，指腹摩挲着“朱三”两字，像摸到旧伤。",
+      "options": [
+        {
+          "id": "a3_11_1",
+          "label": "照信办：封仓、放夫妻降卒",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 8,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "zhang_letter"
+          ],
+          "consequence": "你命人封仓、留药铺、放还三百对夫妻降卒。郓州军心松动，降者有饭吃，也不再拼命；帐下有人嘀咕：“主公这回怎么心软了？”",
+          "historyNote": "张氏曾有谏止杀掠之贤名；此信具体内容为创作。",
+          "chronicle": "史臣曰：放走三百对夫妻，等于拆了三百支箭。",
+          "next": "a3_05",
+          "performance": "你照着信上的三件事一一吩咐，最后添一句：“放夫妻降卒回家。”语气难得的软。"
+        },
+        {
+          "id": "a3_11_2",
+          "label": "把信收进袖中，军令照旧",
+          "tone": "cold",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 0,
+            "dread": 1,
+            "alignment": -3
+          },
+          "consequence": "你把信折好收进袖里，军令一字不改。郓州城破时，粮仓火光冲天；张氏的信还在你袖中，纸角被血水洇湿了一片。",
+          "historyNote": "张氏谏言未必尽行；朱温在军务上仍多酷烈，属符合史实底色的选项。",
+          "chronicle": "史臣曰：信能收进袖里，字收不进心里。",
+          "next": "a3_05",
+          "performance": "你把信折好收进袖中，随即冷下脸：“军令照旧。”那封短信像块石头压着袖口。"
+        },
+        {
+          "id": "a3_11_3",
+          "label": "回信张氏：“军中事，你莫问”",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -3,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "silence_zhang"
+          ],
+          "consequence": "你回信张氏：“军中事，你莫问。”半个月后她寄来一只空食盒，里面只有一句话：“朱三，你连饭也不回来吃了？”",
+          "historyNote": "张氏与朱温关系深厚，常以规谏；此为戏剧化夫妻冲突。",
+          "chronicle": "史臣曰：叫她不问，自己夜里却睡不着。",
+          "next": "a3_05",
+          "performance": "你提笔回得很短：“军中事，你莫问。”写完觉得字太硬，却还是没有添一字。"
+        },
+        {
+          "id": "a3_11_4",
+          "label": "把张氏的信给将士传看，说“夫人尚爱我，天必佑我”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义（借名）",
+          "hint": "敬翔：把夫人的私信拿去鼓动军心，军心信的是您还是她？",
+          "reveal": "借张氏之名=士气暂升，但失了私情与分寸；圣眷+5、忌惮 +1，张氏 anchor 渐远。",
+          "effects": {
+            "troops": 3,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "show_zhang_letter"
+          ],
+          "consequence": "你在军前把张氏的信传看一遍，高声说：“夫人尚爱我，天必佑我！”士卒哄然叫好；只有张氏旧仆低头，觉得那封信被用坏了。",
+          "historyNote": "借张氏私信激励军心为虚构；张氏一生多以私谏影响朱温。",
+          "chronicle": "史臣曰：把私信当战鼓，鼓声里缺了人味。",
+          "next": "a3_05",
+          "performance": "你把那封信举到军前，声音扬起来：“夫人尚爱我，天必佑我！”笑得很亮。"
+        }
+      ]
+    },
+    {
+      "id": "a3_05",
+      "type": "event",
+      "act": 3,
+      "docType": "dispatch",
+      "docTitle": "兖州·驿路急报",
+      "docStamp": "追",
+      "title": "朱瑾的最后一骑",
+      "year": "乾宁四年·冬（897）",
+      "place": "兖州",
+      "body": "郓州已下，兖州孤城。朱瑾率三百骑杀出城门，往淮南奔去。斥候报：再追半日，就能提回他的人头。朱瑾是员猛将，也是朱瑄的从弟；你若放他走，他就是杨行密账下一把对着你的刀。城门口还插着朱瑾的旗，火已经烧到了旗角，几百降兵跪在路边。",
+      "options": [
+        {
+          "id": "a3_05_1",
+          "label": "精骑追至淮南界，斩之",
+          "tone": "if",
+          "effects": {
+            "troops": -8,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 5,
+            "alignment": -5
+          },
+          "flags": [
+            "chase_zhu_jin"
+          ],
+          "consequence": "五千精骑追了两日，在淮南界上咬住了朱瑾的后队。朱瑾战死，三百骑无一人降。杨行密收了你的追兵战书，自此与汴州结下死仇。",
+          "historyNote": "朱瑾败后奔淮南投杨行密，未被追斩；此选项为 IF，且会使淮南提前敌对。",
+          "chronicle": "史臣曰：少了一个逃将，多了一个淮南的敌人。",
+          "next": "a3_06",
+          "performance": "你听到朱瑾往淮南逃，眼神一厉：“追。到淮南界，把人头带回来。”"
+        },
+        {
+          "id": "a3_05_2",
+          "label": "收兵入兖州，纳降安民",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": 10,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "spare_zhu_jin"
+          ],
+          "consequence": "你勒马停在城下，传令收兵。兖州三万降卒编入宣武军，粮仓归你。朱瑾逃到淮南，后来成了杨行密的大将——那是很多年后的事了，此刻你只知道，中原已姓朱。",
+          "historyNote": "朱瑾奔淮南后为杨吴名将；朱温取其地，史实如此。",
+          "chronicle": "史臣曰：放走一只虎，先吃下两座仓。",
+          "next": "a3_06",
+          "performance": "你勒住马，望着南边扬起的尘，抬手：“收兵。兖州降卒，一个不杀。”"
+        },
+        {
+          "id": "a3_05_3",
+          "label": "遣使送还朱瑾家眷",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -4,
+            "alignment": -5
+          },
+          "flags": [
+            "return_family_zhujin"
+          ],
+          "consequence": "你把朱瑾留在城中的家眷用礼车送出城，插着朱字旗。朱瑾在淮南接到家书，久久无语，最终托人带话：“告诉朱三，战场上见。”家眷还了，仗还是要打。",
+          "historyNote": "朱瑾败后妻小为朱温所获，史载朱温曾以此要挟；归还为虚构仁义选项。",
+          "chronicle": "史臣曰：仁义是做给后人看的，仇是留给自己的。",
+          "next": "a3_06",
+          "performance": "你命人备礼车，把朱瑾家眷送还，淡淡道：“让他知道，我朱三也讲一回旧情。”"
+        }
+      ],
+      "chapter": 3,
+      "order": 34
+    },
+    {
+      "id": "a3_06",
+      "type": "event",
+      "act": 3,
+      "docType": "ledger",
+      "docTitle": "汴州·筑城工程单",
+      "docStamp": "筑",
+      "title": "修汴州",
+      "year": "光化元年（898）",
+      "place": "汴州",
+      "body": "中原既定，你的目光落在汴州城墙上：低矮、残破，护城河淤了一半。幕僚献上三张图纸：一张扩城开河，一张只说修仓，还有一张画着巍峨宫门。案头军报未冷，你要把这座城修成什么样？窗外民夫正背着土筐走过，有人抬头看了看你，又飞快低下去。",
+      "options": [
+        {
+          "id": "a3_06_1",
+          "label": "扩城凿河，筑十三门",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -15,
+            "favor": 5,
+            "dread": 4,
+            "alignment": 5
+          },
+          "flags": [
+            "fortify_bian"
+          ],
+          "consequence": "诏发民夫十万，扩城开河，城周二十里。汴河船帆连成一片，粮米从淮地直入汴仓；只是工地上每夜都有哭声，丁壮埋进城墙的人，比战死的还多。",
+          "historyNote": "朱温以汴州为根本，修城凿河、积蓄粮帛；汴州后为后梁东都。具体“十三门”为戏剧化。",
+          "chronicle": "史臣曰：城墙是砖垒的，也是民夫脊梁垒的。",
+          "next": "a3_12",
+          "performance": "你在图纸上重重画了个圈：“扩城，凿河，十三门。要修就修到别人打不进来。”"
+        },
+        {
+          "id": "a3_06_2",
+          "label": "只修仓廪，藏粮于民",
+          "tone": "steady",
+          "effects": {
+            "troops": 0,
+            "supplies": 10,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "build_granary"
+          ],
+          "consequence": "你只下令修仓、疏渠，减轻丁役。粮仓一年翻倍，百姓也有余粮；军中却有人说你“小家子气”。你笑：“打仗打的是粮，不是城墙。”",
+          "historyNote": "朱温重视粮储，汴州仓廪充盈是其屡战不竭的根底；轻徭细节为创作。",
+          "chronicle": "史臣曰：看不见的城墙，比看得见的更结实。",
+          "next": "a3_12",
+          "performance": "你推开画着宫门的那张，只留下粮仓图：“仓修厚，民留粮。城才有根。”"
+        },
+        {
+          "id": "a3_06_3",
+          "label": "大起宫室，预备称制",
+          "tone": "ambitious",
+          "effects": {
+            "troops": 0,
+            "supplies": -20,
+            "favor": -10,
+            "dread": 5,
+            "alignment": -5
+          },
+          "flags": [
+            "luxury_palace"
+          ],
+          "consequence": "你征发工匠，照着长安的图样在汴州起宫殿。朱漆大门立起来那天，唐廷的密探也把消息送进了洛阳。你说：“迟早要用的。”——这句话，后来传到了皇帝耳朵里。",
+          "historyNote": "朱温称帝前在汴州大兴宫室；此时尚未受禅，僭拟宫阙属权臣篡位的典型先声。",
+          "chronicle": "史臣曰：房子先盖好，龙袍迟早会来。",
+          "next": "a3_12",
+          "performance": "你手指在宫门图上摩挲，眼底一亮：“照着长安的样式来。迟早用得上。”"
+        }
+      ],
+      "checkpoint": true,
+      "chapter": 3,
+      "order": 35
+    },
+    {
+      "id": "a3_12",
+      "type": "event",
+      "act": 3,
+      "chapter": 6,
+      "order": 36,
+      "docType": "ledger",
+      "docTitle": "汴州城南门·通商榷场",
+      "docStamp": "榷",
+      "title": "汴州的城南门",
+      "year": "光化元年·秋（898）",
+      "place": "汴州",
+      "body": "新城刚合龙，城南门楼上还悬着修城的木架。淮南杨行密遣使来聘，说“愿两市通商，互不加兵”。幕僚却指着地图说：淮南今岁大旱，正是南下的好时机；若通商，就失了这村。汴河的船正往南去，城头的砖还带新泥；你翻开礼单，又合上。",
+      "options": [
+        {
+          "id": "a3_12_1",
+          "label": "许通商，抽税养兵",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": 12,
+            "favor": 5,
+            "dread": -1,
+            "alignment": 5
+          },
+          "flags": [
+            "trade_huainan"
+          ],
+          "consequence": "你许了淮南通商，在汴河口岸设榷场，抽税两成。杨行密的粮多少流通起来，汴州仓廪也渐渐丰厚；只是帐下将领听说“不能南下”，啧了声。",
+          "historyNote": "朱温与淮南杨行密长期相持，间有通商与边贸；通商为合理演绎。",
+          "chronicle": "史臣曰：打不下来的城，先用钱敲。",
+          "next": "a4_01",
+          "performance": "你站在新南门上，望汴河船帆，缓缓道：“许他们通商，抽税养兵。细水长流。”"
+        },
+        {
+          "id": "a3_12_2",
+          "label": "拒和，趁旱南侵",
+          "tone": "bold",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": 0,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "invade_huainan"
+          ],
+          "consequence": "你以“通商是假、缓兵是真”为由，起兵南侵。淮南边军早有防备，梁军走了半月，只拿下三座空邑；你盯着地图上的淮河，第一次觉得水比刀硬。",
+          "historyNote": "朱温多次用兵淮南，曾遭杨行密抵抗；南下时机与结果为 IF。",
+          "chronicle": "史臣曰：趁火打劫，遇见了迎面的水。",
+          "next": "a4_01",
+          "performance": "你一拳敲在淮南地图上，语气发狠：“趁他旱，南下！通商？缓兵之计罢了！”"
+        },
+        {
+          "id": "a3_12_3",
+          "label": "与杨行密联姻，互换质子",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "marry_huainan"
+          ],
+          "consequence": "你提议两家联姻、互换质子。杨行密回信不冷不热：“质子可换，姻亲不必；我们隔着淮河，还是听见刀声为好。”",
+          "historyNote": "唐末藩镇间以联姻为缓兵常见；朱温与杨行密为敌，联姻为虚构。",
+          "chronicle": "史臣曰：想把刀换成婚书，对方把婚书退回来了。",
+          "next": "a4_01",
+          "performance": "你提笔写婚书，写得一本正经，心里却知道杨行密不会把儿子送来。"
+        },
+        {
+          "id": "a3_12_4",
+          "label": "借通商之名，派细作混入淮南",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（通商幌子）",
+          "hint": "敬翔：榷场里若混进细作，淮南的刀也能顺着货船进来。",
+          "reveal": "借商行谍=钱粮+8、兵势+3，但圣眷-5、忌惮 +2，且有被淮南反手利用的风险。",
+          "effects": {
+            "troops": 3,
+            "supplies": 8,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "spy_huainan"
+          ],
+          "consequence": "你答应通商，却在商船里塞了自己的细作。起初淮南的粮情源源不断送来；后来细作被杨行密一网打尽，他又把伪情顺着商船送回来。",
+          "historyNote": "利用商路刺探军情是常见权谋；朱温与淮南互有谍战，此选项为虚构演绎。",
+          "chronicle": "史臣曰：商船里藏刀，刀也会顺着船回来。",
+          "next": "a4_01",
+          "performance": "你笑着许通商，转头把细作名单递给胡真：“混进商船，走汴河下淮南。”"
+        }
+      ]
+    },
+    {
+      "id": "a4_01",
+      "type": "event",
+      "act": 4,
+      "docType": "blood_edict",
+      "docTitle": "汴州·凤翔血诏",
+      "docStamp": "密",
+      "title": "凤翔的密诏",
+      "year": "天复元年·冬（901）",
+      "place": "汴州",
+      "body": "宦官韩全诲劫了唐昭宗，逃到凤翔投李茂贞。长安空了一半，一封血写的密诏从宫中流出来，封蜡上还粘着指甲印：“朕在凤翔，盼卿来救。”帐下将领沉默不语，谁都知道，迎驾是忠，也是把皇帝攥在自己手里的机会。",
+      "options": [
+        {
+          "id": "a4_01_1",
+          "label": "点兵西进，奉迎天子",
+          "tone": "historical",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 20,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "rescue_emperor"
+          ],
+          "consequence": "你亲率大军西进，旗号“奉迎銮舆”。沿途州县望风归附，唐廷旧臣纷纷上表称你“忠”。你看着身后绵绵军旗，心里清楚：从今天起，皇帝在谁手里，朝廷就在谁手里。",
+          "historyNote": "天复元年，宦官韩全诲等劫唐昭宗奔凤翔依李茂贞；朱温率军西迎，次年围凤翔，史称“迎驾”。",
+          "chronicle": "史臣曰：迎驾的旗越大，天子越像俘虏。",
+          "next": "a4_02",
+          "performance": "你捧血诏看了半晌，猛地起身：“点兵！西进凤翔，奉迎天子。”声音震得帐帘一抖。"
+        },
+        {
+          "id": "a4_01_2",
+          "label": "先取河中、华州，断其粮道",
+          "tone": "steady",
+          "effects": {
+            "troops": 10,
+            "supplies": -5,
+            "favor": 10,
+            "dread": 2,
+            "alignment": 3
+          },
+          "consequence": "你不急着围凤翔，先拔取沿途州县，把李茂贞的粮道一条条掐断。关中震动，唐廷的敕使追到军中，催你“速救天子”。你回表说：臣在清道。",
+          "historyNote": "朱温西迎昭宗时，先据河中、同华等地以控关中形势；先取外围、后围凤翔符合其用兵风格。",
+          "chronicle": "史臣曰：路先修好，再请皇帝上路。",
+          "next": "a4_02",
+          "performance": "你把血诏压在地图上，手指沿河中、华州一路划过去：“先断他的粮道，再谈救驾。”"
+        },
+        {
+          "id": "a4_01_3",
+          "label": "按兵不动，坐观两虎相斗",
+          "tone": "if",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": -10,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "wait_fengxiang"
+          ],
+          "consequence": "你回了一封措辞恭敬的奏表，然后按兵不动。凤翔与宦官互相猜忌，关中的血一天天流。你等他们两败俱伤，再以“救驾”之名入场——算盘很响，只是唐廷已经把你的名字记在了“不忠”那本册上。",
+          "historyNote": "朱温谋迎昭宗是其篡唐关键一步；若按兵不动，李茂贞与宦官相持会改写后续格局，属 IF。",
+          "chronicle": "史臣曰：等得越久，救驾的价钱越高。",
+          "next": "a4_02",
+          "performance": "你随手把血诏合上，往案角一搁：“急什么。让他们先斗。”说完闭目养起神来。"
+        }
+      ],
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a4_01_3"
+      },
+      "chapter": 4,
+      "order": 37
+    },
+    {
+      "id": "a4_02",
+      "type": "event",
+      "act": 4,
+      "docType": "military_report",
+      "docTitle": "凤翔城下·围城军报",
+      "docStamp": "围",
+      "title": "凤翔城下",
+      "year": "天复二年（902）",
+      "place": "凤翔",
+      "body": "凤翔被围半年，城中粮尽，人相食，守军开始杀战马。李茂贞遣使求和你退兵条件；城中朱红宫墙下，唐昭宗几次登城，朝你的营寨遥望。天寒，雪落满你的帅旗，帐下有人问：“还要围多久？”你捧着暖炉，盯着城头那点黄伞，半晌没说话；风把雪吹进领口。",
+      "options": [
+        {
+          "id": "a4_02_1",
+          "label": "围而不攻，待其粮尽自溃",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 5
+          },
+          "flags": [
+            "besiege_fengxiang"
+          ],
+          "consequence": "你把营垒又往前推了一里，却始终不攻。凤翔城中先饿死了百姓，再饿死了战马，最后李茂贞打开了城门。你不战而屈人之兵，也背了一城的人命债。",
+          "historyNote": "天复二年，朱温围攻凤翔，城中食尽，李茂贞杀宦官以请和；朱温围而不克，终得昭宗。",
+          "chronicle": "史臣曰：他没有杀人，只让人饿死。",
+          "next": "a4_03",
+          "performance": "你披雪立在营垒前，望着城头，语气像在熬一锅汤：“围。等他粮尽，自己开门。”"
+        },
+        {
+          "id": "a4_02_2",
+          "label": "掘地道夜袭凤翔",
+          "tone": "if",
+          "effects": {
+            "troops": -10,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 4,
+            "alignment": -3
+          },
+          "flags": [
+            "assault_fengxiang"
+          ],
+          "consequence": "你命工兵昼夜掘地道，趁雪夜突袭北城。守军早有防备，滚木礌石砸死了千余精锐。城没破，丧报却先到；你也只好重新围回原样。",
+          "historyNote": "朱温围凤翔以长围迫降为主，强攻非其首选，属高风险 IF。",
+          "chronicle": "史臣曰：用命去换时间，这买卖亏了。",
+          "next": "a4_03",
+          "performance": "你蹲下身抓起一把冻土，眼神发狠：“挖。从地下进去，比爬城墙少死几个人。”"
+        },
+        {
+          "id": "a4_02_3",
+          "label": "与李茂贞密约：交天子，保关西",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 4,
+            "alignment": 0
+          },
+          "flags": [
+            "deal_lizhen"
+          ],
+          "consequence": "你派密使入城，与李茂贞达成默契：交出昭宗，保他仍镇凤翔。李茂贞痛快答应，转头就杀了韩全诲等宦官，把昭宗“请”到你营中。天子出城，你的伞盖比雪还白。",
+          "historyNote": "史实中李茂贞杀韩全诲等，交出昭宗，朱温复其官爵；密约细节为合理想象。",
+          "chronicle": "史臣曰：皇帝的命，成了两只老虎分肉的刀。",
+          "next": "a4_03",
+          "misleading": true,
+          "misleadType": "伪捷径",
+          "hint": "敬翔：和李茂贞做买卖，省的是今天的粮，养的是明天的虎。",
+          "reveal": "看似省钱省兵，实则忌惮 +4 且李茂贞继续盘踞关西；昭宗照样到手，只是留下更长尾的威胁。",
+          "performance": "你写密信时嘴角带笑：“交天子，保关西。”写完封好，吩咐火速送进城去。"
+        }
+      ],
+      "chapter": 4,
+      "order": 38
+    },
+    {
+      "id": "a4_03",
+      "type": "event",
+      "act": 4,
+      "docType": "edict",
+      "docTitle": "凤翔行营·迎驾敕书",
+      "docStamp": "迎",
+      "title": "昭宗出城",
+      "year": "天复三年·春（903）",
+      "place": "凤翔·行营",
+      "body": "唐昭宗出凤翔，百官夹道跪迎，有人哭出了声。皇帝拉着你的手，称你“回天再造忠臣”，封你梁王。你低头谢恩，耳边却有人压低声音：宦官余党还在宫中，百官盯着你手里的兵符。这长安，谁是主人？城外你的兵列成两排黑线，宫中却还飘着没散尽的香火。",
+      "options": [
+        {
+          "id": "a4_03_1",
+          "label": "尽诛宦官数百，血洗宫门",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 10,
+            "dread": 4,
+            "alignment": 5
+          },
+          "flags": [
+            "kill_eunuchs"
+          ],
+          "consequence": "你命兵士把宫中宦官五六百人驱到内侍省，不分良莠一夜杀尽。宫门血水没膝，昭宗在殿中发抖。此后宫禁由你的兵把守——皇帝再也不能悄悄塞纸条出去了。",
+          "historyNote": "天复三年，朱温在长安尽诛宦官，既止唐末宦官之祸，也彻底控制朝政；屠戮极惨。",
+          "chronicle": "史臣曰：杀尽宦官，宫墙从此只听见一把嗓子。",
+          "next": "a4_08",
+          "performance": "你站在内侍省阶前，闻到血腥味也不皱眉，只冷冷一挥手：“都杀了。一个不留。”"
+        },
+        {
+          "id": "a4_03_2",
+          "label": "只诛首恶，留小黄门侍奉",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 8,
+            "dread": -4,
+            "alignment": -3
+          },
+          "flags": [
+            "spare_eunuchs"
+          ],
+          "consequence": "你只斩了韩全诲等首恶，将小黄门编入宫中使役。昭宗松了一口气，朝臣也有人赞你“有度”。只是未被清算的宦官旧党，暗中又成了别人的耳朵。",
+          "historyNote": "朱温实尽诛宦官数百，此处“只诛首恶”为 IF 仁厚分支，会削弱对宫禁的控制。",
+          "chronicle": "史臣曰：留几张嘴，日后总会有漏风的时候。",
+          "next": "a4_08",
+          "performance": "你点了几个首恶的名字，把刀收回鞘：“其余的留着牵马奉茶。让陛下看看，我仁厚。”"
+        },
+        {
+          "id": "a4_03_3",
+          "label": "请昭宗回长安，自请镇汴州",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": 5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -5
+          },
+          "flags": [
+            "stay_bian"
+          ],
+          "consequence": "你把昭宗送回长安，又上表自请归镇汴州，做出一副“臣不敢居功”的样子。昭宗大喜，屡次下诏褒奖。只是你人虽离了长安，汴州仍在黄河边上，随时可以再回来。",
+          "historyNote": "朱温确实先后以汴州为根本、遥控唐廷；史实中他并未真正离开，而是留兵控制长安。",
+          "chronicle": "史臣曰：退一步，是为了下次进三步时没人拦。",
+          "next": "a4_08",
+          "performance": "你拱手把昭宗送上回长安的车驾，自己退后一步：“臣请归镇汴州。”姿态低得像真怕功高。"
+        }
+      ],
+      "chapter": 4,
+      "order": 39
+    },
+    {
+      "id": "a4_08",
+      "type": "event",
+      "act": 4,
+      "chapter": 7,
+      "order": 40,
+      "docType": "edict",
+      "docTitle": "长安·内侍省抄家敕",
+      "docStamp": "抄",
+      "title": "血洗宫门之后",
+      "year": "天复三年·春（903）",
+      "place": "长安",
+      "body": "内侍省的台阶洗了三遍，缝里仍渗着暗红。百官跪在丹凤门外，没人敢抬头看宫墙。昭宗坐在殿里，脸色比诏书还白；他派人问你：这些宦官的家产，如何处置？朝臣的眼睛，全落在你腰间刀上。殿外风卷起纸灰，落在你的靴面上。",
+      "options": [
+        {
+          "id": "a4_08_1",
+          "label": "尽收宦官家产，登记入宫库",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 15,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "seize_eunuch_estates"
+          ],
+          "consequence": "你命人清点宦官家产，田宅金帛一律登记入宫库，封条上盖你的印。昭宗看着册子，声音发紧：“梁王，这宫里，如今连一个替朕数钱的人都没有了。”",
+          "historyNote": "朱温诛宦官后，抄没其家产以充军国之用；具体账目为创作。",
+          "chronicle": "史臣曰：抄了宦官的箱子，连钥匙一起收走。",
+          "next": "a4_04",
+          "performance": "你翻着抄家清册，手指在田宅金帛上点过：“都登记，入宫库。一箱也不许漏。”"
+        },
+        {
+          "id": "a4_08_2",
+          "label": "自己分文不取，把家产还给昭宗",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -10,
+            "favor": 15,
+            "dread": -2,
+            "alignment": -3
+          },
+          "flags": [
+            "return_eunuch_estates"
+          ],
+          "consequence": "你把抄出的田宅金帛全数归还内库，自己只带走了宦官的兵符。昭宗握着你的手连说“忠”，眼里却多了一层疑：一个不要钱的人，要的会是什么？",
+          "historyNote": "史实中朱温以诛宦官、迎驾为名专权；不取家产为 IF 仁臣式虚构。",
+          "chronicle": "史臣曰：不要钱，比要钱更叫皇帝睡不着。",
+          "next": "a4_04",
+          "performance": "你把册子推回昭宗面前，躬身道：“臣分文不取，皆归陛下。”话说得极正。"
+        },
+        {
+          "id": "a4_08_3",
+          "label": "把家产分给士卒，当众散财",
+          "tone": "bold",
+          "effects": {
+            "troops": 8,
+            "supplies": 10,
+            "favor": 0,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "share_eunuch_loot"
+          ],
+          "consequence": "你命人把宦官的金帛分给士卒，军士山呼“梁王”。长安百姓在坊墙后被兵冲散；你在欢呼声里听见远处有人哭。",
+          "historyNote": "朱温以军功、赏赐维系藩镇军队；散财细节为创作。",
+          "chronicle": "史臣曰：把宫里的金山，搬到自己的兵营。",
+          "next": "a4_04",
+          "performance": "你抓起一把金饼抛给士卒，笑道：“宫里的金山，弟兄们拿去花！”阶下顿时欢声雷动。"
+        },
+        {
+          "id": "a4_08_4",
+          "label": "留几个小宦官“牵马”，让昭宗觉得你仁厚",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪仁慈",
+          "hint": "敬翔：留个牵马的，等于给宫里留一只嘴。",
+          "reveal": "留小宦官=表面宽仁，实则留下耳目/隐患：忌惮 +2、契合-5，且昭宗更不安。",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "spare_servants"
+          ],
+          "consequence": "你故意留了几名小宦官替昭宗牵马、奉茶。昭宗果然面露感激；可你走后，那几人也开始在宫墙里传你的言行，宫外还会有人买断他们的舌头。",
+          "historyNote": "朱温实尽诛宦官；留小宦官为虚构，且与斩草除根的做法相反。",
+          "chronicle": "史臣曰：留一张嘴，就是留一条缝。",
+          "next": "a4_04",
+          "performance": "你故意留几个小宦官在阶前，笑着对昭宗说：“留他们给陛下牵马。”眼里却全是算计。"
+        }
+      ]
+    },
+    {
+      "id": "a4_04",
+      "type": "event",
+      "act": 4,
+      "docType": "edict",
+      "docTitle": "长安洛阳·迁都诏",
+      "docStamp": "迁",
+      "title": "迁都诏",
+      "year": "天祐元年（904）",
+      "place": "长安 / 洛阳",
+      "body": "长安残破，百官又跟着昭宗跑惯了，你一进城便觉背后全是眼睛。你上表请迁都洛阳，诏书草成那天，长安的宫殿开始拆：木料顺渭水、黄河漂下，百姓哭喊着不肯离城门。皇帝在兴庆宫后殿坐着，像个被搬家的人偶。",
+      "options": [
+        {
+          "id": "a4_04_1",
+          "label": "强迁百官百姓，拆宫料浮河而下",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 15,
+            "favor": -5,
+            "dread": 4,
+            "alignment": 5
+          },
+          "flags": [
+            "move_luoyang"
+          ],
+          "consequence": "你命兵士逐坊催促，勉以鞭扑。长安的宫室被拆成木料，科举士子沿路哭喊。数日之间，长安为之一空；洛阳却堆满了漂来的梁柱。你站在黄河边，听见身后有人背过气去。",
+          "historyNote": "天祐元年，朱温挟昭宗迁都洛阳，拆毁长安宫室，运其材木东下；长安从此失去国都地位。",
+          "chronicle": "史臣曰：木料顺流而下，长安从此只剩个名字。",
+          "next": "a4_09",
+          "performance": "你展开迁都诏，声音不容置疑：“百官百姓即日起程，宫室拆了，木料浮河送洛阳。”"
+        },
+        {
+          "id": "a4_04_2",
+          "label": "只迁宗庙百官，缓拆长安旧宫",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -8,
+            "favor": 8,
+            "dread": -2,
+            "alignment": -5
+          },
+          "flags": [
+            "keep_changan"
+          ],
+          "consequence": "你只迁宗庙和百官，把旧宫留下。昭宗在洛阳住进新宫，心里却念着长安；长安百姓也缓了口气。只是你的精力被两头牵住，迁都一事拖了月余。",
+          "historyNote": "史实中朱温对长安的拆毁极为彻底；留宫为 IF，会削弱他切断唐室旧望的意图。",
+          "chronicle": "史臣曰：留一座空宫，留不住人心。",
+          "next": "a4_09",
+          "misleading": true,
+          "misleadType": "伪仁慈",
+          "hint": "敬翔：留着旧宫，就是留着百官回头的路。",
+          "reveal": "省了拆迁骂名，却多耗钱粮、削弱迁都决心；历史契合降低，但不会自动触发好结局。",
+          "performance": "你提笔把“拆宫”划去，改成“迁宗庙百官”，淡淡道：“旧宫留着吧，别逼得太狠。”"
+        },
+        {
+          "id": "a4_04_3",
+          "label": "焚长安，绝百官归念",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": -15,
+            "dread": 9,
+            "alignment": -8
+          },
+          "flags": [
+            "burn_changan"
+          ],
+          "consequence": "你命军士放火。长安的坊墙与宫门烧了七天七夜，天是红的，灰落在洛阳的屋檐上。百官再不敢提回去。你用一把火把唐朝的根烧断，也把自己的名字烧进了千古骂名。",
+          "historyNote": "朱温迁都时对长安破坏极重，但“纵火焚城”为戏剧化夸张；长安毁于拆迁与战乱。",
+          "chronicle": "史臣曰：火灭了，长安也亡了。",
+          "next": "a4_09",
+          "performance": "你命人举起火把，望着长安宫门，脸被火映得通红：“烧。绝了百官回头的念想。”"
+        }
+      ],
+      "chapter": 4,
+      "order": 41
+    },
+    {
+      "id": "a4_09",
+      "type": "event",
+      "act": 4,
+      "chapter": 7,
+      "order": 42,
+      "docType": "dispatch",
+      "docTitle": "长安东道·迁都急报",
+      "docStamp": "迁",
+      "title": "迁都路上",
+      "year": "天祐元年·春（904）",
+      "place": "长安东·渭水",
+      "body": "车队出了长安东门，一路哭声没断。木料在渭水上漂成一条黑线；昭宗的御辇夹在你的兵卒之间，像一件被装车的器物。车队停歇时，随行老臣已有三人跳了渭河。幕僚问你：要不要停一停？雨丝斜斜打在车帘上，哭声被车轮碾碎。",
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a4_09_1"
+      },
+      "options": [
+        {
+          "id": "a4_09_1",
+          "label": "不停，鞭扑催促，限期到洛阳",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 8,
+            "favor": -5,
+            "dread": 1,
+            "alignment": 5
+          },
+          "flags": [
+            "push_to_luoyang"
+          ],
+          "consequence": "你下令限期到洛阳，违者鞭扑。车队在雨天里被鞭子赶着走，沿途草棚里全是倒下的吏民；你对自己说，这是为了天下。",
+          "historyNote": "天祐元年，朱温强迁昭宗与百官赴洛阳，沿途驱迫甚急；史实如此。",
+          "chronicle": "史臣曰：把天下赶上路，路上全是天下人的骨头。",
+          "next": "a4_05",
+          "performance": "你在雨里挥鞭指向东方，声音压过哭声：“不许停！限期到洛阳，走不动的就丢下。”"
+        },
+        {
+          "id": "a4_09_2",
+          "label": "停一日，收葬死者，安抚百官",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -8,
+            "favor": 8,
+            "dread": -1,
+            "alignment": -3
+          },
+          "flags": [
+            "pause_for_dead"
+          ],
+          "consequence": "你命车队停一日，收葬投河的老臣，又让人支起粥棚。百官松了口气，昭宗隔着车帘看了你一眼；你心里却清楚，这一停，已经有人开始盘算回头。",
+          "historyNote": "朱温迁都急迫，未闻停葬；此为 IF 仁厚处理。",
+          "chronicle": "史臣曰：停一日，留下的是人心的回头路。",
+          "next": "a4_05",
+          "performance": "你抬手叫停车队，沉默一息：“停一日。把跳河的人收了，给百官一口热粥。”"
+        },
+        {
+          "id": "a4_09_3",
+          "label": "把投河老臣家眷抓起来，以牙还牙",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": 3,
+            "favor": -8,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "punish_old_officials"
+          ],
+          "consequence": "你命人把投河老臣的家眷押在车队前，逼他们向昭宗“请罪”。哭声震天，百官低头；你只当没听见，催着车队继续东行。",
+          "historyNote": "唐末迁都路上多有胁迫；此选项为虚构暴行描写。",
+          "chronicle": "史臣曰：逼人哭罪，也把人逼成死敌。",
+          "next": "a4_05",
+          "performance": "你冷笑一声，把名单丢给兵士：“把他们的家眷押到车前来。让百官看看，跳河的下场。”"
+        },
+        {
+          "id": "a4_09_4",
+          "label": "先把昭宗安置在陕州，自己先去洛阳清宫",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪稳妥（分步走）",
+          "hint": "敬翔：皇帝留在陕州，百官就会在陕州转圈；两步路，中间全是刀。",
+          "reveal": "分步迁都=兵势/钱粮小增，但圣眷-5、忌惮 +2；昭宗在陕州滞留，旧臣有时间为翻盘串联。",
+          "effects": {
+            "troops": 5,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "stay_shanzhou"
+          ],
+          "consequence": "你把昭宗留置陕州，自己先赴洛阳“清宫”。旧臣在陕州围着皇帝哭了一夜，第二天就有人持血诏往河东、凤翔去；你在洛阳的宫殿刚打扫完，就听见后面起火。",
+          "historyNote": "朱温迁都洛阳，过程强调挟制与急切；分步留驻为虚构，会给旧臣串联之机。",
+          "chronicle": "史臣曰：把皇帝留在半路，半路就长出路障。",
+          "next": "a4_05",
+          "performance": "你吩咐亲卫护送昭宗慢行：“陛下先留陕州。朕去洛阳清宫，随后来接。”"
+        }
+      ]
+    },
+    {
+      "id": "a4_05",
+      "type": "event",
+      "act": 4,
+      "docType": "blood_edict",
+      "docTitle": "洛阳椒殿·密旨",
+      "docStamp": "密",
+      "title": "椒殿之夜",
+      "year": "天祐元年·八月（904）",
+      "place": "洛阳·椒殿",
+      "body": "迁都洛阳后，昭宗仍与旧臣密信往还，你心里那根刺越来越长。你面前跪着蒋玄晖、朱友恭、氏叔琮三名心腹，等候一句密旨。椒殿的灯还亮着，皇帝才三十八岁；今夜之后，立谁为君？窗外秋雨敲瓦，有人把一方白绫和一壶毒酒，轻轻放在你脚边。",
+      "options": [
+        {
+          "id": "a4_05_1",
+          "label": "赐密旨：弑昭宗，立十三岁哀帝",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -15,
+            "dread": 4,
+            "alignment": 5
+          },
+          "flags": [
+            "kill_zhaozong",
+            "emperor_li_zhu"
+          ],
+          "consequence": "子时，蒋玄晖提剑入椒殿。昭宗绕柱而走，至死不肯低头。次日，十三岁的李柷被扶上御座。你站在丹墀下看新君，觉得那把椅子，离自己只剩一步。",
+          "historyNote": "天祐元年八月，朱温遣蒋玄晖、朱友恭、氏叔琮等弑昭宗于洛阳椒殿，立昭宗第九子李柷为帝，是为哀帝，年十三。",
+          "chronicle": "史臣曰：他杀了一个皇帝，又扶起一个只配盖章的皇帝。",
+          "next": "a4_10",
+          "performance": "你提起朱笔，在密旨上顿出一个墨点，声音低得只有阶下人听见：“弑昭宗。立李柷。”"
+        },
+        {
+          "id": "a4_05_2",
+          "label": "留昭宗活口，不弑不废",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 10,
+            "dread": -4,
+            "alignment": -8
+          },
+          "flags": [
+            "spare_zhaozong"
+          ],
+          "consequence": "你收回了密旨。昭宗仍在洛阳宫中，起居时时受你监视，却保住了性命。你想学尧舜故事，让他在百官面前亲口禅让；朝臣们议论纷纷，说梁王“总算没有弑君”。",
+          "historyNote": "昭宗实为朱温所弑；留其活口是最大 IF 之一，将改变“禅让”的合法性结构。",
+          "chronicle": "史臣曰：不杀，是为了让他亲口说那个“让”字。",
+          "next": "a4_10",
+          "performance": "你把密旨凑到烛火上烧了，摇头：“不杀，也不废。让他活着，亲口说那个‘让’字。”"
+        },
+        {
+          "id": "a4_05_3",
+          "label": "废昭宗为庶人，幽禁宫中",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": -5,
+            "dread": 6,
+            "alignment": -5
+          },
+          "flags": [
+            "depose_zhaozong"
+          ],
+          "consequence": "你不杀他，也不让他做皇帝；一道诏书把他废为庶人，锁进洛阳旧宫。昭宗被押走时回头看你，眼神没了光。新帝是哀帝，但天下都知道，那个废帝还活着。",
+          "historyNote": "朱温实弑昭宗；废黜幽禁为 IF 分支，会留下唐室复辟的火种。",
+          "chronicle": "史臣曰：活着的废帝，比死的皇帝更让人放心不下。",
+          "next": "a4_10",
+          "performance": "你重新写了一道诏，笔锋冷硬：“废为庶人，幽禁旧宫。新君，还是哀帝。”"
+        },
+        {
+          "id": "a4_05_4",
+          "label": "让昭宗“暴病”而亡，不沾弑君之名",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪善（洗名）",
+          "hint": "敬翔：药碗洗得干净，史书的墨洗不干净。",
+          "reveal": "假装暴病仍算 kill_zhaozong，不会进入 E7；比公开弑君更失圣眷，忌惮更高。",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": -10,
+            "dread": 8,
+            "alignment": 0
+          },
+          "flags": [
+            "kill_zhaozong",
+            "emperor_li_zhu",
+            "fake_illness"
+          ],
+          "consequence": "你命人在汤药里做手脚，对外只说“暴病”。昭宗死在深秋，脸色像一张泡烂的诏书。朝臣没人敢问，可人人心里都听见了那碗药的声音；史官落笔，记的是“帝崩”，不是“病崩”。",
+          "historyNote": "史实昭宗为朱温遣人弑杀；假装“暴病”为虚构，不能改变弑君实质，且会损害圣眷。",
+          "chronicle": "史臣曰：药碗洗得再干净，史书的墨也洗不掉。",
+          "next": "a4_10",
+          "performance": "你叫来太医，声音轻得像闲聊：“让他‘暴病’吧。别留把柄。”说完把药碗推过去。"
+        }
+      ],
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a4_05_1"
+      },
+      "chapter": 4,
+      "order": 43
+    },
+    {
+      "id": "a4_10",
+      "type": "event",
+      "act": 4,
+      "chapter": 8,
+      "order": 44,
+      "docType": "edict",
+      "docTitle": "洛阳·哀帝即位诏",
+      "docStamp": "玺",
+      "title": "十三岁的皇帝",
+      "year": "天祐元年·九月（904）",
+      "place": "洛阳·含元殿",
+      "body": "哀帝李柷坐在龙椅上，脚还够不着踏板。他念诏书时声音发抖，念到“梁王”两个字，抬眼看你的脸色。何皇后坐在帘后，手帕捏得发皱。殿外兵甲森然；你站在丹墀下，听见自己靴底碾过金砖的声响。他偷偷瞥帘后的母亲，又飞快低下头。",
+      "options": [
+        {
+          "id": "a4_10_1",
+          "label": "旁听朝政，军国事皆先报梁王",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -8,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "dominate_emperor"
+          ],
+          "consequence": "你命人把百官奏事先送到你的行营；哀帝只需在抄好的诏书上钤印。小皇帝学得很快：每次看见你进殿，就先把玺印往你这边推。",
+          "historyNote": "朱温弑昭宗立哀帝后，独揽朝政，哀帝形同傀儡；史实如此。",
+          "chronicle": "史臣曰：一个够不到踏板的孩子，替天下盖了印。",
+          "next": "a4_11",
+          "performance": "你把小皇帝递来的玺印推回去，语气温和却不容拒：“奏事先送梁王行营，陛下只管钤印。”"
+        },
+        {
+          "id": "a4_10_2",
+          "label": "保傅之礼，不逼皇帝“早朝”",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 10,
+            "dread": -1,
+            "alignment": -3
+          },
+          "flags": [
+            "ease_emperor"
+          ],
+          "consequence": "你让哀帝不必每日早朝，自己只以“顾命”身份在侧。小皇帝渐渐敢抬头看你，何皇后也松了口气；但旧臣开始偷偷往内省送奏章，绕过了你。",
+          "historyNote": "哀帝实为朱温傀儡；不逼早朝为虚构，会放松对宫禁的控制。",
+          "chronicle": "史臣曰：让小孩喘口气，旧臣就有了递纸条的机会。",
+          "next": "a4_11",
+          "performance": "你朝帘后的小皇帝拱拱手，笑得像个老师傅：“陛下还小，早朝免了。臣替您看着。”"
+        },
+        {
+          "id": "a4_10_3",
+          "label": "请哀帝封自己为“尚父”，行家人礼",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "wang_shangfu"
+          ],
+          "consequence": "你让百官议“尚父”之礼，要皇帝以子侄之礼拜见。哀帝怯生生站起来，叫了一声“尚父”；你应声，殿上却有人咬牙咬出了声。",
+          "historyNote": "朱温曾受唐廷封赏，后进封梁王、加九锡；“尚父”为虚构。",
+          "chronicle": "史臣曰：逼皇帝叫爹，爹的名分就变了。",
+          "next": "a4_11",
+          "performance": "你指着自己，又指指龙椅上那个孩子，笑得意味深长：“叫一声尚父，朕便真的好生待你。”"
+        },
+        {
+          "id": "a4_10_4",
+          "label": "把何皇后迁出皇宫，说“以别宫奉养”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪安全（清宫）",
+          "hint": "敬翔：把太后挪出去，皇帝身边就只剩你的人了；可外头会怎么说？",
+          "reveal": "迁太后=看似清宫，实则落人口实：圣眷-8、忌惮 +2；为旧臣起兵提供“清君侧”名目。",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": -8,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "move_empress_he"
+          ],
+          "consequence": "你把何皇后迁往别宫，对外说“奉养”。洛阳街头很快编出童谣：“梁王移天后，唐室断肝肠。”旧臣的檄文，第二天就送到了凤翔。",
+          "historyNote": "何皇后后来亦为朱温所害；此时迁出为虚构，且会落下“清宫”口实。",
+          "chronicle": "史臣曰：清出一间宫，造出一个敌人。",
+          "next": "a4_11",
+          "performance": "你命人备下别宫车驾，对何皇后躬身：“请娘娘移宫奉养。”语气恭敬，眼神却冷。"
+        }
+      ]
+    },
+    {
+      "id": "a4_11",
+      "type": "event",
+      "act": 4,
+      "chapter": 8,
+      "order": 45,
+      "docType": "arrest_list",
+      "docTitle": "洛阳·清流名册",
+      "docStamp": "名",
+      "title": "李振的名单",
+      "year": "天祐二年·五月（905）",
+      "place": "洛阳·梁王府",
+      "body": "李振深夜入府，捧来一卷长册。册上密密麻麻圈着三十多个名字：裴枢、独孤损、崔远……墨迹还没干，像是刚从朝堂上撕下来的。他把册子往前一推：“主公，这些人今天还不死，明天就会在史书里写您。”灯芯爆了一声，李振的影子在墙上晃了晃。",
+      "options": [
+        {
+          "id": "a4_11_1",
+          "label": "把册子交还李振，让他去安排",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 1,
+            "alignment": 5
+          },
+          "flags": [
+            "authorize_lizhen"
+          ],
+          "consequence": "你把名册推回李振面前，只说一句：“你看着办。”李振的眼睛立刻亮了；他卷起名册，连夜赶往滑州。",
+          "historyNote": "天祐二年，朱温授权李振清洗清流，随后发生白马驿之祸；史实如此。",
+          "chronicle": "史臣曰：一句话，比三十把刀更冷。",
+          "next": "a4_06",
+          "performance": "你把名册推回李振怀里，眼皮也不抬：“你看着办。办好就行，不必事事问我。”"
+        },
+        {
+          "id": "a4_11_2",
+          "label": "召裴枢入宫，当面问他“朕可称帝否”",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "ask_pei"
+          ],
+          "consequence": "你召裴枢入殿，问他：“朕可称帝否？”裴枢躬身答道：“陛下若以兵取天下，何必问臣；若以礼取天下，臣不敢奉诏。”你听完，半天没说话。",
+          "historyNote": "裴枢为唐末清流领袖，白马驿遇害；召问为虚构。",
+          "chronicle": "史臣曰：问了一个会说实话的人，又被实话噎住。",
+          "next": "a4_06",
+          "performance": "你召裴枢入殿，亲手赐座，笑着问：“朕可称帝否？”眼底藏着刀。"
+        },
+        {
+          "id": "a4_11_3",
+          "label": "把名册抄送各镇，让天下人先看见“清流之罪”",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "circulate_list"
+          ],
+          "consequence": "你命人把李振圈出的名字抄送各藩镇，说这些人“阻挠禅代”。很快，各镇的回信堆满案头；有劝杀的，也有问“证据呢”的。",
+          "historyNote": "朱温曾以朝臣阻挠册礼等为由清洗清流；散布名册为创作。",
+          "chronicle": "史臣曰：先把罪名游街，再动刀。",
+          "next": "a4_06",
+          "performance": "你命人抄了十几份名册，分送各镇：“让天下人先看看，清流是什么货色。”"
+        },
+        {
+          "id": "a4_11_4",
+          "label": "把名册交给清流自己，让他们互相举发，许“举发者免死”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（互相撕咬）",
+          "hint": "敬翔：让他们互相咬，咬出来的证据，最后都会记在你名下。",
+          "reveal": "互相举发=圣眷-10、忌惮 +3；清流人人自危，朝堂更乱，却不能净化任何事。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -10,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "turn_qingliu_in"
+          ],
+          "consequence": "你把名册交给裴枢，让清流互相举发。三天内，弹章如雪，连十年前的酒桌醉话都被翻出来。李振笑着在旁边添名字；名声臭了，刀还没落。",
+          "historyNote": "白马驿之祸是朱温直接授权屠杀；互相举发为虚构。",
+          "chronicle": "史臣曰：让读书人互咬，比刀更难看。",
+          "next": "a4_06",
+          "performance": "你把名册丢给裴枢，声音带着几分戏谑：“你们自己举发。举发得快的，免死。”"
+        }
+      ]
+    },
+    {
+      "id": "a4_06",
+      "type": "event",
+      "act": 4,
+      "docType": "arrest_list",
+      "docTitle": "滑州白马驿·朝臣名册",
+      "docStamp": "杀",
+      "title": "白马驿",
+      "year": "天祐二年·六月（905）",
+      "place": "滑州·白马驿",
+      "body": "李振来报：朝中裴枢、独孤损等三十余名清流大员，已被你的兵围在白马驿，等一声令下。李振屡试不第，最恨这些“衣冠清流”。他阴阴一笑：“此辈自谓清流，宜投之黄河，使为浊流。”黄河水就在驿外咆哮。名册摊在你膝上，朱笔悬而未落，三十多个名字都还活着。",
+      "options": [
+        {
+          "id": "a4_06_1",
+          "label": "允李振：尽杀三十余人，投尸黄河",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -15,
+            "dread": 4,
+            "alignment": 5
+          },
+          "flags": [
+            "kill_qingliu"
+          ],
+          "consequence": "你点了头。白马驿的血流到黄河渡口，三十余名朝臣被刺死、缢死，尸身被抛入浊浪。李振在岸边大笑，百官在洛阳却噤若寒蝉。从此朝堂上，再没有人敢抬眼看你。",
+          "historyNote": "天祐二年六月，朱温纳李振之议，在滑州白马驿杀裴枢、独孤损、崔远、陆扆、王溥、赵崇、王赞等朝臣三十余人，投尸黄河；史称“白马驿之祸”。",
+          "chronicle": "史臣曰：清流入河，从此朝堂只剩下一种声音。",
+          "next": "a4_12",
+          "performance": "你听完李振那句话，沉默一息，点头：“照办。投进黄河，叫他们去当浊流。”"
+        },
+        {
+          "id": "a4_06_2",
+          "label": "只贬为首者，留其余清流",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 15,
+            "dread": -4,
+            "alignment": -10
+          },
+          "flags": [
+            "spare_qingliu"
+          ],
+          "consequence": "你只把裴枢等数人贬往岭南，其余留任。李振拂袖而出，朝堂上的士大夫却纷纷上表感激“梁王宽仁”。你落了个好名声，也留下一群心里仍向着唐室的笔杆子。",
+          "historyNote": "白马驿之祸实为朱温大杀清流；不杀清流是关键 IF，会保住士大夫对后梁的一定向心力。",
+          "chronicle": "史臣曰：没落下的刀，变成了史书里的墨。",
+          "next": "a4_12",
+          "performance": "你把朱笔一搁，摆手：“首恶贬岭南，其余留着。朝堂不能只剩一种声音。”"
+        },
+        {
+          "id": "a4_06_3",
+          "label": "杀裴枢一人，投尸示众，放其余",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 4,
+            "alignment": -5
+          },
+          "flags": [
+            "partial_qingliu"
+          ],
+          "consequence": "你只杀裴枢一人，投尸黄河，放其余人回洛阳。李振嫌你手软，清流们却吓破了胆。史官含含糊糊地记了一笔：某年某月，朱全忠杀裴枢于白马驿。",
+          "historyNote": "白马驿之祸实为屠杀三十余人；只杀一人为折中 IF，历史契合度降低但保留威慑。",
+          "chronicle": "史臣曰：杀一个，吓一群人，这算盘不算亏。",
+          "next": "a4_12",
+          "performance": "你只圈了一个名字，笔尖点得极重：“杀裴枢。其余放了吧，够了。”"
+        },
+        {
+          "id": "a4_06_4",
+          "label": "把名册交给李振，自己称病不见",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪洁癖（甩锅）",
+          "hint": "敬翔：主公不见，血照样流；只是朱批换成了别人的手。",
+          "reveal": "甩锅仍触发 kill_qingliu，不是 spare_qingliu，走不了 E5；且圣眷 -10、忌惮 +9，比亲自动手更伤人望。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -10,
+            "dread": 9,
+            "alignment": 0
+          },
+          "flags": [
+            "kill_qingliu",
+            "hide_behind_lizhen"
+          ],
+          "consequence": "你称病闭门，把名册推给李振：“看着办。”白马驿的血照样流进黄河，你还多了一个“不敢亲自动手”的名声。李振事后笑道：“主公，这案卷上没有您的朱批。”——可天下人都知道，没有你点头，他不敢。",
+          "historyNote": "白马驿之祸实为朱温授权李振所为；假称不知不能免责，且削弱圣眷与威信。",
+          "chronicle": "史臣曰：不落朱批的血，还是他的血。",
+          "next": "a4_12",
+          "performance": "你捂着嘴咳了两声，把名册往外一推：“朕称病。李振，你看着办。”说完闭门。"
+        }
+      ],
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a4_06_1"
+      },
+      "chapter": 4,
+      "order": 46
+    },
+    {
+      "id": "a4_12",
+      "type": "event",
+      "act": 4,
+      "chapter": 8,
+      "order": 47,
+      "docType": "military_report",
+      "docTitle": "沧州·北伐军报",
+      "docStamp": "雪",
+      "title": "沧州的雪",
+      "year": "天祐三年·冬（906）",
+      "place": "沧州",
+      "body": "你亲征河北，围沧州半年。城中断粮，守将刘守文把俘虏煮了分给士卒；你的营外，逃出的百姓跪在雪地里求你“给条活路”。李克用的援军已到，河东的马蹄声一天比一天近。帐外雪深及膝，粮车进去就出不来；你握鞭的手冻得发僵。",
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a4_12_1"
+      },
+      "options": [
+        {
+          "id": "a4_12_1",
+          "label": "长围困城，同时分兵拒晋",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "siege_cangzhou"
+          ],
+          "consequence": "你一面围沧州，一面分兵拒李克用，梁军大营连成一线。沧州城里的炊烟断了，城头的旗却还插着；你盯着城头的雪，心里盘算的是回师的时间。",
+          "historyNote": "朱温在位期间多次北伐河北，与李克用争夺；沧州之围为史实背景下的戏剧化。",
+          "chronicle": "史臣曰：围一座城，挡住两边的雪。",
+          "next": "a4_07",
+          "performance": "你展开雪地里的军图，手指一划：“围城，分兵拒晋。两线都给我撑住。”"
+        },
+        {
+          "id": "a4_12_2",
+          "label": "御驾亲征，直扑李克用援军",
+          "tone": "bold",
+          "effects": {
+            "troops": 8,
+            "supplies": -10,
+            "favor": 5,
+            "dread": 2,
+            "alignment": 0
+          },
+          "flags": [
+            "charge_hedong"
+          ],
+          "consequence": "你亲率精骑直奔晋军营寨。两军在大雪里撞在一起，杀到天黑；李存勖的骑兵退了，你的马也瘦了一圈。沧州还在，河北还在，只是这场雪停了又下。",
+          "historyNote": "朱温与李克用父子长期争河北；亲征为合理想象。",
+          "chronicle": "史臣曰：先打援，再围城；雪里死的，都是别人的儿子。",
+          "next": "a4_07",
+          "performance": "你披上大氅，抓起刀，朝帐外喊：“备马！朕亲自去会会李克用的儿子！”"
+        },
+        {
+          "id": "a4_12_3",
+          "label": "解围退兵，保实力回汴",
+          "tone": "steady",
+          "effects": {
+            "troops": 0,
+            "supplies": 8,
+            "favor": -5,
+            "dread": -1,
+            "alignment": -3
+          },
+          "flags": [
+            "lift_cangzhou"
+          ],
+          "consequence": "你下令解围，把军营和粮草一起烧了，大军南撤回汴。河北诸镇以为你怯了，纷纷议和；你回到汴州，立刻开始修开封的宫殿。",
+          "historyNote": "朱温晚年用兵河北受挫不少；退兵为 IF 选择，加速其称帝推力。",
+          "chronicle": "史臣曰：退一步，把理由留给劝进表。",
+          "next": "a4_07",
+          "performance": "你望着雪原里疲惫的军士，沉默良久，才挥手：“解围，回汴。这笔账以后再算。”"
+        },
+        {
+          "id": "a4_12_4",
+          "label": "把沧州城里的降民放出来“仁政宣示”，让舆论赞美",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义",
+          "hint": "敬翔：雪地里放出来的不是人证，是李克用兵里的活招牌。",
+          "reveal": "放降民做面子=圣眷+8，但钱粮-5、忌惮 +1；降民被晋军收为向导，反而暴露梁军虚实。",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 8,
+            "dread": 1,
+            "alignment": -5
+          },
+          "flags": [
+            "release_cang_people"
+          ],
+          "consequence": "你命人打开围城缺口，把沧州百姓放出来，让人四处传“梁王仁政”。雪地里确实响起感激声；李克用的斥候也混在其中，回头就带着马队绕到你的粮道后。",
+          "historyNote": "沧州围城期间以围困为主；放民为虚构。",
+          "chronicle": "史臣曰：放出去的好名声，撞上了晋军的狼眼。",
+          "next": "a4_07",
+          "performance": "你命人打开缺口放民，又派人到处说：“梁王仁政。”笑里藏着几分做作。"
+        }
+      ]
+    },
+    {
+      "id": "a4_07",
+      "type": "event",
+      "act": 4,
+      "docType": "memorial",
+      "docTitle": "汴州·百官劝进表",
+      "docStamp": "劝",
+      "title": "九锡与劝进表",
+      "year": "天祐四年·春（907）",
+      "place": "汴州",
+      "body": "哀帝的禅位诏书已经写了三遍，百官劝进表堆满你的案头。你进封梁王、加九锡，离那张椅子只差一层衮冕。府中谋士议了两个日夜：是顺势受禅，还是学曹操，终身做周文王？案上烛火跳了一下，映着“全忠”二字。",
+      "options": [
+        {
+          "id": "a4_07_1",
+          "label": "受禅称帝，国号大梁",
+          "tone": "historical",
+          "effects": {
+            "troops": 10,
+            "supplies": 5,
+            "favor": -10,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "usurp",
+            "prepare_emperor"
+          ],
+          "consequence": "你撕掉“全忠”的旧名，改称“朱晃”。劝进表最后一笔落下，百官山呼。禅让大典定在四月，汴州的工匠连夜赶制龙袍，尺寸是你早已量好的。",
+          "historyNote": "天祐四年（开平元年）四月，朱温受哀帝禅让，称帝建国，国号大梁，改元开平，改名晃；唐朝亡。",
+          "chronicle": "史臣曰：忠字还挂在旧诏上，人已经要坐进龙椅了。",
+          "next": "a5_01",
+          "performance": "你把劝进表往旁边一推，站起身，声音沉稳：“受禅。国号大梁。朕，改叫朱晃。”"
+        },
+        {
+          "id": "a4_07_2",
+          "label": "只受九锡，终身不称帝",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 15,
+            "dread": -5,
+            "alignment": -12
+          },
+          "flags": [
+            "no_usurp",
+            "nine_tributes"
+          ],
+          "consequence": "你受了九锡，却把禅位诏退了回去。朝野哗然：有人赞你“守臣节”，有人讥你“挟天子而终”。你坐在梁王的位子上，看着龙椅空着，像看一盘还没下完的棋。",
+          "historyNote": "朱温实于907年代唐称帝；此选项为最大 IF 之一，唐代国祚将延续，历史契合度显著下降。",
+          "chronicle": "史臣曰：离龙椅一步，他停了；这一停，改写了此后五十年。",
+          "next": "@resolveEnding",
+          "performance": "你在劝进表上批了两个字：“不受。”搁笔时笑了笑：“九锡可以，龙椅且慢。”"
+        },
+        {
+          "id": "a4_07_3",
+          "label": "三让而后受，待百官三请",
+          "tone": "ritual",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "usurp",
+            "prepare_emperor",
+            "three_declines"
+          ],
+          "consequence": "你三次退回劝进表，三次“谦让”于群臣。第三次，百官长跪不起，哀帝再下禅诏，你才“勉从众意”。戏做足了，天下人却未必都信；但流程，漂亮得很。",
+          "historyNote": "历代禅让皆行三辞三让之礼；朱温受禅亦循此仪，本项属史实礼仪下的戏剧化。",
+          "chronicle": "史臣曰：三次摇头，才换上那顶冠。",
+          "next": "a5_01",
+          "performance": "你把劝进表推回去两次，第三次才长叹一声：“既然百官三请，朕便勉从众意。”"
+        },
+        {
+          "id": "a4_07_4",
+          "label": "只称“监国”，不称帝也不受九锡，骑墙观望",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪稳妥（骑墙）",
+          "hint": "敬翔：骑在墙上的人，两边都嫌他挡路。",
+          "reveal": "看似进退自如，实则直接获得 no_usurp，离开称帝主线进入 E6/E7；不会有第五幕。",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 5,
+            "alignment": -8
+          },
+          "flags": [
+            "no_usurp",
+            "regent_only"
+          ],
+          "consequence": "你只接了“监国”印，把九锡与禅位表都退回去。百官松了口气，却也看穿了你：既想握住天下，又不肯担取名分。军中开始流传一句耳语：“主公老了。”",
+          "historyNote": "朱温实于907年受禅称帝；监国观望为虚构，会直接进入不称帝结局，历史契合大跌。",
+          "chronicle": "史臣曰：骑在墙上的人，两边都嫌他挡路。",
+          "next": "@resolveEnding",
+          "performance": "你按住称帝的表，只取了监国印，淡淡道：“不急。让朕再看看。”"
+        }
+      ],
+      "checkpoint": true,
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a4_07_1"
+      },
+      "chapter": 4,
+      "order": 48
+    },
+    {
+      "id": "a5_01",
+      "type": "event",
+      "act": 5,
+      "docType": "imperial_edict",
+      "docTitle": "汴州受禅台·禅位诏",
+      "docStamp": "禅",
+      "title": "受禅台",
+      "year": "开平元年·四月（907）",
+      "place": "汴州·受禅台",
+      "body": "受禅台高九尺，四面旌旗。哀帝的使者最后一次展开禅位诏，声音在风里发抖。百官跪成一片，黄河对岸的军旗也压低了。你穿衮冕站上去，十二旒遮住眼睛；台下齐呼万岁，你却想起同州城头那一刀，忽然觉得它很远。",
+      "options": [
+        {
+          "id": "a5_01_1",
+          "label": "登台受禅，改元开平，名晃",
+          "tone": "historical",
+          "effects": {
+            "troops": 10,
+            "supplies": 5,
+            "favor": -10,
+            "dread": 2,
+            "alignment": 5
+          },
+          "flags": [
+            "emperor"
+          ],
+          "consequence": "你登台受玺，改元开平，改名朱晃。大梁立国，汴州为东都，洛阳为西都。退朝后你独自留在台上，把那枚旧“全忠”印信取出来，丢进了汴河。",
+          "historyNote": "开平元年四月，朱温即皇帝位，国号梁，改元开平，都汴州（东都），以洛阳为西都；改名晃。",
+          "chronicle": "史臣曰：朱三成了大梁天子，同州的血这才干。",
+          "next": "a5_06",
+          "performance": "你踏上九尺高台，十二旒遮住半双眼，接过传国玺，朗声：“朕受天命，国号大梁，改元开平。”"
+        },
+        {
+          "id": "a5_01_2",
+          "label": "先告太庙，再受禅",
+          "tone": "ritual",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "emperor"
+          ],
+          "consequence": "你先祭告朱氏太庙，追尊父亲朱诚为帝，再受禅登台。礼官说这不合古制，你却说：“朕的天下，是朱家的。”衮冕加身那一刻，台下的老兄弟比百官更早跪了下去。",
+          "historyNote": "朱温称帝后追尊四代祖先为帝；先告太庙、强调“朱家天下”为戏剧化补写。",
+          "chronicle": "史臣曰：把祖宗请上神位，自己的座位才稳。",
+          "next": "a5_06",
+          "performance": "你先往太庙方向躬身三拜，才转身登台，声音里带着几分郑重：“先告祖宗，再受禅。”"
+        },
+        {
+          "id": "a5_01_3",
+          "label": "受禅，但封哀帝为济阴王，保唐祀",
+          "tone": "if",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "emperor",
+            "spare_ai"
+          ],
+          "consequence": "你受禅称帝，封哀帝为济阴王，允许他保留唐室宗庙。百官有人落泪，也有人松了口气。你心想：留一个无害的旧主，换天下一个“仁”字，这买卖不亏。",
+          "historyNote": "朱温称帝后降哀帝为济阴王，迁往曹州，后杀之；此处“保唐祀”为 IF 化温情处理。",
+          "chronicle": "史臣曰：给旧主一条活路，给自己一块好牌坊。",
+          "next": "a5_06",
+          "performance": "你受禅登台，却又补了一句：“封哀帝为济阴王，唐室宗庙，允他留着。”"
+        }
+      ],
+      "chapter": 5,
+      "order": 49
+    },
+    {
+      "id": "a5_06",
+      "type": "event",
+      "act": 5,
+      "chapter": 9,
+      "order": 50,
+      "docType": "imperial_edict",
+      "docTitle": "汴州·开平朝会仪注",
+      "docStamp": "朝",
+      "title": "开平朝会",
+      "year": "开平元年·五月（907）",
+      "place": "汴州·金銮殿",
+      "body": "大梁开国的第一场大朝会。穿着旧唐紫袍的宰相站在左边，穿着军甲的旧部站在右边；两边隔着一条御阶，谁也不看谁。你坐在龙椅上，忽然意识到：这朝堂还没分成两半，先得把他们摆到一张案上。御座很高，殿里的风却冷。",
+      "options": [
+        {
+          "id": "a5_06_1",
+          "label": "尊唐制，留旧臣，行新朝礼",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 10,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "keep_tang_rites"
+          ],
+          "consequence": "你沿用唐制，留旧臣掌礼乐，又命旧部入朝听班。两边都不自在，却都挑不出错。退朝时，一位老臣低声说：“新朝不像草寇，像真朝廷。”",
+          "historyNote": "后梁开国草创，多沿用唐制与旧臣，以稳定官僚体系；细节为合理演绎。",
+          "chronicle": "史臣曰：借唐的衣冠，穿出梁的体面。",
+          "next": "a5_07",
+          "performance": "你坐在龙椅上，先朝紫袍旧臣点头：“唐制照旧，礼乐照行。”又抬手让军甲旧部入班。"
+        },
+        {
+          "id": "a5_06_2",
+          "label": "大封军功旧部，满朝都是兄弟",
+          "tone": "bold",
+          "effects": {
+            "troops": 8,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "reward_army_first"
+          ],
+          "consequence": "你封胡真、葛从周等旧部为将军，军功爵位压过文臣。武人拱手站在殿上，文臣的脸色一天比一天难看；退朝后，有人把笏板写成了辞表。",
+          "historyNote": "后梁以武立国，开国多封功臣；但朱温亦渐用士人；此选项为偏向武人的 IF。",
+          "chronicle": "史臣曰：把兄弟摆上朝堂，朝堂就变成营盘。",
+          "next": "a5_07",
+          "performance": "你指着满殿旧部，声音豪迈：“随朕打天下的，都封将军！”文臣们捧笏的手僵了一瞬。"
+        },
+        {
+          "id": "a5_06_3",
+          "label": "让百官议一议“如何不学唐之亡”",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -1,
+            "alignment": 3
+          },
+          "flags": [
+            "debate_tang_fall"
+          ],
+          "consequence": "你命百官上殿议“唐亡之由”。有人说是藩镇，有人说是宦官，有人说是流寇；说到最后，所有人都停了嘴，因为每一条都像在说大梁。",
+          "historyNote": "后梁开国曾议前朝得失；具体朝议为创作。",
+          "chronicle": "史臣曰：拿前朝的棺材当镜子，照到谁算谁。",
+          "next": "a5_07",
+          "performance": "你倚着龙椅，似笑非笑：“众卿议议——大梁如何不学唐亡？”殿中顿时安静。"
+        },
+        {
+          "id": "a5_06_4",
+          "label": "废唐制，只用军功，谁有兵谁做官",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（快意）",
+          "hint": "敬翔：把文官都赶走，谁来替您记粮、写诏、管钱？",
+          "reveal": "尽废唐制=圣眷/天命-12、忌惮 +3、契合-8；文官离心，朝堂只剩军令。",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": -12,
+            "dread": 3,
+            "alignment": -8
+          },
+          "flags": [
+            "military_only"
+          ],
+          "consequence": "你当朝废了唐制，宣布“今后只以军功论官”。武将欢呼；文臣却在散朝后抱着印册各自回家。三个月后，汴州的粮册没人会算，诏书没人会写，你只能让亲兵照着草纸抄。",
+          "historyNote": "后梁实保留唐制并续用旧臣；尽废唐制为虚构，且不具可操作性。",
+          "chronicle": "史臣曰：把读书人赶走，连诏书都要自己念。",
+          "next": "a5_07",
+          "performance": "你一拍御阶，声震殿宇：“唐制废了！今后只论军功，谁有兵，谁做官！”"
+        }
+      ]
+    },
+    {
+      "id": "a5_07",
+      "type": "event",
+      "act": 5,
+      "chapter": 9,
+      "order": 51,
+      "docType": "banquet_seating",
+      "docTitle": "汴州·旧部酒宴座次图",
+      "docStamp": "宴",
+      "title": "汴州的旧兄弟",
+      "year": "开平元年·秋（907）",
+      "place": "汴州·内殿",
+      "body": "酒宴上，老兄弟们喝到半夜。有人拍案：“当年在砀山，咱们是光脚起事；如今您做了天子，咱还是将军，连个王都没混上。”满座忽然安静，酒碗停在半空；殿外甲士的影子映在窗纸上。你端着酒碗，目光从一张张旧脸上扫过，像在数当年的死人。",
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a5_07_1"
+      },
+      "options": [
+        {
+          "id": "a5_07_1",
+          "label": "厚赏诸将，封侯食邑",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -12,
+            "favor": 5,
+            "dread": -1,
+            "alignment": 3
+          },
+          "flags": [
+            "reward_generals"
+          ],
+          "consequence": "你当场加封三人为侯，赐宅、赐田，又把明日朝会的一半席位留给他们。老兄弟们跪下山呼；第二天，文臣们弹章也写好了。",
+          "historyNote": "朱温称帝后大封功臣，以恩赏维持旧部效忠；细节为创作。",
+          "chronicle": "史臣曰：拿田宅堵嘴，比拿刀堵嘴便宜。",
+          "next": "a5_02",
+          "performance": "你端起酒碗，朝老将们一举：“加封列侯，赐宅赐田！朕不亏待兄弟！”"
+        },
+        {
+          "id": "a5_07_2",
+          "label": "笑而不答，次日削其兵权",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -3
+          },
+          "flags": [
+            "strip_generals"
+          ],
+          "consequence": "酒桌上，你只笑着给众人添酒；第二日却下诏把他们兵权分给副将。老兄弟们谢恩时，脸上的笑都僵了。",
+          "historyNote": "朱温对功臣既用又防，晚年多猜忌；削权为合理想象。",
+          "chronicle": "史臣曰：酒桌上是兄弟，兵符上是君臣。",
+          "next": "a5_02",
+          "performance": "你只笑着给老将添酒，不接话；第二天一早，削兵权的诏书已经送到各营。"
+        },
+        {
+          "id": "a5_07_3",
+          "label": "当众翻脸，斩一将立威",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": 10,
+            "favor": -10,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "kill_general_at_feast"
+          ],
+          "consequence": "你摔了酒盏：“朕给的，才叫王；朕不给，你们就是乱臣贼子！”一颗人头滚到案下，满席老兄弟没人再抬头。",
+          "historyNote": "朱温晚年猜忌嗜杀，但开国未久即当筵斩将为虚构。",
+          "chronicle": "史臣曰：一席酒，从此没人再敢喝。",
+          "next": "a5_02",
+          "performance": "你把酒碗重重摔在地上，霍然起身：“朕给的才叫王！不给，就是乱臣贼子！”"
+        },
+        {
+          "id": "a5_07_4",
+          "label": "把兵权全收归皇帝，让兄弟们去当富家翁",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪稳妥（杯酒释兵权）",
+          "hint": "敬翔：兵权收得太快，沙陀还没灭，谁替您守北边？",
+          "reveal": "急收兵权=看似集权，实则兵势-5、忌惮 +3；旧部离心，北边无人可用。",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "strip_generals"
+          ],
+          "consequence": "你一日之内收回所有旧部兵权，把他们打发去汴州城外当富家翁。兵符收进内库，北边的潞州却在当月告急；你派去的新将，连地图都看不明白。",
+          "historyNote": "朱温确实对功臣有所猜忌，但建国初仍需宿将守边；急收兵权为虚构。",
+          "chronicle": "史臣曰：刀都收进库房，敌人在门外笑。",
+          "next": "a5_02",
+          "performance": "你环视众人，语气平淡：“兵符都交上来。兄弟们去城外当富家翁，享清福。”"
+        }
+      ]
+    },
+    {
+      "id": "a5_02",
+      "type": "event",
+      "act": 5,
+      "docType": "edict",
+      "docTitle": "汴州内殿·追封诏",
+      "docStamp": "追",
+      "title": "追封张氏",
+      "year": "开平元年·夏（907）",
+      "place": "汴州·内殿",
+      "body": "称帝后的第一场夏雨落在新宫檐上。你让人取出张氏旧物：一支磨旧的木簪、一封没写完的家书。她死在迁都那年，没等到你穿龙袍。礼官问：张氏当追封何位？你握着木簪，殿外雷声滚过，像催你落笔。簪头磨得发亮，家书末尾只写着半句：“朱三，今晚回来…”",
+      "options": [
+        {
+          "id": "a5_02_1",
+          "label": "追封皇后，以皇后礼改葬",
+          "tone": "anchor",
+          "effects": {
+            "troops": 0,
+            "supplies": -10,
+            "favor": 5,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "zhang_empress"
+          ],
+          "consequence": "你以皇后礼追封张氏，灵车从洛阳回汴，沿途官员皆素服相送。张氏族人没一个封侯，却被你养在汴州别业。你在册文上写“同贫贱者”，写了三遍才收笔。",
+          "historyNote": "张惠卒于天祐元年（904），后梁开平初追册为贤妃；史书多称“张皇后”，本作以皇后礼追封以强化情感锚点。",
+          "chronicle": "史臣曰：他杀人如麻，却给一个女人留了正位。",
+          "next": "a5_08",
+          "performance": "你攥着旧木簪，对礼官道：“追封皇后，以皇后礼改葬。张氏族人，不许封侯。”"
+        },
+        {
+          "id": "a5_02_2",
+          "label": "依典追册贤妃，从简",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 0,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "zhang_consort"
+          ],
+          "consequence": "你依前朝旧典，追册张氏为贤妃，丧仪从简。礼官松了口气，国库省了一笔。只有你夜里经过她旧居，会放慢脚步——那盏灯再也无人替你点。",
+          "historyNote": "史载张氏卒后追册为贤妃；从简合于史实，但情感张力较弱。",
+          "chronicle": "史臣曰：名分给得少，记挂未必少。",
+          "next": "a5_08",
+          "performance": "你把册文翻到旧典一页，声音平静：“依典追册贤妃，丧仪从简。她不喜欢铺张。”"
+        },
+        {
+          "id": "a5_02_3",
+          "label": "将旧宅改为寺，亲书碑文",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -3
+          },
+          "flags": [
+            "zhang_temple"
+          ],
+          "consequence": "你把张氏在汴州的旧宅施为佛寺，亲笔写了碑文，落款只署“朱三”，不署皇帝。寺成之日，你站在她往日等他回来的廊下，第一次觉得龙袍比铠甲还沉。",
+          "historyNote": "朱温晚年崇佛，后梁境内寺院多兴；为张氏舍宅为寺为虚构，但合乎其晚年心境。",
+          "chronicle": "史臣曰：天下都是他的了，他只想再听那人叫一声朱三。",
+          "next": "a5_08",
+          "misleading": true,
+          "misleadType": "伪深情",
+          "hint": "敬翔：寺里的香火，买不回那个人；可史书会记您一笔“深情”。",
+          "reveal": "名声 +5 圣眷、-5 忌惮，但耗钱粮、降历史契合；不影响任何结局判定。",
+          "performance": "你提笔写碑文，落款只写“朱三”，喃喃道：“旧宅改成寺，让她清静些。”"
+        }
+      ],
+      "chapter": 5,
+      "order": 52
+    },
+    {
+      "id": "a5_08",
+      "type": "event",
+      "act": 5,
+      "chapter": 9,
+      "order": 53,
+      "docType": "letter",
+      "docTitle": "汴州旧宅·张氏遗匣",
+      "docStamp": "匣",
+      "title": "张氏旧宅",
+      "year": "开平元年·夏（907）",
+      "place": "汴州·张氏旧宅",
+      "body": "张氏旧宅的葡萄架下，老仆捧来一只小匣，说是夫人临终前留下的：匣里没有金银，只有半本手抄的《女诫》和一张汴州城防图——图上用朱笔圈出了几处最容易失火的粮仓。老仆说：“夫人说，若您哪天管不住手，就看看这个。”",
+      "options": [
+        {
+          "id": "a5_08_1",
+          "label": "收图，命人照图查仓",
+          "tone": "historical",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "use_zhang_map"
+          ],
+          "consequence": "你命人照图查仓，果然发现三处被军中将校私占的粮库。追回的粮够汴州吃半年；敬翔在旁低声道：“夫人死了，还在替主公算账。”",
+          "historyNote": "张氏有贤行，常谏朱温并预看军务；城防图为虚构，但合其史影。",
+          "chronicle": "史臣曰：她留下半张图，抵过百官十篇奏。",
+          "next": "a5_03",
+          "performance": "你展开城防图，指尖点在朱圈上，立刻吩咐：“照图查仓。一个都别放过。”"
+        },
+        {
+          "id": "a5_08_2",
+          "label": "把图烧在墓前，只留《女诫》",
+          "tone": "anchor",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 5,
+            "dread": -1,
+            "alignment": -3
+          },
+          "flags": [
+            "burn_zhang_map"
+          ],
+          "consequence": "你把城防图在张氏墓前点火烧了，只把《女诫》收进袖中。火光照着墓碑，你轻声说：“天下够大了，你歇着吧。”",
+          "historyNote": "张氏卒后朱温追念不已；烧图细节为创作。",
+          "chronicle": "史臣曰：烧了一张图，烧不掉她画图的笔。",
+          "next": "a5_03",
+          "performance": "你把图凑到烛火上，看着它卷成灰，低声道：“天下够大了。你歇着吧。”"
+        },
+        {
+          "id": "a5_08_3",
+          "label": "把旧宅封起来，不许任何人再进",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 0,
+            "dread": 1,
+            "alignment": -3
+          },
+          "flags": [
+            "seal_zhang_house"
+          ],
+          "consequence": "你命人封了旧宅，贴上封条。老仆跪在门外哭了一夜；你在宫里听见，却没让人开门。",
+          "historyNote": "张氏卒于904年，朱温称帝后追册；封闭旧宅为虚构。",
+          "chronicle": "史臣曰：封了旧宅，也把自己关在门外。",
+          "next": "a5_03",
+          "performance": "你站在旧宅门口，抬手贴封条：“封了。谁都不许再进。”声音发闷。"
+        },
+        {
+          "id": "a5_08_4",
+          "label": "把城防图交给禁军，宣称“此乃天命所授”",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "假仁义（借亡妻之名）",
+          "hint": "敬翔：把夫人的遗物说成天命，天未必信，禁军却会心病。",
+          "reveal": "借张氏遗物造天命=表面军心，实则忌惮 +2、契合-5；禁军私下议论主公失心。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 3,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "disrespect_zhang_map"
+          ],
+          "consequence": "你当朝展开张氏手绘的城防图，宣称“此图乃天授梁室”。禁军将领低头听着，散朝后有人低声说：“拿死去的夫人做文章，主公这是急了。”",
+          "historyNote": "张氏卒后被追封，朱温怀念；以此造天命为虚构。",
+          "chronicle": "史臣曰：把她的手迹当符瑞，她在地下也要皱眉。",
+          "next": "a5_03",
+          "performance": "你把图展开给禁军看，高声道：“此乃天命所授！”底下有人低头，有人偷瞄同伴。"
+        }
+      ]
+    },
+    {
+      "id": "a5_03",
+      "type": "event",
+      "act": 5,
+      "docType": "dispatch",
+      "docTitle": "汴州·潞州急报",
+      "docStamp": "急",
+      "title": "潞州急报",
+      "year": "开平二年·春（908）",
+      "place": "汴州",
+      "body": "潞州急报：晋王李克用病逝，其子李存勖袭位，不过二十五岁。李克用临终交给他三支箭，说一支射刘仁恭，一支射契丹，一支射你朱温。随即李存勖在潞州设伏，大破梁军。你放在北边的半壁江山，忽然有了牙。",
+      "bodyVariants": [
+        {
+          "when": {
+            "flagsAll": [
+              "kill_li"
+            ]
+          },
+          "body": "潞州急报：李克用死后二十余年，河东仍打着晋字旗。旧部拥立李氏遗族，在潞州誓师，旗上写“复晋王仇”。梁军久攻不下，昨夜竟被一支新锐骑兵破了夹寨。你当年在上源驿那一刀，切得干净，却没切干净河东的恨。"
+        }
+      ],
+      "options": [
+        {
+          "id": "a5_03_1",
+          "label": "御驾亲征，再围潞州",
+          "tone": "historical",
+          "effects": {
+            "troops": -10,
+            "supplies": -10,
+            "favor": -5,
+            "dread": 1,
+            "alignment": 0
+          },
+          "flags": [
+            "campaign_lu"
+          ],
+          "consequence": "你亲率大军北上，决心趁新主立足未稳拿下潞州。梁军筑夹寨围了数月，却等来一场大雾里的突袭。士卒溃散时，你听见对面阵中有人喊“晋王”——那是李克用的名号，也是你的噩梦。",
+          "historyNote": "开平二年，朱温趁李克用死，亲征潞州，围夹寨；后被李存勖以雾中奇袭所破。此战后梁北疆转守。",
+          "chronicle": "史臣曰：他以为新主年轻，忘了年轻的刀最快。",
+          "next": "a5_09",
+          "performance": "你抓过潞州急报，拍案而起：“御驾亲征！趁李存勖年轻，再围潞州！”"
+        },
+        {
+          "id": "a5_03_2",
+          "label": "退守潞州外围，固守不出",
+          "tone": "steady",
+          "effects": {
+            "troops": 5,
+            "supplies": -5,
+            "favor": 0,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "hold_lu"
+          ],
+          "consequence": "你传令退守夹寨，不再冒进，调集粮草，固守潞州外围。李存勖几次挑战，你都不应，北疆暂稳。只是李存勖那句“誓复三仇”传遍河北，像一根刺，扎在你耳边。",
+          "historyNote": "朱温在潞州战败后转取守势；此后梁晋对抗持续，直至后唐灭梁。此处“固守”为相对稳妥的 IF 调整。",
+          "chronicle": "史臣曰：守住一线，守不住人心向背。",
+          "next": "a5_09",
+          "performance": "你把急报压了压，沉声道：“固守外围，不再冒进。北疆先稳住再说。”"
+        },
+        {
+          "id": "a5_03_3",
+          "label": "遣使吊唁，离间沙陀诸部",
+          "tone": "cunning",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -3
+          },
+          "flags": [
+            "envoy_hedong"
+          ],
+          "consequence": "你遣使携厚礼北上吊唁，暗地里收买沙陀旧部，许以官爵。河东诸将有人动摇，却没人敢在这位新主面前露头。李存勖回赠你一封回信，只写四个字：“势不两立。”",
+          "historyNote": "朱温与李克用家族有宿仇；李存勖袭位后，梁晋势不两立，离间属虚构权谋。",
+          "chronicle": "史臣曰：礼物送到，仇没解开。",
+          "next": "a5_09",
+          "misleading": true,
+          "misleadType": "伪权谋",
+          "hint": "敬翔：沙陀人认刀不认官爵；您这礼物，送不进他们的营。",
+          "reveal": "离间无效，只省了兵锋、赔了钱粮；李存勖照样厉兵秣马，北疆压力不会消失。",
+          "performance": "你提笔写吊唁信，语气恳切，暗地里却另派心腹带着金帛去沙陀诸部。"
+        }
+      ],
+      "chapter": 5,
+      "order": 54
+    },
+    {
+      "id": "a5_09",
+      "type": "event",
+      "act": 5,
+      "chapter": 10,
+      "order": 55,
+      "docType": "military_report",
+      "docTitle": "潞州·夹寨败报",
+      "docStamp": "败",
+      "title": "夹寨的雪",
+      "year": "开平二年·秋（908）",
+      "place": "潞州",
+      "body": "夹寨被李存勖破了。梁军丢下锅灶、火炬、成车的粮，往南溃散；雪地上到处是倒下的旗。你站在高处，看见李存勖的骑兵在远处整队，旗帜上还写着“晋”字。身边的新将低声问：“陛下，追不追？”雪光刺眼；潞州城头的旗还在，只是不再姓梁。",
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a5_09_1"
+      },
+      "options": [
+        {
+          "id": "a5_09_1",
+          "label": "收拢溃兵，退守潞州外围",
+          "tone": "historical",
+          "effects": {
+            "troops": 8,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 0,
+            "alignment": 5
+          },
+          "flags": [
+            "rally_lu"
+          ],
+          "consequence": "你传令收拢溃兵，守住潞州外围的粮道。败卒三三两两归营，没人敢抬头；你看着北边的雪，明白这一仗把自己老本耗掉了大半。",
+          "historyNote": "开平二年潞州夹寨之战，梁军为李存勖所破，损失甚重；此战为后梁北疆转折。",
+          "chronicle": "史臣曰：收得住残兵，收不住北边的天。",
+          "next": "a5_04",
+          "performance": "你望着雪地溃兵，喉头动了动，抬手：“收拢人马，退回潞州外围。别再追了。”"
+        },
+        {
+          "id": "a5_09_2",
+          "label": "斩溃将立威，重整军纪",
+          "tone": "cruel",
+          "effects": {
+            "troops": 0,
+            "supplies": 3,
+            "favor": -5,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "execute_routers"
+          ],
+          "consequence": "你当众斩了三名溃将，人头悬在辕门。大军归拢得很快，却人人自危；有伤兵爬不动，被丢在雪地里。",
+          "historyNote": "朱温治军严，战败常斩将；具体为创作。",
+          "chronicle": "史臣曰：杀败将容易，杀败局难。",
+          "next": "a5_04",
+          "performance": "你冷眼看着溃将跪在雪里，手一挥：“斩了，人头挂在辕门。军纪不容再散。”"
+        },
+        {
+          "id": "a5_09_3",
+          "label": "遣使向晋军“议和”，换取喘息",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": -5,
+            "dread": 1,
+            "alignment": -5
+          },
+          "flags": [
+            "sue_for_peace"
+          ],
+          "consequence": "你遣使去晋营议和，李存勖连营门都没让他进，只让他在雪地里站了一夜，第二天回信两个字：“不允。”",
+          "historyNote": "李存勖与梁有世仇，势不两立；议和为虚构。",
+          "chronicle": "史臣曰：仇深到这份上，和书不如雪片。",
+          "next": "a5_04",
+          "performance": "你咬着牙写议和书，对使者苦笑：“去试试。哪怕只换几天喘息。”"
+        },
+        {
+          "id": "a5_09_4",
+          "label": "把溃败写成“诱敌深入”，在汴州庆功",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪安全（粉饰）",
+          "hint": "敬翔：败仗写成胜仗，晋军也看不见，但你的将领会记得。",
+          "reveal": "粉饰败仗=天命+5、钱粮+3，但忌惮 +2、契合-5；军中离心，边防更虚。",
+          "effects": {
+            "troops": 0,
+            "supplies": 3,
+            "favor": 5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "fake_victory"
+          ],
+          "consequence": "你命人把夹寨溃败写成“诱敌深入、烧敌粮道”的捷报，在汴州摆庆功宴。老将们喝着酒，脸色古怪；北边的潞州却在当夜丢了外郭。",
+          "historyNote": "潞州之战梁军实败；粉饰为虚构。",
+          "chronicle": "史臣曰：酒杯里装的不是庆功酒，是雪水。",
+          "next": "a5_04",
+          "performance": "你命人铺开捷报，提笔把“败”改成“诱敌”，吩咐：“在汴州摆庆功宴，不许提夹寨。”"
+        }
+      ]
+    },
+    {
+      "id": "a5_04",
+      "type": "event",
+      "act": 5,
+      "docType": "blood_edict",
+      "docTitle": "洛阳寝殿·立储密旨",
+      "docStamp": "密",
+      "title": "立储密旨",
+      "year": "乾化二年·春（912）",
+      "place": "洛阳·寝殿",
+      "body": "你病了。太医说是痰中带血，忌气、忌怒，可朝里朝外没一件省心的事。太子未立，几个儿子都盯着你的枕边：养子友文在汴州，办事最像你；亲子友珪随侍最勤，眼睛却总往诏书上瞟；友贞沉稳，却从不争。案上一张空白密旨，你落不落笔？",
+      "options": [
+        {
+          "id": "a5_04_1",
+          "label": "立养子朱友文，召其入洛",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": 5,
+            "dread": 2,
+            "alignment": 3
+          },
+          "flags": [
+            "crown_youwen"
+          ],
+          "consequence": "你写下密旨，召朱友文入洛阳，托付后事。消息被宫中的人传到朱友珪耳里。他妻子张氏正侍奉在侧，连日期带时辰，都记下了。你咳得厉害，却觉得江山终于有了着落。",
+          "historyNote": "朱温晚年偏爱养子朱友文（本姓康），欲召其入洛立为太子，引发朱友珪怨恨；此为乾化二年宫变导火索。",
+          "chronicle": "史臣曰：爱子之心写在纸上，杀气从纸背透出来。",
+          "next": "a5_10",
+          "performance": "你在密旨上写下“友文”二字，笔尖顿了顿，咳嗽两声：“召他入洛，托付后事。”"
+        },
+        {
+          "id": "a5_04_2",
+          "label": "立亲子朱友贞，削友珪兵权，出为莱州",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": 5,
+            "dread": -2,
+            "alignment": -3
+          },
+          "flags": [
+            "crown_youzhen"
+          ],
+          "consequence": "你立朱友贞为太子，又把朱友珪的兵权削去，贬为莱州刺史。友珪跪在殿外谢恩，额头磕出血；起身时，眼神却扫了一眼你的寝门。友贞被召入洛阳，掌了禁军。",
+          "historyNote": "史载朱温欲立友文，且欲贬朱友珪为莱州刺史；立友贞、削友珪为关键 IF，或可避免乾化二年宫变。",
+          "chronicle": "史臣曰：先削兵权再定国本，才像开国皇帝的手笔。",
+          "next": "a5_10",
+          "performance": "你写下“友贞”，又添一道诏：“削友珪兵权，出为莱州刺史。禁军交太子。”"
+        },
+        {
+          "id": "a5_04_3",
+          "label": "不立太子，留密旨待诸子择贤",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 0,
+            "dread": 5,
+            "alignment": -5
+          },
+          "flags": [
+            "crown_none"
+          ],
+          "consequence": "你把空白密旨锁进金匣，只留一句“诸子择贤”。你想着这样能让他们互相制衡，却忘了你的儿子们最擅长的，就是趁你闭眼时动手。案头烛火晃了一下，像谁无声冷笑。",
+          "historyNote": "储位不明确是朱温晚年最大政治隐患；史实中他偏爱友文又迟疑，直接激化了诸子之争。",
+          "chronicle": "史臣曰：把答案锁起来，只等刀来问。",
+          "next": "a5_10",
+          "performance": "你把空白密旨锁进金匣，喃喃道：“不立。让他们自己择贤。”说完自己也觉心虚。"
+        },
+        {
+          "id": "a5_04_4",
+          "label": "立朱友珪为太子，安抚身边的亲子",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪安抚",
+          "hint": "敬翔：把刀递到枕边，还指望它夜里不翻身？",
+          "reveal": "立友珪不满足 E2 的 crown_youzhen 条件；他会更早掌权，乾化二年的刀更近。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 0,
+            "dread": 4,
+            "alignment": -5
+          },
+          "flags": [
+            "crown_yougui"
+          ],
+          "consequence": "你写下“立友珪为太子”。他跪下谢恩时，眼里没有感激，只有一种“终于轮到我”的光。友贞被冷落在旁，什么也没说；友文在汴州，还不知道自己已经被放弃。",
+          "historyNote": "朱友珪实为弑父者；立其为储为虚构，会使其更早掌权，E2 条件无法满足。",
+          "chronicle": "史臣曰：把刀递到枕边，还指望它夜里不翻身。",
+          "next": "a5_10",
+          "performance": "你在旨上写下“友珪”，叹了口气：“就在朕身边，给他名分，也许能安分。”"
+        }
+      ],
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a5_04_1"
+      },
+      "chapter": 5,
+      "order": 56
+    },
+    {
+      "id": "a5_10",
+      "type": "event",
+      "act": 5,
+      "chapter": 10,
+      "order": 57,
+      "docType": "dispatch",
+      "docTitle": "汴州·友文急报",
+      "docStamp": "急",
+      "title": "汴州来的急报",
+      "year": "乾化二年·春（912）",
+      "place": "洛阳·寝殿",
+      "body": "立储密旨刚封进匣子，汴州急报便到了：朱友文在东都大宴宾客，府门外的车马排了半里；他席间几次自称“孤”，又说“父皇病重，天下迟早是我的”。同一时刻，朱友珪正在你的殿外求见，已等了两个时辰。殿内药味很重，压得人喘不过气。",
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a5_10_1"
+      },
+      "options": [
+        {
+          "id": "a5_10_1",
+          "label": "让友文回汴州静养，不许来洛",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": 5,
+            "favor": 0,
+            "dread": 2,
+            "alignment": 3
+          },
+          "flags": [
+            "keep_youwen_bian"
+          ],
+          "consequence": "你下旨命友文留汴州“静养”，不必入洛。友文在宴上读完诏书，笑着把宴席上的酒泼在地上；朱友珪在殿外听闻，磕头磕得更响了。",
+          "historyNote": "朱温晚年欲召友文入洛，引发宫中猜疑；此选项为提前防范的虚构。",
+          "chronicle": "史臣曰：把养子留在远处，把亲子留在门外。",
+          "next": "a5_11",
+          "performance": "你合上急报，脸色发沉：“让友文回汴州静养，不许入洛。”语气冷得像冰。"
+        },
+        {
+          "id": "a5_10_2",
+          "label": "召朱友珪入殿，抚慰加官",
+          "tone": "cunning",
+          "effects": {
+            "troops": 5,
+            "supplies": 0,
+            "favor": 5,
+            "dread": 0,
+            "alignment": -3
+          },
+          "flags": [
+            "comfort_yougui"
+          ],
+          "consequence": "你召友珪入殿，拍着他的手说：“你侍朕最勤，朕知道。”友珪哭着谢恩，退出去时却在廊柱后站了很久；他看你的眼神，多了一层别的东西。",
+          "historyNote": "朱温晚年对友珪有所防备，但也曾加封；此选项为虚构情感博弈。",
+          "chronicle": "史臣曰：把刀拍了两下，刀就记住了手。",
+          "next": "a5_11",
+          "performance": "你召友珪入殿，亲手扶他起来，温声道：“你侍朕最勤，朕都知道。”眼睛却在他脸上转。"
+        },
+        {
+          "id": "a5_10_3",
+          "label": "把友文的宾客名单抄一份，按名查问",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -3,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "investigate_guests"
+          ],
+          "consequence": "你命人抄下友文宴客名单，逐个查问。汴州官场风声鹤唳；友文在府中砸了酒具，朱友珪却在宫里笑出了声。",
+          "historyNote": "朱温晚年猜忌诸子；查问宾客为虚构。",
+          "chronicle": "史臣曰：查儿子的朋友，先把自己的家变成牢。",
+          "next": "a5_11",
+          "performance": "你把名单往案上一拍，对心腹道：“照着查。一个宾客都不许漏。”"
+        },
+        {
+          "id": "a5_10_4",
+          "label": "把密旨交给朱友珪“代为保管”，以示信任",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（假信任）",
+          "hint": "敬翔：把刀柄递给要杀你的人，还说是信任？",
+          "reveal": "密旨交友珪=自掘坟墓：忌惮 +3、契合-5；友珪掌握遗诏真迹，寝殿夜雨更难回头。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -3,
+            "dread": 3,
+            "alignment": -5
+          },
+          "flags": [
+            "give_will_yougui"
+          ],
+          "consequence": "你把立储密旨交给朱友珪“代为保管”：“朕最信你。”友珪双手接过，头埋得很低；他退出殿门时，袖中的诏书已经被攥出了汗。",
+          "historyNote": "朱友珪后来弑父并矫诏；交密旨给友珪为虚构，但结果符合其行事。",
+          "chronicle": "史臣曰：把遗诏交给凶手，连死法都由他写。",
+          "next": "a5_11",
+          "performance": "你把密旨递到友珪手上，笑得慈和：“朕最信你。替朕收着。”"
+        }
+      ]
+    },
+    {
+      "id": "a5_11",
+      "type": "event",
+      "act": 5,
+      "chapter": 10,
+      "order": 58,
+      "docType": "letter",
+      "docTitle": "洛阳·张氏忌日",
+      "docStamp": "祭",
+      "title": "张氏的忌日",
+      "year": "乾化二年·四月（912）",
+      "place": "洛阳·内殿",
+      "body": "四月到了张氏的忌日。宫中摆着一桌素酒，只有你一个人坐。老内侍说，汴州旧宅的葡萄架今年又抽了新芽；洛阳新宫里却找不到一枝像她当年插瓶的野花。你病了，酒放在面前，迟迟没有动。你伸手去摸酒盏，酒已经凉透了。",
+      "options": [
+        {
+          "id": "a5_11_1",
+          "label": "减膳一日，追思旧人",
+          "tone": "anchor",
+          "effects": {
+            "troops": 0,
+            "supplies": -3,
+            "favor": 5,
+            "dread": -1,
+            "alignment": 3
+          },
+          "flags": [
+            "fast_for_zhang"
+          ],
+          "consequence": "你命御膳减一日荤腥，只吃素菜；又让人从洛阳城外折来一枝野花，放在张氏牌位前。那晚你睡得很沉，梦见的还是汴州的旧院子。",
+          "historyNote": "朱温与张氏情笃，张氏卒后追思；具体忌日仪式为创作。",
+          "chronicle": "史臣曰：一个皇帝，在忌日想起自己也有过旧院子。",
+          "next": "a5_12",
+          "performance": "你挥退御膳，只留一碗素菜，对老内侍低声道：“减膳一日，替她点一盏灯。”"
+        },
+        {
+          "id": "a5_11_2",
+          "label": "命张氏旧仆入宫，问“夫人死前可有怨言”",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 3,
+            "dread": 0,
+            "alignment": -3
+          },
+          "flags": [
+            "ask_zhang_servant"
+          ],
+          "consequence": "你把张氏旧仆召入宫中，问了一夜。老仆说：“夫人只说，怕您老了没人敢劝。”你笑了，笑着笑着咳出血来。",
+          "historyNote": "张氏常谏朱温，临终或有所忧；此对话为虚构。",
+          "chronicle": "史臣曰：她怕的是没人劝，您怕的是没人信。",
+          "next": "a5_12",
+          "performance": "你把张氏旧仆叫到榻前，声音发哑：“问了一夜……夫人走前，可有怨言？”"
+        },
+        {
+          "id": "a5_11_3",
+          "label": "大做法事，追封张氏为“天后”",
+          "tone": "ritual",
+          "effects": {
+            "troops": 0,
+            "supplies": -10,
+            "favor": 10,
+            "dread": 1,
+            "alignment": -5
+          },
+          "flags": [
+            "zhang_heaven_queen"
+          ],
+          "consequence": "你命僧道大设法场，追封张氏为“天后”，满城香火三日不断。张氏从没想做天后；百姓只看见国库的银子化作香烟，飘出了洛阳。",
+          "historyNote": "朱温晚年崇佛；追封张氏为贤妃为史载，天后为虚构。",
+          "chronicle": "史臣曰：给她加个“天”字，她在地下也嫌沉。",
+          "next": "a5_12",
+          "performance": "你朝礼官挥手，语气阔绰：“大做法事，追封天后。香火烧满三日。”"
+        },
+        {
+          "id": "a5_11_4",
+          "label": "叫来新选的宫女，在张氏忌日奏乐解闷",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（忘忧）",
+          "hint": "敬翔：今天解闷的人，明天就能替您写遗诏。",
+          "reveal": "忌日作乐=天命-5、忌惮 +2、契合-5；宫中议论主公薄情，旧人离心。",
+          "effects": {
+            "troops": 0,
+            "supplies": -5,
+            "favor": -5,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "music_on_zhang_day"
+          ],
+          "consequence": "你嫌灵前太静，叫来新选的宫女奏乐。丝竹声一起，老内侍低头退了出去；洛阳宫里很快传遍一句：“主公把夫人的忌日，过成了宴日。”",
+          "historyNote": "张氏卒于904年，朱温称帝后追册；忌日奏乐为虚构。",
+          "chronicle": "史臣曰：把忌日过成宴日，命也就轻了。",
+          "next": "a5_12",
+          "performance": "你嫌灵前太静，皱眉吩咐：“叫新选的宫女来奏乐。今天，朕不想听哭声。”"
+        }
+      ]
+    },
+    {
+      "id": "a5_12",
+      "type": "event",
+      "act": 5,
+      "chapter": 10,
+      "order": 59,
+      "docType": "last_will",
+      "docTitle": "洛阳寝殿·未竟遗诏",
+      "docStamp": "遗",
+      "title": "乾化二年的雪",
+      "year": "乾化二年·五月（912）",
+      "place": "洛阳·寝殿",
+      "body": "入夏前，洛阳竟落了一场雪。你靠在榻上，看殿外的雪压弯了槐枝；没人敢提“祥瑞”还是“灾异”。几个儿子都在殿外等，唯友文不在。案头压着太医的药方，也压着你还没写完的遗诏。殿外槐枝“咔”地断了一截，雪沫落在窗纸上。",
+      "timer": {
+        "seconds": 10,
+        "timeoutOption": "a5_12_1"
+      },
+      "options": [
+        {
+          "id": "a5_12_1",
+          "label": "写遗诏：召友文入洛，托付后事",
+          "tone": "historical",
+          "effects": {
+            "troops": 0,
+            "supplies": -3,
+            "favor": 3,
+            "dread": 2,
+            "alignment": 3
+          },
+          "flags": [
+            "will_youwen"
+          ],
+          "consequence": "你提笔写下遗诏，召友文入洛。墨迹落在绸上，殿外立即有人把消息递给了朱友珪。你咳了一阵，把诏书封好，交给内侍；内侍的手抖得厉害。",
+          "historyNote": "朱温病重时欲召友文入洛，此事触怒朱友珪，成为乾化二年宫变导火索。",
+          "chronicle": "史臣曰：最后一道诏书，写给最想见的人，也写给最恨他的人。",
+          "next": "a5_05",
+          "performance": "你提起朱笔，在遗诏上落字：“召友文入洛，托付后事。”写完咳得直不起腰。"
+        },
+        {
+          "id": "a5_12_2",
+          "label": "把遗诏交给友贞，命他提防友珪",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": 5,
+            "dread": -1,
+            "alignment": -3
+          },
+          "flags": [
+            "will_youzhen"
+          ],
+          "consequence": "你把遗诏交给朱友贞，握着他的手说：“朕若去，先夺友珪兵。”友贞叩首，眼里第一次有了水光；殿外的朱友珪还不知道，自己的兵权已经被写进了遗诏。",
+          "historyNote": "史实中朱温欲立友文，未定友贞；此为 IF 安排，为 E2 铺路。",
+          "chronicle": "史臣曰：把后事托给安静的儿子，是赌他藏得住。",
+          "next": "a5_05",
+          "performance": "你把遗诏塞进友贞手里，握紧他的手：“若朕去了，先夺友珪兵权。”"
+        },
+        {
+          "id": "a5_12_3",
+          "label": "不写遗诏，召诸子入殿，当面训话",
+          "tone": "if",
+          "effects": {
+            "troops": 0,
+            "supplies": -3,
+            "favor": 0,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "lecture_sons"
+          ],
+          "consequence": "你把几个儿子都叫到榻前，说：“朕死了，你们不许骨肉相残。”儿子们跪了一地，哭得一个比一个响；可你一闭眼，没人记得刚才那句话。",
+          "historyNote": "储位未定是朱温晚年大患；临终训子为虚构。",
+          "chronicle": "史臣曰：把话留给耳朵，耳朵会漏风。",
+          "next": "a5_05",
+          "performance": "你把几个儿子都叫到榻前，喘着气道：“朕死之后，不许骨肉相残。”"
+        },
+        {
+          "id": "a5_12_4",
+          "label": "密召张氏旧仆，连夜缝诏书在自己锦被里",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "伪稳妥（藏诏）",
+          "hint": "敬翔：藏在被子里，睡在枕边的人先看见。",
+          "reveal": "藏诏锦被=被近侍先发现，忌惮 +2、契合-5；乱局更近，无法改善继承。",
+          "effects": {
+            "troops": 0,
+            "supplies": 0,
+            "favor": -3,
+            "dread": 2,
+            "alignment": -5
+          },
+          "flags": [
+            "hide_will_quilt"
+          ],
+          "consequence": "你怕诏书被人看出，命旧仆把遗诏缝进御被。夜里你睡在诏书上，觉得稳当；可那旧仆转身就把针脚的位置卖给了朱友珪的牙兵。",
+          "historyNote": "朱友珪通过宫中眼线探得遗诏与贬诏；藏诏细节为虚构。",
+          "chronicle": "史臣曰：把遗诏缝进被里，不如把眼睛睁着。",
+          "next": "a5_05",
+          "performance": "你压低声音命旧仆：“把遗诏缝进锦被里。别让任何人看见。”"
+        }
+      ]
+    },
+    {
+      "id": "a5_05",
+      "type": "event",
+      "act": 5,
+      "docType": "blood_edict",
+      "docTitle": "洛阳寝殿·宫门急报",
+      "docStamp": "变",
+      "title": "寝殿夜雨",
+      "year": "乾化二年·六月（912）",
+      "place": "洛阳·寝殿",
+      "body": "夜雨打窗，寝殿的灯忽明忽灭。你病得翻身都要人扶，殿外忽然传来甲叶声，脚步声不报姓名。朱友珪的脸出现在帐前，身后跟着披甲的牙兵；他腰间刀已出鞘半寸。你拧眉撑起身子：“深更半夜，你要做什么？”",
+      "options": [
+        {
+          "id": "a5_05_1",
+          "label": "厉声喝止，传旨召储君入殿",
+          "tone": "historical",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 0,
+            "alignment": 3
+          },
+          "flags": [
+            "final_crown"
+          ],
+          "consequence": "你抄起床头玉枕砸过去，嘶声喊出储君的名字。朱友珪后退半步，随即眼一闭，朝身后一挥手。牙兵脚步声压过了你的咳声。殿外的雨，下得更大了。",
+          "historyNote": "乾化二年六月，朱友珪率牙兵入宫，弑朱温于寝殿；梁太祖年六十一。此选项通常导向史实线 E1。",
+          "chronicle": "史臣曰：喊了半生的名字，最后一个也没来。",
+          "next": "@resolveEnding",
+          "performance": "你抄起床头玉枕砸过去，嘶声喊：“召储君入殿！快！”声音劈了叉。"
+        },
+        {
+          "id": "a5_05_2",
+          "label": "按暗号唤宿卫，先拿下逆子",
+          "tone": "if",
+          "effects": {
+            "troops": -5,
+            "supplies": -5,
+            "favor": 0,
+            "dread": -2,
+            "alignment": 3
+          },
+          "flags": [
+            "final_guard"
+          ],
+          "consequence": "你咬破舌尖，摸到枕下铜铃，拼命一拽。殿外脚步声骤起，刀光在帐前撞成一片；你靠在榻上喘气，分不清来的是宿卫还是逆子的牙兵。你只能赌，先前削去友珪兵权的那一手没有白费。",
+          "historyNote": "乾化二年宫变中朱友珪得手；若朱温事先削夺其兵权、宿卫效忠，或可逆转。此选项与504立友贞联动。",
+          "chronicle": "史臣曰：一声铃响，历史拐了个弯。",
+          "next": "@resolveEnding",
+          "performance": "你咬破舌尖，手摸到枕下铜铃，用尽力气一拽，眼睛死死盯着帐前。"
+        },
+        {
+          "id": "a5_05_3",
+          "label": "闭目不言，任刀锋靠近",
+          "tone": "fatal",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 6,
+            "alignment": -3
+          },
+          "flags": [
+            "final_silent"
+          ],
+          "consequence": "你看着那把刀，忽然什么也不想说了。同州城头的鼓声、上源驿的火、白马驿的黄河水，一起涌到眼前。刀落下时，你听见雨声里有人叫了一声“父皇”，声音发抖。",
+          "historyNote": "乾化二年，朱友珪遣冯廷谔弑朱温于寝殿；临终情境史书未详，此处为戏剧化。",
+          "chronicle": "史臣曰：一世枭雄，死在最像自己的儿子手里。",
+          "next": "@resolveEnding",
+          "performance": "你看着那把刀，慢慢合上眼，什么也没说，只听见雨声越来越近。"
+        },
+        {
+          "id": "a5_05_4",
+          "label": "把玉玺推给友珪，换他留你一命",
+          "tone": "if",
+          "misleading": true,
+          "misleadType": "糖衣（伪生路）",
+          "hint": "敬翔：跟弑父的儿子讲条件，不如跟刀讲。",
+          "reveal": "求饶=既丢命又丢君威：必然 E1/E8，绝无善终；且不会触发 final_guard。",
+          "effects": {
+            "troops": -5,
+            "supplies": 0,
+            "favor": -5,
+            "dread": 5,
+            "alignment": -5
+          },
+          "flags": [
+            "final_yougui",
+            "beg_life"
+          ],
+          "consequence": "你把枕边玉玺推过去：“拿去，留朕一命。”朱友珪低头看着那方玉，伸手接了，却笑了：“父皇，您教过儿臣，斩草要除根。”刀光落下时，玉玺已凉透了。",
+          "historyNote": "乾化二年朱友珪弑父；求饶换命为虚构，朱友珪不可能留活口，且会彻底失去翻盘机会。",
+          "chronicle": "史臣曰：跟弑父的儿子讲条件，不如跟刀讲。",
+          "next": "@resolveEnding",
+          "performance": "你把枕边玉玺推出去，声音发抖：“拿去……留朕一命。”"
+        }
+      ],
+      "timer": {
+        "seconds": 8,
+        "timeoutOption": "a5_05_3"
+      },
+      "chapter": 5,
+      "order": 60
+    },
+    {
+      "id": "e1",
+      "type": "ending",
+      "code": "E1",
+      "title": "乾化二年",
+      "subtitle": "被亲子弑杀",
+      "tag": "史实线",
+      "tone": "historical",
+      "year": "乾化二年·六月（912）",
+      "place": "洛阳·寝殿",
+      "body": "乾化二年六月，洛阳寝殿。朱友珪的刀落下，你死在亲生儿子手里。友珪自立，又被友贞起兵推翻；十一年后，后梁亡于李存勖。你从同州一刀砍出一个天下，却没能砍断儿子们盯向龙椅的目光。",
+      "chronicle": "史臣曰：起于草莽，成于刀笔，败于闺门。梁祚十六年而斩，岂非天乎？",
+      "shareLine": "我从同州一刀砍到汴州，最后没躲过自己儿子的刀。",
+      "shareCardTitle": "大梁太祖",
+      "seal": "梁"
+    },
+    {
+      "id": "e2",
+      "type": "ending",
+      "code": "E2",
+      "title": "开平善终",
+      "subtitle": "传位有序",
+      "tag": "IF 线",
+      "tone": "if",
+      "year": "乾化二年·六月（912）",
+      "place": "洛阳·寝殿",
+      "body": "你立友贞为太子，又先削了友珪的兵权。乾化二年的夜雨没有变成血案：宿卫按住逆子，友贞顺利即位。你多活了几年，看着大梁的旗子仍插在汴州城头。临崩前你对友贞说：别信沙陀人，也别信身边人。梁祚又延续了十几年，直到李存勖的骑兵踏过黄河。",
+      "chronicle": "史臣曰：立嫡以序，削乱于萌；梁虽终于沙陀，然父子相残之祸，至此暂息。",
+      "shareLine": "我把刀收进了鞘里，也把儿子们的刀隔在了门外。",
+      "shareCardTitle": "开平天子",
+      "seal": "梁"
+    },
+    {
+      "id": "e3",
+      "type": "ending",
+      "code": "E3",
+      "title": "放虎归山",
+      "subtitle": "三矢遗恨",
+      "tag": "IF 线",
+      "tone": "if",
+      "year": "乾化二年—同光元年（912—923）",
+      "place": "洛阳 / 开封",
+      "body": "上源驿那晚，你放了李克用。他活着回到太原，把仇恨传给儿子李存勖，临终留下三支箭。你活着时，潞州之战已让梁军丧胆；你死后十一年，李存勖的骑兵攻入开封，后梁灭亡。你放走的那个人，终究成了朱家的掘墓人。",
+      "chronicle": "史臣曰：上源驿一念之仁，换二十年北顾之忧。放虎归山，山还是别人的山。",
+      "shareLine": "我放走了一个人，他用三支箭射穿了我的江山。",
+      "shareCardTitle": "大梁太祖",
+      "seal": "梁"
+    },
+    {
+      "id": "e4",
+      "type": "ending",
+      "code": "E4",
+      "title": "北疆无狼",
+      "subtitle": "斩草除根",
+      "tag": "IF 线",
+      "tone": "if",
+      "year": "乾化二年（912）",
+      "place": "洛阳",
+      "body": "上源驿的刀，真的砍下了李克用的头。河东群龙无首，沙陀旧部分裂内斗，再没人能替晋王报仇。梁军趁势北上，河北诸镇望风而降；你凭着这桩没人敢做的买卖，把北疆的狼患连根拔了。只是史官落笔时总会多写一句：此人连盟友也杀，天下人从此只服他的刀，不服他的心。",
+      "chronicle": "史臣曰：去一狼，安北疆；失一信，寒天下。以杀止杀者，终为杀所围。",
+      "shareLine": "我杀了李克用，北边再没有狼，也再没有人敢信我。",
+      "shareCardTitle": "大梁太祖",
+      "seal": "梁"
+    },
+    {
+      "id": "e5",
+      "type": "ending",
+      "code": "E5",
+      "title": "衣冠犹在",
+      "subtitle": "不杀清流",
+      "tag": "IF 线",
+      "tone": "if",
+      "year": "开平元年（907）以后",
+      "place": "汴州",
+      "body": "白马驿的血没有流进黄河。被你放过的那群清流，后来替你写了禅位诏、定了开平礼乐；士大夫嘴上不说，笔下却给了大梁几分体面。李振闷死在家里，朝堂上开始有人敢说“不”。你坐在龙椅上，第一次觉得文人比刀子难对付——却也更好用。只是武将们私下说：皇上老了，心软了。",
+      "chronicle": "史臣曰：刀能断头，不能断笔。留清流一线，后梁遂有衣冠之象；然文恬武嬉，边事渐弛。",
+      "shareLine": "我没有把清流投进黄河，他们替我的朝代多写了十几年体面。",
+      "shareCardTitle": "开平天子",
+      "seal": "梁"
+    },
+    {
+      "id": "e6",
+      "type": "ending",
+      "code": "E6",
+      "title": "终不践位",
+      "subtitle": "周公式权臣",
+      "tag": "IF 线",
+      "tone": "if",
+      "year": "开平元年（907）以后",
+      "place": "汴州",
+      "body": "你收了九锡，却把禅位诏退回去。唐哀帝的年号继续用着，你以梁王、大丞相之名总揽朝政。有人劝你“天命已至”，你说：“我朱三这一生，从同州砍到汴州，够本了。”你死在臣子的位子上，陪葬的只有那枚“全忠”旧印。你死后，诸子争位，唐室又苟延了几年。",
+      "chronicle": "史臣曰：操权而不践位，似周文之王而未成；身死而国不定，终为诸子所累。",
+      "shareLine": "我离龙椅只差一步，然后我停住了。",
+      "shareCardTitle": "大梁王",
+      "seal": "梁",
+      "bodyVariants": [
+        {
+          "when": {
+            "flagsAll": [
+              "regent_only"
+            ]
+          },
+          "body": "你只接了“监国”印，既不称帝，也不受九锡。唐哀帝的年号继续用着，你以监国之名总揽朝政；百官松了口气，却也都看穿了你。你死在臣子的位子上，陪葬的只有那枚“全忠”旧印。你死后，诸子争位，唐室又苟延了几年。"
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "ending",
+      "code": "E7",
+      "title": "椒殿无血",
+      "subtitle": "不弑昭宗",
+      "tag": "IF 线",
+      "tone": "if",
+      "year": "开平元年（907）以后",
+      "place": "洛阳 / 汴州",
+      "body": "椒殿的灯没灭。你没有杀昭宗，只让唐室以禅让收场；朝臣少了许多“弑君”的窃语，史书落笔时也客气了几分。你仍是开国天子，却得了一句难得的评语：得国以礼。至于昭宗被尊为太上皇后的日子，你偶尔会想起他登城望你营寨的那个雪天。",
+      "bodyVariants": [
+        {
+          "when": {
+            "flagsNone": [
+              "emperor"
+            ]
+          },
+          "body": "椒殿的灯没灭。你没有杀昭宗，也没有篡他的位；你以梁王总揽朝政，让大唐的旗号多飘了几年。昭宗对你又怕又倚重，临终把太子托给你。史官写你“终为唐臣”，却没写你夜里看着那枚“全忠”旧印，笑出了声。"
+        }
+      ],
+      "chronicle": "史臣曰：不流椒殿之血，而取唐鼎，名正言顺；视杀君夺国者，此犹知所以取天下之礼。",
+      "shareLine": "我没有杀那个皇帝，却还是拿到了他的江山。",
+      "shareCardTitle": "大梁太祖",
+      "seal": "梁"
+    },
+    {
+      "id": "e8",
+      "type": "ending",
+      "code": "E8",
+      "title": "众叛亲离",
+      "subtitle": "枭雄末路",
+      "tag": "BAD END",
+      "tone": "bad",
+      "year": "中途 / 乾化二年（912）",
+      "place": "帐中 / 寝殿",
+      "body": "你还没把天下坐热，帐下的刀先动了。忌惮像一根绳子，被你亲手越拉越紧：杀降、屠城、辱臣、疑将，每一笔都记在别人心里。终于有人趁你病、趁你睡、趁你信任他的时候，把刀递到你榻前。同州起兵二十年，你最后听见的不是万岁，是甲叶摩擦的声音。",
+      "chronicle": "史臣曰：以术驭人，术穷则人散；以杀立威，威尽则身危。孤家寡人，果不其然。",
+      "shareLine": "我让所有人都怕我，最后他们一起把刀递到了我面前。",
+      "shareCardTitle": "乱世枭雄",
+      "seal": "亡"
+    }
+  ]
+}
