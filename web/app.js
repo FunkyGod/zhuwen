@@ -749,7 +749,8 @@
       '<p class="about-p"><b>戏剧化</b>：人物对白、心理活动、部分场景与“史臣曰”残卷批注均为本作原创拟古，不是史书原文；每个选项后的“史实小注”标明史实依据与虚构处。</p>',
       '<p class="about-p"><b>玩法</b>：第一人称 POV，60 张事件卡、220 个选项、8 个结局。四项资源：兵势、钱粮、圣眷（称帝后称“天命”）、忌惮；隐藏“历史契合度”记录你与史实的距离。</p>',
       '<p class="about-p"><b>提醒</b>：游戏不提供道德说教，只把每条路的代价摆在桌上。历史人物有其残酷的一面，请把它当作理解乱世的入口，而不是英雄崇拜。</p>',
-      '<p class="about-p" style="color:#7a6850;font-size:11px;">美术为 2D 设定稿，人物造型与器物形制含艺术推定，不作为考古复原。</p>'
+      '<p class="about-p" style="color:#7a6850;font-size:11px;">美术为 2D 设定稿，人物造型与器物形制含艺术推定，不作为考古复原。</p>',
+      '<p class="about-p" style="color:#7a6850;font-size:11px;">本作无账号、无服务端，进度只存本机；<a href="privacy.html" style="color:inherit;text-decoration:underline;">隐私政策</a></p>'
     ].join(''));
   }
 
